@@ -1,0 +1,267 @@
+{
+  "tenant": {
+    "id": "preview-marafet-samara",
+    "slug": "marafet-samara",
+    "name": "Марафет Детейлинг",
+    "short_name": "Марафет",
+    "tagline": "Детейлинг-мойка, полировка, керамика, полная химчистка, бронеплёнка и PDR на Авроры, 156В",
+    "category_label": "Детейлинг-студия",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#0EA5E9",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (987) 444-63-99",
+    "address": "Самара, ул. Авроры, 156В",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%90%D0%B2%D1%80%D0%BE%D1%80%D1%8B%2C%20156%D0%92",
+    "whatsapp": "+79874446399",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Подскажу актуальный прайс студии Марафет (ул. Авроры, 156В) и помогу выбрать свободное окно для записи.",
+    "hero_image_url": "/s/marafet-samara/assets/hero.jpg",
+    "logo_url": "/s/marafet-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-marafet-samara-wash-bay-1",
+      "tenant_id": "preview-marafet-samara",
+      "code": "wash-bay-1",
+      "name": "Пост детейлинг-мойки №1",
+      "description": "Двух- и трёхфазная мойка, кварцевое покрытие и антидождь",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-marafet-samara-polish-clean-2",
+      "tenant_id": "preview-marafet-samara",
+      "code": "polish-clean-2",
+      "name": "Бокс полировки, керамики и химчистки №2",
+      "description": "Лёгкая и глубокая полировка кузова, керамика, жидкое стекло и химчистка салона",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-marafet-samara-ppf-pdr-3",
+      "tenant_id": "preview-marafet-samara",
+      "code": "ppf-pdr-3",
+      "name": "Пост защитной плёнки и PDR №3",
+      "description": "Оклейка антигравийной плёнкой, антихром, тонировка и удаление вмятин PDR",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-marafet-samara-detailing-wash",
+      "tenant_id": "preview-marafet-samara",
+      "code": "detailing-wash",
+      "category": "Мойка и уход",
+      "name": "Двух- / трёхфазная детейлинг-мойка (от)",
+      "short_description": "Деликатная ручная мойка с проработкой дисков, арок, проёмов и бережной сушкой.",
+      "price_rub": 1800,
+      "duration_minutes": 75,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/marafet-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-marafet-samara-wash-bay-1"
+      ]
+    },
+    {
+      "id": "svc-marafet-samara-detailing-polishing",
+      "tenant_id": "preview-marafet-samara",
+      "code": "detailing-polishing",
+      "category": "Полировка и покрытия",
+      "name": "Детейлинг-полировка кузова (от)",
+      "short_description": "Глубокое устранение царапин и паутинки с выведением лака в зеркало (лёгкая — от 4 000 ₽).",
+      "price_rub": 8000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/marafet-samara/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-marafet-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-marafet-samara-ceramic-protection",
+      "tenant_id": "preview-marafet-samara",
+      "code": "ceramic-protection",
+      "category": "Полировка и покрытия",
+      "name": "Нанесение керамического покрытия (от)",
+      "short_description": "Стойкая защита блеска и мощный гидрофобный эффект (жидкое стекло — от 6 000 ₽).",
+      "price_rub": 9000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/marafet-samara/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-marafet-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-marafet-samara-full-dry-clean",
+      "tenant_id": "preview-marafet-samara",
+      "code": "full-dry-clean",
+      "category": "Химчистка",
+      "name": "Полная химчистка салона (от)",
+      "short_description": "Комплексная чистка всех зон интерьера с удалением пятен и консервацией пластика.",
+      "price_rub": 7000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-marafet-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-marafet-samara-anti-rain",
+      "tenant_id": "preview-marafet-samara",
+      "code": "anti-rain",
+      "category": "Мойка и уход",
+      "name": "Антидождь на переднюю полусферу (от)",
+      "short_description": "Долговечное гидрофобное покрытие лобового и передних боковых стёкол.",
+      "price_rub": 1500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-marafet-samara-wash-bay-1",
+        "res-marafet-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-marafet-samara-ppf-basic",
+      "tenant_id": "preview-marafet-samara",
+      "code": "ppf-basic",
+      "category": "Плёнка и PDR",
+      "name": "Защита авто антигравийной плёнкой — пакет «Основной» (от)",
+      "short_description": "Бронирование ключевых зон риска кузова и фар от сколов и пескоструя.",
+      "price_rub": 25000,
+      "duration_minutes": 480,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 45,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-marafet-samara-ppf-pdr-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-marafet-samara-hero-main",
+      "tenant_id": "preview-marafet-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/marafet-samara/assets/hero.jpg",
+      "alt": "Бокс студии Марафет Детейлинг на Авроры в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-marafet-samara-gallery-1",
+      "tenant_id": "preview-marafet-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/marafet-samara/assets/ceramic.jpg",
+      "alt": "Полировка и керамика в студии Марафет",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-marafet-samara-studio-logo",
+      "tenant_id": "preview-marafet-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/marafet-samara/assets/icon.svg",
+      "alt": "Логотип Марафет Детейлинг",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

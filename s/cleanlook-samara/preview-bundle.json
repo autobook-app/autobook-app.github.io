@@ -1,0 +1,138 @@
+{
+  "tenant": {
+    "id": "preview-cleanlook-samara",
+    "slug": "cleanlook-samara",
+    "name": "Cleanlook",
+    "short_name": "Cleanlook",
+    "tagline": "Профессиональный уход и обслуживание автомобиля по предварительной записи",
+    "category_label": "Детейлинг-студия",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#10B981",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (937) 219-00-63",
+    "address": "Самара, ул. Структурная, 54",
+    "city": "Самара",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Cleanlook и найти свободное окно.",
+    "hero_image_url": "/s/cleanlook-samara/assets/hero.svg",
+    "logo_url": "/s/cleanlook-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-cleanlook-samara-bay-1",
+      "tenant_id": "preview-cleanlook-samara",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-cleanlook-samara-base-service",
+      "tenant_id": "preview-cleanlook-samara",
+      "code": "base-service",
+      "category": "Основные услуги",
+      "name": "Комплексное обслуживание",
+      "short_description": "Базовая услуга — замените название, описание, цену и длительность под вашу студию.",
+      "price_rub": 3500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/cleanlook-samara/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-cleanlook-samara-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-cleanlook-samara-hero-main",
+      "tenant_id": "preview-cleanlook-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/cleanlook-samara/assets/hero.svg",
+      "alt": "Обложка Cleanlook",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-cleanlook-samara-studio-logo",
+      "tenant_id": "preview-cleanlook-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/cleanlook-samara/assets/icon.svg",
+      "alt": "Логотип Cleanlook",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

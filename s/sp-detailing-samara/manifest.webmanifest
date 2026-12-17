@@ -1,0 +1,33 @@
+{
+  "id": "/s/sp-detailing-samara/",
+  "name": "SP Автосервис и Детейлинг",
+  "short_name": "SP Детейлинг",
+  "description": "Онлайн-запись в центр SP Автосервис и Детейлинг (Самара, ул. Алма-Атинская, 95В): оклейка полиуретаном, тотальный антихром, полировка, химчистка, покраска дисков и ТО.",
+  "start_url": "/s/sp-detailing-samara/",
+  "scope": "/s/sp-detailing-samara/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/sp-detailing-samara/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/sp-detailing-samara/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/sp-detailing-samara/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

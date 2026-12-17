@@ -1,0 +1,248 @@
+{
+  "tenant": {
+    "id": "preview-house-detailing",
+    "slug": "house-detailing",
+    "name": "Детейлинг-студия HOUSE",
+    "short_name": "HOUSE",
+    "tagline": "Полировка кузова и фар, защитные покрытия, химчистка и оклейка авто в Самаре",
+    "category_label": "Детейлинг-студия",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#D97706",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (906) 343-96-69",
+    "address": "Самара, ул. Арцыбушевская, 27А/1",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%90%D1%80%D1%86%D1%8B%D0%B1%D1%83%D1%88%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2C%2027%D0%90",
+    "whatsapp": "+79063439669",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу цены студии HOUSE в Самаре и подберу удобное окно для визита.",
+    "hero_image_url": "/s/house-detailing/assets/hero.jpg",
+    "logo_url": "/s/house-detailing/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-house-detailing-studio-bay-1",
+      "tenant_id": "preview-house-detailing",
+      "code": "studio-bay-1",
+      "name": "Бокс полировки и керамики №1",
+      "description": "Полировка кузова/фар и нанесение защитных составов",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-house-detailing-studio-bay-2",
+      "tenant_id": "preview-house-detailing",
+      "code": "studio-bay-2",
+      "name": "Бокс химчистки и оклейки №2",
+      "description": "Детейлинг-химчистка, оклейка кузова и защитные плёнки на стёкла",
+      "is_active": true,
+      "sort_order": 2
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-house-detailing-soft-polish",
+      "tenant_id": "preview-house-detailing",
+      "code": "soft-polish",
+      "category": "Полировка и оптика",
+      "name": "Мягкая полировка кузова (от)",
+      "short_description": "Обновление глянца и удаление лёгкой паутинки без снятия лишнего слоя лака.",
+      "price_rub": 7000,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/house-detailing/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-house-detailing-studio-bay-1"
+      ]
+    },
+    {
+      "id": "svc-house-detailing-deep-polish",
+      "tenant_id": "preview-house-detailing",
+      "code": "deep-polish",
+      "category": "Полировка и оптика",
+      "name": "Глубокая восстановительная полировка (от)",
+      "short_description": "Устранение царапин и дефектов ЛКП под профессиональным инспекционным светом.",
+      "price_rub": 12000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-house-detailing-studio-bay-1"
+      ]
+    },
+    {
+      "id": "svc-house-detailing-headlights-polish",
+      "tenant_id": "preview-house-detailing",
+      "code": "headlights-polish",
+      "category": "Полировка и оптика",
+      "name": "Полировка фар (пара)",
+      "short_description": "Убираем жёлтый налёт и помутнение оптики с финишной защитой.",
+      "price_rub": 2000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-house-detailing-studio-bay-1",
+        "res-house-detailing-studio-bay-2"
+      ]
+    },
+    {
+      "id": "svc-house-detailing-ceramic-shield",
+      "tenant_id": "preview-house-detailing",
+      "code": "ceramic-shield",
+      "category": "Защита и оклейка",
+      "name": "Защитное керамическое покрытие (от)",
+      "short_description": "Усиленный гидрофоб, глубина цвета и защита ЛКП на 1–2 года.",
+      "price_rub": 10000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-house-detailing-studio-bay-1"
+      ]
+    },
+    {
+      "id": "svc-house-detailing-interior-dry-clean",
+      "tenant_id": "preview-house-detailing",
+      "code": "interior-dry-clean",
+      "category": "Салон",
+      "name": "Комплексная химчистка салона (от)",
+      "short_description": "Глубокая очистка всех поверхностей салона, кожи и текстиля без резких запахов.",
+      "price_rub": 8500,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-house-detailing-studio-bay-2"
+      ]
+    },
+    {
+      "id": "svc-house-detailing-glass-body-wrap",
+      "tenant_id": "preview-house-detailing",
+      "code": "glass-body-wrap",
+      "category": "Защита и оклейка",
+      "name": "Оклейка кузова и стёкол защитной плёнкой (от)",
+      "short_description": "Антигравийная защита зон риска или лобового стекла от сколов.",
+      "price_rub": 12000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-house-detailing-studio-bay-2"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-house-detailing-hero-main",
+      "tenant_id": "preview-house-detailing",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/house-detailing/assets/hero.jpg",
+      "alt": "Детейлинг-студия HOUSE в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-house-detailing-studio-logo",
+      "tenant_id": "preview-house-detailing",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/house-detailing/assets/icon.svg",
+      "alt": "Логотип HOUSE",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

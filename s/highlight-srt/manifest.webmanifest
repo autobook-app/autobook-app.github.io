@@ -1,0 +1,33 @@
+{
+  "id": "/s/highlight-srt/",
+  "name": "ХАЙЛАЙТ",
+  "short_name": "HL",
+  "description": "Онлайн-запись в ХАЙЛАЙТ: выберите услугу и удобное окно за 30 секунд.",
+  "start_url": "/s/highlight-srt/",
+  "scope": "/s/highlight-srt/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/highlight-srt/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/highlight-srt/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/highlight-srt/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

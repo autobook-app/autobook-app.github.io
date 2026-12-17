@@ -1,0 +1,33 @@
+{
+  "id": "/s/lagom-avto/",
+  "name": "Lagom Avto",
+  "short_name": "Lagom Avto",
+  "description": "Онлайн-запись в Lagom Avto (Самара, ул. Аминева, 18А): полировка кузова, полная химчистка, предпродажная подготовка, нанопокрытия и PDR.",
+  "start_url": "/s/lagom-avto/",
+  "scope": "/s/lagom-avto/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/lagom-avto/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/lagom-avto/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/lagom-avto/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

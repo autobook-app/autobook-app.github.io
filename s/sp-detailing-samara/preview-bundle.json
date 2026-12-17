@@ -1,0 +1,266 @@
+{
+  "tenant": {
+    "id": "preview-sp-detailing-samara",
+    "slug": "sp-detailing-samara",
+    "name": "SP Автосервис и Детейлинг",
+    "short_name": "SP Детейлинг",
+    "tagline": "Полная оклейка в полиуретан Quantum PPF, антихром, полировка, химчистка, реставрация дисков и ТО",
+    "category_label": "Детейлинг и автосервис",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#F97316",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (917) 158-66-99",
+    "address": "Самара, ул. Алма-Атинская, 95В",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%90%D0%BB%D0%BC%D0%B0-%D0%90%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2095%D0%92",
+    "whatsapp": "+79171586699",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу услуги центра SP Автосервис и Детейлинг на Алма-Атинской, 95В и покажу свободные слоты для записи.",
+    "hero_image_url": "/s/sp-detailing-samara/assets/hero.jpg",
+    "logo_url": "/s/sp-detailing-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-sp-detailing-samara-ppf-antichrome-1",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "ppf-antichrome-1",
+      "name": "Бокс полиуретана PPF и антихрома №1",
+      "description": "Полная и локальная оклейка в полиуретан, защита экранов салона и антихром",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-sp-detailing-samara-polish-clean-2",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "polish-clean-2",
+      "name": "Бокс полировки, керамики и химчистки №2",
+      "description": "Восстановительная полировка кузова, керамика и глубокая химчистка с разбором",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-sp-detailing-samara-service-wheels-3",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "service-wheels-3",
+      "name": "Пост ТО, дисков и тюнинга №3",
+      "description": "Плановое ТО, правка/порошковая покраска дисков, чип-тюнинг и русификация",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-sp-detailing-samara-ppf-risk-zones",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "ppf-risk-zones",
+      "category": "Бронеплёнка и антихром",
+      "name": "Оклейка зон риска полиуретаном Quantum PPF (от)",
+      "short_description": "Бронирование капота, бампера, фар, крыльев, стоек и зон под ручками.",
+      "price_rub": 45000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": "/s/sp-detailing-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-sp-detailing-samara-ppf-antichrome-1"
+      ]
+    },
+    {
+      "id": "svc-sp-detailing-samara-total-antichrome",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "total-antichrome",
+      "category": "Бронеплёнка и антихром",
+      "name": "Тотальный антихром элементов кузова (от)",
+      "short_description": "Химическое вытравливание хрома, покраска и оклейка молдингов в чёрный глянец/мат.",
+      "price_rub": 14000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-sp-detailing-samara-ppf-antichrome-1"
+      ]
+    },
+    {
+      "id": "svc-sp-detailing-samara-body-polishing-ceramic",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "body-polishing-ceramic",
+      "category": "Полировка и химчистка",
+      "name": "Восстановительная полировка + защитное покрытие (от)",
+      "short_description": "Глубокая коррекция ЛКП и нанесение керамического состава / жидкого стекла.",
+      "price_rub": 16000,
+      "duration_minutes": 390,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/sp-detailing-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-sp-detailing-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-sp-detailing-samara-full-dry-clean",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "full-dry-clean",
+      "category": "Полировка и химчистка",
+      "name": "Детейлинг-химчистка салона с разбором (от)",
+      "short_description": "Полная очистка интерьера, сидений и ковролина с консервацией кожи и пластика.",
+      "price_rub": 10000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-sp-detailing-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-sp-detailing-samara-wheels-restoration",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "wheels-restoration",
+      "category": "Сервис и диски",
+      "name": "Порошковая покраска и алмазная проточка дисков (комплект от)",
+      "short_description": "Восстановление геометрии, пескоструй, порошковый окрас и проточка канта.",
+      "price_rub": 14000,
+      "duration_minutes": 480,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-sp-detailing-samara-service-wheels-3"
+      ]
+    },
+    {
+      "id": "svc-sp-detailing-samara-regular-maintenance",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "regular-maintenance",
+      "category": "Сервис и диски",
+      "name": "Плановое ТО и комплексная диагностика (от)",
+      "short_description": "Замена масла, фильтров, технических жидкостей и проверка ходовой части.",
+      "price_rub": 3500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-sp-detailing-samara-service-wheels-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-sp-detailing-samara-hero-main",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/sp-detailing-samara/assets/hero.jpg",
+      "alt": "Центр SP Автосервис и Детейлинг на Алма-Атинской в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-sp-detailing-samara-gallery-1",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/sp-detailing-samara/assets/ppf.jpg",
+      "alt": "Оклейка в полиуретан и антихром в SP Детейлинг",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-sp-detailing-samara-studio-logo",
+      "tenant_id": "preview-sp-detailing-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/sp-detailing-samara/assets/icon.svg",
+      "alt": "Логотип SP Детейлинг",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

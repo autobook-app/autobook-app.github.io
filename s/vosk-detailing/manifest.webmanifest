@@ -1,0 +1,33 @@
+{
+  "id": "/s/vosk-detailing/",
+  "name": "Детейлинг Воск (VOSK)",
+  "short_name": "VOSK",
+  "description": "Онлайн-запись в центр Детейлинг Воск / VOSK (Самара, Волжское шоссе, 104): защитные покрытия, керамика, твёрдый воск, полировка, химчистка и антигравийная плёнка.",
+  "start_url": "/s/vosk-detailing/",
+  "scope": "/s/vosk-detailing/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/vosk-detailing/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/vosk-detailing/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/vosk-detailing/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

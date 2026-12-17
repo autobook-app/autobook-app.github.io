@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-memo-tlt",
+    "slug": "memo-tlt",
+    "name": "MEMO Detailing Lab",
+    "short_name": "MEMO",
+    "tagline": "Эстетика и защита автомобиля в Тольятти: коррекция ЛКП, детейлинг-мойка и уход за кожей",
+    "category_label": "Лаборатория детейлинга",
+    "mode": "live",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#10B981",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (927) 751-94-49",
+    "address": "Тольятти, ул. Транспортная, 16, стр. 2",
+    "city": "Тольятти",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в MEMO Detailing Lab и найти свободное окно.",
+    "hero_image_url": "/s/memo-tlt/assets/hero.jpg",
+    "logo_url": "/s/memo-tlt/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-memo-tlt-bay-1",
+      "tenant_id": "preview-memo-tlt",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-memo-tlt-memo-wash",
+      "tenant_id": "preview-memo-tlt",
+      "code": "memo-wash",
+      "category": "Мойка",
+      "name": "Фирменная детейлинг-мойка MEMO",
+      "short_description": "Деликатная очистка ЛКП, дисков, насадок выхлопа и уборка интерьера.",
+      "price_rub": 2400,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/memo-tlt/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-memo-tlt-bay-1"
+      ]
+    },
+    {
+      "id": "svc-memo-tlt-lkp-correction",
+      "tenant_id": "preview-memo-tlt",
+      "code": "lkp-correction",
+      "category": "Кузов",
+      "name": "Восстановительная коррекция ЛКП",
+      "short_description": "Многоступенчатая полировка кузова без голограмм с финишной защитой.",
+      "price_rub": 11000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/memo-tlt/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-memo-tlt-bay-1"
+      ]
+    },
+    {
+      "id": "svc-memo-tlt-interior-detox",
+      "tenant_id": "preview-memo-tlt",
+      "code": "interior-detox",
+      "category": "Интерьер",
+      "name": "Химчистка и консервация салона",
+      "short_description": "Удаление сложных пятен, чистка кожи паром и матовый защитный крем.",
+      "price_rub": 8500,
+      "duration_minutes": 270,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/memo-tlt/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-memo-tlt-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-memo-tlt-hero-main",
+      "tenant_id": "preview-memo-tlt",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/memo-tlt/assets/hero.jpg",
+      "alt": "Бокс MEMO Detailing Lab",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-memo-tlt-gallery-1",
+      "tenant_id": "preview-memo-tlt",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/memo-tlt/assets/card1.jpg",
+      "alt": "Работы MEMO Detailing Lab",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-memo-tlt-studio-logo",
+      "tenant_id": "preview-memo-tlt",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/memo-tlt/assets/icon.svg",
+      "alt": "Логотип MEMO Detailing Lab",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

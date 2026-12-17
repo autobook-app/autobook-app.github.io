@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-polirovka43-kirov",
+    "slug": "polirovka43-kirov",
+    "name": "Полировка 43",
+    "short_name": "П43",
+    "tagline": "Больше 10 лет и 1000+ машин: полировка, защитные покрытия, антихром и оклейка",
+    "category_label": "Детейлинг-студия",
+    "mode": "live",
+    "timezone": "Europe/Kirov",
+    "currency": "RUB",
+    "accent_hex": "#22C55E",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (953) 130-56-56",
+    "address": "Киров, Мелькомбинатовский проезд, 7",
+    "city": "Киров",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Полировка 43 и найти свободное окно.",
+    "hero_image_url": "/s/polirovka43-kirov/assets/hero.jpg",
+    "logo_url": "/s/polirovka43-kirov/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-polirovka43-kirov-bay-1",
+      "tenant_id": "preview-polirovka43-kirov",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-polirovka43-kirov-polish-body",
+      "tenant_id": "preview-polirovka43-kirov",
+      "code": "polish-body",
+      "category": "Полировка",
+      "name": "Восстановительная полировка кузова",
+      "short_description": "Убираем паутинку и мелкие риски, возвращаем глубину цвета ЛКП.",
+      "price_rub": 12000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/polirovka43-kirov/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-polirovka43-kirov-bay-1"
+      ]
+    },
+    {
+      "id": "svc-polirovka43-kirov-ceramic",
+      "tenant_id": "preview-polirovka43-kirov",
+      "code": "ceramic",
+      "category": "Защита",
+      "name": "Керамическое покрытие 9H",
+      "short_description": "Гидрофобный слой на 1–2 года: грязь и реагенты не цепляются к кузову.",
+      "price_rub": 18000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/polirovka43-kirov/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-polirovka43-kirov-bay-1"
+      ]
+    },
+    {
+      "id": "svc-polirovka43-kirov-antichrome",
+      "tenant_id": "preview-polirovka43-kirov",
+      "code": "antichrome",
+      "category": "Оклейка",
+      "name": "Антихром молдингов и решётки",
+      "short_description": "Перекрашиваем хром в глянцевый или матовый чёрный плёнкой без покраски.",
+      "price_rub": 7000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/polirovka43-kirov/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-polirovka43-kirov-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-polirovka43-kirov-hero-main",
+      "tenant_id": "preview-polirovka43-kirov",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/polirovka43-kirov/assets/hero.jpg",
+      "alt": "Бокс Полировка 43",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-polirovka43-kirov-gallery-1",
+      "tenant_id": "preview-polirovka43-kirov",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/polirovka43-kirov/assets/card1.jpg",
+      "alt": "Работы Полировка 43",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-polirovka43-kirov-studio-logo",
+      "tenant_id": "preview-polirovka43-kirov",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/polirovka43-kirov/assets/icon.svg",
+      "alt": "Логотип Полировка 43",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

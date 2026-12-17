@@ -1,0 +1,269 @@
+{
+  "tenant": {
+    "id": "preview-avtomoyka-tut",
+    "slug": "avtomoyka-tut",
+    "name": "Автомойка. Тут",
+    "short_name": "Мойка.Тут",
+    "tagline": "Студия 3-фазной детейлинг-мойки, уборки салона, полировки и керамики в Самаре",
+    "category_label": "Детейлинг-мойка",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#22C55E",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (960) 833-00-35",
+    "address": "Самара, ул. Ташкентская, 175А",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2C%20175%D0%90",
+    "whatsapp": "+79608330035",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу записаться на 3-фазную мойку, комплекс или полировку в «Автомойка. Тут» (Ташкентская, 175А).",
+    "hero_image_url": "/s/avtomoyka-tut/assets/hero.jpg",
+    "logo_url": "/s/avtomoyka-tut/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-avtomoyka-tut-wash-post-1",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "wash-post-1",
+      "name": "Моечный пост №1",
+      "description": "3-фазная мойка, комплексы и деликатная уборка салона",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-avtomoyka-tut-wash-post-2",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "wash-post-2",
+      "name": "Моечный пост №2",
+      "description": "3-фазная мойка и быстрая защита кузова",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-avtomoyka-tut-detail-post-3",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "detail-post-3",
+      "name": "Детейлинг-бокс №3",
+      "description": "Полировка кузова, керамика и полная химчистка",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-avtomoyka-tut-wash-3phase-std",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "wash-3phase-std",
+      "category": "Мойка",
+      "name": "3-фазная мойка (стандарт)",
+      "short_description": "Бесконтактная фаза, бережная ручная мойка губкой, консервант и сушка без царапин.",
+      "price_rub": 1900,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 10,
+      "allow_multiday": false,
+      "image_url": "/s/avtomoyka-tut/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-avtomoyka-tut-wash-post-1",
+        "res-avtomoyka-tut-wash-post-2"
+      ]
+    },
+    {
+      "id": "svc-avtomoyka-tut-wash-3phase-complex",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "wash-3phase-complex",
+      "category": "Мойка",
+      "name": "3-фазный комплекс (кузов + салон)",
+      "short_description": "Полная 3-фазная мойка кузова, пылесос, влажная уборка пластика, стёкла и чернение резины.",
+      "price_rub": 2650,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtomoyka-tut/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-avtomoyka-tut-wash-post-1",
+        "res-avtomoyka-tut-wash-post-2"
+      ]
+    },
+    {
+      "id": "svc-avtomoyka-tut-detailed-cabin-cleaning",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "detailed-cabin-cleaning",
+      "category": "Салон",
+      "name": "Детализированная уборка салона",
+      "short_description": "Тщательная проработка всех воздуховодов, стыков, пластика, стёкол и ковриков кистями.",
+      "price_rub": 3000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-avtomoyka-tut-wash-post-1",
+        "res-avtomoyka-tut-detail-post-3"
+      ]
+    },
+    {
+      "id": "svc-avtomoyka-tut-body-polishing",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "body-polishing",
+      "category": "Детейлинг",
+      "name": "Полировка кузова (от)",
+      "short_description": "Восстановление блеска и удаление мелких царапин и риски после обычных моек.",
+      "price_rub": 8000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/avtomoyka-tut/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-avtomoyka-tut-detail-post-3"
+      ]
+    },
+    {
+      "id": "svc-avtomoyka-tut-ceramic-coating",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "ceramic-coating",
+      "category": "Детейлинг",
+      "name": "Керамическое покрытие кузова (от)",
+      "short_description": "Гидрофобная защита ЛКП, насыщенный цвет и лёгкая последующая мойка.",
+      "price_rub": 8000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/avtomoyka-tut/assets/ceramic.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-avtomoyka-tut-detail-post-3"
+      ]
+    },
+    {
+      "id": "svc-avtomoyka-tut-full-interior-dry-clean",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "full-interior-dry-clean",
+      "category": "Салон",
+      "name": "Полная химчистка салона (от)",
+      "short_description": "Глубокая химчистка сидений, ковролина, потолка и багажника с сушкой.",
+      "price_rub": 11000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-avtomoyka-tut-detail-post-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "08:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "08:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "08:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "08:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "08:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-avtomoyka-tut-hero-main",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/avtomoyka-tut/assets/hero.jpg",
+      "alt": "Бокс студии Автомойка. Тут в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-avtomoyka-tut-gallery-1",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/avtomoyka-tut/assets/ceramic.jpg",
+      "alt": "Гидрофоб и защита кузова в Автомойка. Тут",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-avtomoyka-tut-studio-logo",
+      "tenant_id": "preview-avtomoyka-tut",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/avtomoyka-tut/assets/icon.svg",
+      "alt": "Логотип Автомойка. Тут",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

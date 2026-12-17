@@ -1,0 +1,33 @@
+{
+  "id": "/s/detailing-sam/",
+  "name": "Детейлинг Сам",
+  "short_name": "Детейлинг Сам",
+  "description": "Онлайн-запись в студию Детейлинг Сам (Самара, ул. Авроры, 114А к8): комплексная мойка, химчистка со снятием сидений, полировка, керамика и бронеплёнка.",
+  "start_url": "/s/detailing-sam/",
+  "scope": "/s/detailing-sam/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/detailing-sam/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/detailing-sam/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/detailing-sam/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

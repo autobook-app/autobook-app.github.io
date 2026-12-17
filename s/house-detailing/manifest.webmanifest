@@ -1,0 +1,33 @@
+{
+  "id": "/s/house-detailing/",
+  "name": "Детейлинг-студия HOUSE",
+  "short_name": "HOUSE",
+  "description": "Онлайн-запись в детейлинг-студию HOUSE (Самара, ул. Арцыбушевская, 27А/1): полировка кузова и фар, керамика, химчистка и оклейка стёкол и кузова.",
+  "start_url": "/s/house-detailing/",
+  "scope": "/s/house-detailing/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/house-detailing/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/house-detailing/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/house-detailing/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

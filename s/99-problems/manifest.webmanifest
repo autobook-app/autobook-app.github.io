@@ -1,0 +1,33 @@
+{
+  "id": "/s/99-problems/",
+  "name": "99 Problems Detailing",
+  "short_name": "99 Problems",
+  "description": "Онлайн-запись в детейлинг-центр 99 Problems (Самара, ул. Клиническая, 154): детейлинг-мойка, полировка, химчистка, керамика, плёнка и шумоизоляция.",
+  "start_url": "/s/99-problems/",
+  "scope": "/s/99-problems/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/99-problems/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/99-problems/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/99-problems/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

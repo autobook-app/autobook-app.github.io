@@ -1,0 +1,267 @@
+{
+  "tenant": {
+    "id": "preview-one-design-samara",
+    "slug": "one-design-samara",
+    "name": "One Design Detailing",
+    "short_name": "One Design",
+    "tagline": "Антигравийная полиуретановая плёнка по точным лекалам, стайлинг и детейлинг на Московском шоссе",
+    "category_label": "Студия оклейки и детейлинга",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#3B82F6",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (927) 777-47-58",
+    "address": "Самара, Московское шоссе, 17",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2C%2017",
+    "whatsapp": "+79277774758",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу выбрать пакет защиты плёнкой или детейлинг-услугу в One Design (Московское шоссе, 17) и покажу свободные окна.",
+    "hero_image_url": "/s/one-design-samara/assets/hero.jpg",
+    "logo_url": "/s/one-design-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-one-design-samara-ppf-bay-1",
+      "tenant_id": "preview-one-design-samara",
+      "code": "ppf-bay-1",
+      "name": "Чистый бокс PPF и плоттера №1",
+      "description": "Оклейка полиуретановой бронеплёнкой по точным заводским лекалам",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-one-design-samara-ppf-bay-2",
+      "tenant_id": "preview-one-design-samara",
+      "code": "ppf-bay-2",
+      "name": "Бокс стайлинга и антихрома №2",
+      "description": "Бронирование оптики, глянцевой крыши, стоек и элементов интерьера",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-one-design-samara-detail-bay-3",
+      "tenant_id": "preview-one-design-samara",
+      "code": "detail-bay-3",
+      "name": "Бокс полировки и детейлинга №3",
+      "description": "Восстановительная полировка, керамика и глубокая химчистка салона",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-one-design-samara-ppf-minimal",
+      "tenant_id": "preview-one-design-samara",
+      "code": "ppf-minimal",
+      "category": "Антигравийная плёнка PPF",
+      "name": "Защита зон риска — пакет «Минимальный» (от)",
+      "short_description": "Полиуретановая плёнка по плоттерным лекалам: передняя часть, фары, зоны под ручками и зеркала.",
+      "price_rub": 38000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": "/s/one-design-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-one-design-samara-ppf-bay-1"
+      ]
+    },
+    {
+      "id": "svc-one-design-samara-ppf-extended",
+      "tenant_id": "preview-one-design-samara",
+      "code": "ppf-extended",
+      "category": "Антигравийная плёнка PPF",
+      "name": "Защита зон риска — пакет «Расширенный» (от)",
+      "short_description": "Полное бронирование ударной части кузова полиуретаном с подворотами без разбора на глаз.",
+      "price_rub": 82000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": "/s/one-design-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-one-design-samara-ppf-bay-1"
+      ]
+    },
+    {
+      "id": "svc-one-design-samara-headlights-ppf",
+      "tenant_id": "preview-one-design-samara",
+      "code": "headlights-ppf",
+      "category": "Антигравийная плёнка PPF",
+      "name": "Бронирование фар полиуретаном (от)",
+      "short_description": "Защита головной оптики от пескоструя, помутнения и камней на трассе.",
+      "price_rub": 1500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-one-design-samara-ppf-bay-2",
+        "res-one-design-samara-ppf-bay-1"
+      ]
+    },
+    {
+      "id": "svc-one-design-samara-salon-screens-ppf",
+      "tenant_id": "preview-one-design-samara",
+      "code": "salon-screens-ppf",
+      "category": "Стайлинг и салон",
+      "name": "Защита глянцевых консолей и экранов салона",
+      "short_description": "Оклейка мониторов и рояльного лака в салоне по точным заводским лекалам.",
+      "price_rub": 4500,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-one-design-samara-ppf-bay-2"
+      ]
+    },
+    {
+      "id": "svc-one-design-samara-body-polishing",
+      "tenant_id": "preview-one-design-samara",
+      "code": "body-polishing",
+      "category": "Полировка и уход",
+      "name": "Детейлинг-полировка кузова + керамика (от)",
+      "short_description": "Восстановление зеркальной глубины цвета и нанесение защитного состава.",
+      "price_rub": 15000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/one-design-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-one-design-samara-detail-bay-3"
+      ]
+    },
+    {
+      "id": "svc-one-design-samara-interior-dry-clean",
+      "tenant_id": "preview-one-design-samara",
+      "code": "interior-dry-clean",
+      "category": "Полировка и уход",
+      "name": "Комплексная химчистка салона (от)",
+      "short_description": "Глубокая очистка кожи, алькантары, текстиля и пластика премиальной химией.",
+      "price_rub": 9000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-one-design-samara-detail-bay-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-one-design-samara-hero-main",
+      "tenant_id": "preview-one-design-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/one-design-samara/assets/hero.jpg",
+      "alt": "Студия One Design на Московском шоссе в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-one-design-samara-gallery-1",
+      "tenant_id": "preview-one-design-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/one-design-samara/assets/ppf.jpg",
+      "alt": "Оклейка антигравийной плёнкой PPF в One Design",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-one-design-samara-studio-logo",
+      "tenant_id": "preview-one-design-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/one-design-samara/assets/icon.svg",
+      "alt": "Логотип One Design",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

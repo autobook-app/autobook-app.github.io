@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-vartika-sto-tmn",
+    "slug": "vartika-sto-tmn",
+    "name": "ВАРТИКА",
+    "short_name": "Вартика",
+    "tagline": "Ремонт подвески, замена масла в ДВС и АКПП, плановое ТО и склад запчастей на месте",
+    "category_label": "Автосервис и запчасти",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#DC2626",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (982) 988-56-28",
+    "address": "Тюмень, ул. Ветеранов труда, 34, стр. 1",
+    "city": "Тюмень",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в ВАРТИКА и найти свободное окно.",
+    "hero_image_url": "/s/vartika-sto-tmn/assets/hero.jpg",
+    "logo_url": "/s/vartika-sto-tmn/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-vartika-sto-tmn-bay-1",
+      "tenant_id": "preview-vartika-sto-tmn",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-vartika-sto-tmn-oil-akpp-dvs",
+      "tenant_id": "preview-vartika-sto-tmn",
+      "code": "oil-akpp-dvs",
+      "category": "Замена масла",
+      "name": "Замена масла в ДВС / АКПП с фильтрами",
+      "short_description": "Масла и расходники в наличии в нашем магазине, быстрая замена по записи.",
+      "price_rub": 1200,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vartika-sto-tmn/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-vartika-sto-tmn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-vartika-sto-tmn-suspension-repair",
+      "tenant_id": "preview-vartika-sto-tmn",
+      "code": "suspension-repair",
+      "category": "Подвеска",
+      "name": "Диагностика и ремонт ходовой части",
+      "short_description": "Замена ступичных подшипников, рычагов, стоек, шаровых и тормозных колодок.",
+      "price_rub": 1500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vartika-sto-tmn/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-vartika-sto-tmn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-vartika-sto-tmn-tire-service",
+      "tenant_id": "preview-vartika-sto-tmn",
+      "code": "tire-service",
+      "category": "Шиномонтаж",
+      "name": "Сезонный шиномонтаж и балансировка",
+      "short_description": "Переобувка комплекта 4 колёс с точной балансировкой и проверкой давления.",
+      "price_rub": 2000,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vartika-sto-tmn/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-vartika-sto-tmn-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-vartika-sto-tmn-hero-main",
+      "tenant_id": "preview-vartika-sto-tmn",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/vartika-sto-tmn/assets/hero.jpg",
+      "alt": "Бокс ВАРТИКА",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-vartika-sto-tmn-gallery-1",
+      "tenant_id": "preview-vartika-sto-tmn",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/vartika-sto-tmn/assets/card1.jpg",
+      "alt": "Работы ВАРТИКА",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-vartika-sto-tmn-studio-logo",
+      "tenant_id": "preview-vartika-sto-tmn",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/vartika-sto-tmn/assets/icon.svg",
+      "alt": "Логотип ВАРТИКА",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}
