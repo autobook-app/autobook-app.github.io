@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-vservice-tsentr-kuzovnogo-remonta-ekb",
+    "slug": "vservice-tsentr-kuzovnogo-remonta-ekb",
+    "name": "Vservice",
+    "short_name": "Vservice",
+    "tagline": "Кузовной ремонт, выправление вмятин с сохранением заводского окраса и защита ЛКП",
+    "category_label": "Центр кузовного ремонта",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#F97316",
+    "background_hex": "#0B0C10",
+    "phone": "+79018551155",
+    "address": "Екатеринбург, запись по предварительному согласованию",
+    "city": "Екатеринбург",
+    "map_url": null,
+    "whatsapp": "+79506545577",
+    "telegram": "https://t.me/vservice196",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Vservice и записаться на удобное время.",
+    "hero_image_url": "/s/vservice-tsentr-kuzovnogo-remonta-ekb/assets/hero.jpg",
+    "logo_url": "/s/vservice-tsentr-kuzovnogo-remonta-ekb/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-vservice-tsentr-kuzovnogo-remonta-ekb-bay-1",
+      "tenant_id": "preview-vservice-tsentr-kuzovnogo-remonta-ekb",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-vservice-tsentr-kuzovnogo-remonta-ekb-pdr-inspect",
+      "tenant_id": "preview-vservice-tsentr-kuzovnogo-remonta-ekb",
+      "code": "pdr-inspect",
+      "category": "Вмятины (PDR)",
+      "name": "Осмотр и удаление вмятин без покраски",
+      "short_description": "Выправление вмятин после парковки и града с сохранением родной краски.",
+      "price_rub": 3500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vservice-tsentr-kuzovnogo-remonta-ekb/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-vservice-tsentr-kuzovnogo-remonta-ekb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-vservice-tsentr-kuzovnogo-remonta-ekb-local-body",
+      "tenant_id": "preview-vservice-tsentr-kuzovnogo-remonta-ekb",
+      "code": "local-body",
+      "category": "Кузов",
+      "name": "Локальная полировка и уход за ЛКП",
+      "short_description": "Убираем притёртости, царапины на лаке и следы контакта.",
+      "price_rub": 6500,
+      "duration_minutes": 150,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vservice-tsentr-kuzovnogo-remonta-ekb/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-vservice-tsentr-kuzovnogo-remonta-ekb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-vservice-tsentr-kuzovnogo-remonta-ekb-ppf-protect",
+      "tenant_id": "preview-vservice-tsentr-kuzovnogo-remonta-ekb",
+      "code": "ppf-protect",
+      "category": "Защита",
+      "name": "Оклейка уязвимых элементов плёнкой",
+      "short_description": "Защита фар, капота, порогов и кромки крыши антигравийным полиуретаном.",
+      "price_rub": 14000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vservice-tsentr-kuzovnogo-remonta-ekb/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-vservice-tsentr-kuzovnogo-remonta-ekb-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-vservice-tsentr-kuzovnogo-remonta-ekb-hero-main",
+      "tenant_id": "preview-vservice-tsentr-kuzovnogo-remonta-ekb",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/vservice-tsentr-kuzovnogo-remonta-ekb/assets/hero.jpg",
+      "alt": "Бокс Vservice",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-vservice-tsentr-kuzovnogo-remonta-ekb-gallery-1",
+      "tenant_id": "preview-vservice-tsentr-kuzovnogo-remonta-ekb",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/vservice-tsentr-kuzovnogo-remonta-ekb/assets/card1.jpg",
+      "alt": "Работы Vservice",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-vservice-tsentr-kuzovnogo-remonta-ekb-studio-logo",
+      "tenant_id": "preview-vservice-tsentr-kuzovnogo-remonta-ekb",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/vservice-tsentr-kuzovnogo-remonta-ekb/assets/icon.svg",
+      "alt": "Логотип Vservice",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

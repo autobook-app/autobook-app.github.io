@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-service38-chel",
+    "slug": "service38-chel",
+    "name": "Автосервис 3/8\"",
+    "short_name": "3/8\"",
+    "tagline": "Честный ремонт и обслуживание иномарок в Челябинске: ДВС, подвеска, масла и сход-развал",
+    "category_label": "Ремонт иномарок",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#F43F5E",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (351) 220-20-64",
+    "address": "Челябинск, ул. Каслинская, 3А",
+    "city": "Челябинск",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Автосервис 3/8\" и найти свободное окно.",
+    "hero_image_url": "/s/service38-chel/assets/hero.jpg",
+    "logo_url": "/s/service38-chel/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-service38-chel-bay-1",
+      "tenant_id": "preview-service38-chel",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-service38-chel-chassis-diag",
+      "tenant_id": "preview-service38-chel",
+      "code": "chassis-diag",
+      "category": "Диагностика",
+      "name": "Диагностика ходовой и тормозной системы",
+      "short_description": "Проверка подвески на подъёмнике, рулевого управления и состояния приводов.",
+      "price_rub": 900,
+      "duration_minutes": 30,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/service38-chel/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-service38-chel-bay-1"
+      ]
+    },
+    {
+      "id": "svc-service38-chel-oil-kpp-engine",
+      "tenant_id": "preview-service38-chel",
+      "code": "oil-kpp-engine",
+      "category": "ТО и масла",
+      "name": "Замена масла в двигателе и КПП",
+      "short_description": "Быстрое техобслуживание со сбросом сервисного интервала и проверкой уровней.",
+      "price_rub": 1200,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/service38-chel/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-service38-chel-bay-1"
+      ]
+    },
+    {
+      "id": "svc-service38-chel-engine-susp",
+      "tenant_id": "preview-service38-chel",
+      "code": "engine-susp",
+      "category": "Ремонт",
+      "name": "Ремонт подвески, ГРМ и двигателя",
+      "short_description": "Слесарный ремонт иномарок с точным согласованием сметы до начала работ.",
+      "price_rub": 3500,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/service38-chel/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-service38-chel-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-service38-chel-hero-main",
+      "tenant_id": "preview-service38-chel",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/service38-chel/assets/hero.jpg",
+      "alt": "Бокс Автосервис 3/8\"",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-service38-chel-gallery-1",
+      "tenant_id": "preview-service38-chel",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/service38-chel/assets/card1.jpg",
+      "alt": "Работы Автосервис 3/8\"",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-service38-chel-studio-logo",
+      "tenant_id": "preview-service38-chel",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/service38-chel/assets/icon.svg",
+      "alt": "Логотип Автосервис 3/8\"",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

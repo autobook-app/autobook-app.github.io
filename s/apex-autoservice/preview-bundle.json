@@ -1,0 +1,229 @@
+{
+  "tenant": {
+    "id": "preview-apex-autoservice",
+    "slug": "apex-autoservice",
+    "name": "APEX Auto Service",
+    "short_name": "APEX",
+    "tagline": "Точное ТО, компьютерная диагностика и ремонт подвески без очередей",
+    "category_label": "Автосервис",
+    "mode": "preview",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#F59E0B",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (343) 290-44-10",
+    "address": "Екатеринбург, ул. Малышева, 128А, корпус 2",
+    "city": "Екатеринбург",
+    "map_url": "https://yandex.ru/maps/?text=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%9C%D0%B0%D0%BB%D1%8B%D1%88%D0%B5%D0%B2%D0%B0%20128",
+    "whatsapp": "+73432904410",
+    "telegram": "apex_autoservice_demo",
+    "ai_enabled": true,
+    "ai_welcome_message": "Добрый день! Подскажу стоимость ТО или диагностики и сразу покажу свободные подъёмники.",
+    "hero_image_url": "/s/apex-autoservice/assets/hero.jpg",
+    "logo_url": "/s/apex-autoservice/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-apex-autoservice-lift-1",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "lift-1",
+      "name": "Подъёмник №1 (ТО)",
+      "description": "Плановое обслуживание, масла, тормоза и подвеска",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-apex-autoservice-lift-2",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "lift-2",
+      "name": "Подъёмник №2 (Агрегаты)",
+      "description": "Сложный ремонт, замена ГРМ и сцепления",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-apex-autoservice-diag-post-3",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "diag-post-3",
+      "name": "Пост диагностики №3",
+      "description": "Дилерские сканеры, электрика и 3D сход-развал",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-apex-autoservice-scheduled-oil-to",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "scheduled-oil-to",
+      "category": "Плановое ТО",
+      "name": "Базовое ТО (масло + 3 фильтра)",
+      "short_description": "Замена моторного масла, масляного, воздушного и салонного фильтров + осмотр ходовой по 28 пунктам.",
+      "price_rub": 3900,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/apex-autoservice/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-apex-autoservice-lift-1",
+        "res-apex-autoservice-lift-2"
+      ]
+    },
+    {
+      "id": "svc-apex-autoservice-computer-diagnostics",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "computer-diagnostics",
+      "category": "Диагностика",
+      "name": "Компьютерная диагностика + эндоскопия",
+      "short_description": "Чтение всех блоков дилерским сканером, проверка коррекций, АКБ и осмотр подвески с фотоотчётом.",
+      "price_rub": 2800,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/apex-autoservice/assets/gallery-service.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-apex-autoservice-diag-post-3",
+        "res-apex-autoservice-lift-1"
+      ]
+    },
+    {
+      "id": "svc-apex-autoservice-brake-service-axle",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "brake-service-axle",
+      "category": "Тормоза и ходовая",
+      "name": "Замена дисков и колодок (1 ось)",
+      "short_description": "Чистка и смазка направляющих суппортов, проверка биения ступицы и контрольная прокачка.",
+      "price_rub": 5400,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/apex-autoservice/assets/gallery-service.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-apex-autoservice-lift-1",
+        "res-apex-autoservice-lift-2"
+      ]
+    },
+    {
+      "id": "svc-apex-autoservice-timing-chain-overhaul",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "timing-chain-overhaul",
+      "category": "Двигатель",
+      "name": "Замена комплекта цепи ГРМ (1–2 дня)",
+      "short_description": "Полный регламент замены цепи, натяжителей и прокладок с проверкой фаз газораспределения.",
+      "price_rub": 34000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": true,
+      "image_url": "/s/apex-autoservice/assets/hero.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-apex-autoservice-lift-2"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "08:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "08:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "08:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "08:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "08:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "09:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-apex-autoservice-hero-main",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/apex-autoservice/assets/hero.jpg",
+      "alt": "Ремонтный цех APEX Auto Service",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-apex-autoservice-gallery-1",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/apex-autoservice/assets/gallery-service.jpg",
+      "alt": "Обслуживание тормозной системы",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-apex-autoservice-studio-logo",
+      "tenant_id": "preview-apex-autoservice",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/apex-autoservice/assets/icon.svg",
+      "alt": "Логотип APEX Auto Service",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+    "slug": "tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+    "name": "Тонировка-челябинск.рф",
+    "short_name": "Тонировка-челябинск.рф",
+    "tagline": "Антигравийное бронирование полиуретаном, тонировка стёкол и защита оптики",
+    "category_label": "Бронирование и тонировка",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#8B5CF6",
+    "background_hex": "#0B0C10",
+    "phone": "+73517514550",
+    "address": "Челябинск, улица Братьев Кашириных, 44",
+    "city": "Челябинск",
+    "map_url": null,
+    "whatsapp": "+79514685915",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Тонировка-челябинск.рф и записаться на удобное время.",
+    "hero_image_url": "/s/tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz/assets/hero.jpg",
+    "logo_url": "/s/tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-bay-1",
+      "tenant_id": "preview-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-ppf-front",
+      "tenant_id": "preview-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+      "code": "ppf-front",
+      "category": "Бронеплёнка",
+      "name": "Бронирование зон риска полиуретаном",
+      "short_description": "Капот, бампер, фары, стойки и ниши ручек под прозрачную плёнку.",
+      "price_rub": 24000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-bay-1"
+      ]
+    },
+    {
+      "id": "svc-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-tinting",
+      "tenant_id": "preview-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+      "code": "tinting",
+      "category": "Тонировка",
+      "name": "Тонирование задней полусферы",
+      "short_description": "Атермальная и классическая плёнка без пыли и заломов с гарантией.",
+      "price_rub": 5500,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-bay-1"
+      ]
+    },
+    {
+      "id": "svc-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-glass-polish",
+      "tenant_id": "preview-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+      "code": "glass-polish",
+      "category": "Полировка",
+      "name": "Полировка кузова и фар",
+      "short_description": "Восстановление прозрачности оптики и свежести лака.",
+      "price_rub": 9500,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-hero-main",
+      "tenant_id": "preview-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz/assets/hero.jpg",
+      "alt": "Бокс Тонировка-челябинск.рф",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-gallery-1",
+      "tenant_id": "preview-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz/assets/card1.jpg",
+      "alt": "Работы Тонировка-челябинск.рф",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz-studio-logo",
+      "tenant_id": "preview-tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz/assets/icon.svg",
+      "alt": "Логотип Тонировка-челябинск.рф",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

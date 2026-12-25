@@ -1,0 +1,266 @@
+{
+  "tenant": {
+    "id": "preview-problesk-samara",
+    "slug": "problesk-samara",
+    "name": "ПроБлеск Детейлинг",
+    "short_name": "ПроБлеск",
+    "tagline": "Восстановительная полировка, керамика 9H, химчистка, PDR и оклейка плёнкой в Самаре",
+    "category_label": "Детейлинг-студия",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#06B6D4",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (995) 966-99-95",
+    "address": "Самара, ул. Лейтенанта Шмидта, 21Б",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9B%D0%B5%D0%B9%D1%82%D0%B5%D0%BD%D0%B0%D0%BD%D1%82%D0%B0%20%D0%A8%D0%BC%D0%B8%D0%B4%D1%82%D0%B0%2C%2021%D0%91",
+    "whatsapp": "+79959669995",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Помогу подобрать услугу в студии ПроБлеск (Самара) и покажу свободные окна.",
+    "hero_image_url": "/s/problesk-samara/assets/hero.jpg",
+    "logo_url": "/s/problesk-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-problesk-samara-polish-bay-1",
+      "tenant_id": "preview-problesk-samara",
+      "code": "polish-bay-1",
+      "name": "Бокс полировки №1",
+      "description": "Восстановительная полировка, керамика и антидождь",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-problesk-samara-clean-pdr-2",
+      "tenant_id": "preview-problesk-samara",
+      "code": "clean-pdr-2",
+      "name": "Бокс химчистки и PDR №2",
+      "description": "Полная/частичная химчистка салона и удаление вмятин без покраски",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-problesk-samara-ppf-bay-3",
+      "tenant_id": "preview-problesk-samara",
+      "code": "ppf-bay-3",
+      "name": "Пост бронеплёнки №3",
+      "description": "Антигравийная полиуретановая плёнка на зоны риска и кузов",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-problesk-samara-restorative-polish",
+      "tenant_id": "preview-problesk-samara",
+      "code": "restorative-polish",
+      "category": "Полировка и керамика",
+      "name": "Восстановительная полировка кузова (от)",
+      "short_description": "Удаление до 95% царапин, риски и помутнений лака с замером толщины покрытия.",
+      "price_rub": 9500,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/problesk-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-problesk-samara-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-problesk-samara-ceramic-coating",
+      "tenant_id": "preview-problesk-samara",
+      "code": "ceramic-coating",
+      "category": "Полировка и керамика",
+      "name": "Нанесение керамики 9H (от)",
+      "short_description": "Зеркальный блеск, сильный гидрофоб и защита кузова от химии и реагентов.",
+      "price_rub": 10000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/problesk-samara/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-problesk-samara-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-problesk-samara-full-dry-cleaning",
+      "tenant_id": "preview-problesk-samara",
+      "code": "full-dry-cleaning",
+      "category": "Химчистка и PDR",
+      "name": "Полная химчистка салона (от)",
+      "short_description": "Деликатная чистка сидений, потолка, ковролина, пластика и багажника.",
+      "price_rub": 8500,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-problesk-samara-clean-pdr-2"
+      ]
+    },
+    {
+      "id": "svc-problesk-samara-partial-dry-cleaning",
+      "tenant_id": "preview-problesk-samara",
+      "code": "partial-dry-cleaning",
+      "category": "Химчистка и PDR",
+      "name": "Частичная химчистка (сиденья / потолок)",
+      "short_description": "Локальное удаление пятен и загрязнений выбранной зоны салона.",
+      "price_rub": 3000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-problesk-samara-clean-pdr-2"
+      ]
+    },
+    {
+      "id": "svc-problesk-samara-pdr-dent-removal",
+      "tenant_id": "preview-problesk-samara",
+      "code": "pdr-dent-removal",
+      "category": "Химчистка и PDR",
+      "name": "Удаление вмятин без покраски PDR (от)",
+      "short_description": "Аккуратное выправление вмятин с сохранением заводского ЛКП.",
+      "price_rub": 2000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-problesk-samara-clean-pdr-2"
+      ]
+    },
+    {
+      "id": "svc-problesk-samara-ppf-armor",
+      "tenant_id": "preview-problesk-samara",
+      "code": "ppf-armor",
+      "category": "Бронеплёнка",
+      "name": "Оклейка полиуретановой плёнкой (зоны риска от)",
+      "short_description": "Защита капота, бампера, фар и крыльев от сколов на трассе.",
+      "price_rub": 45000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-problesk-samara-ppf-bay-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-problesk-samara-hero-main",
+      "tenant_id": "preview-problesk-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/problesk-samara/assets/hero.jpg",
+      "alt": "Студия ПроБлеск Детейлинг в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-problesk-samara-gallery-1",
+      "tenant_id": "preview-problesk-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/problesk-samara/assets/ceramic.jpg",
+      "alt": "Гидрофобный эффект керамического покрытия",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-problesk-samara-studio-logo",
+      "tenant_id": "preview-problesk-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/problesk-samara/assets/icon.svg",
+      "alt": "Логотип ПроБлеск",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

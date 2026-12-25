@@ -1,0 +1,33 @@
+{
+  "id": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/",
+  "name": "Prosvet, мастерская по детейлингу, тонировке и оклейке автомобилей",
+  "short_name": "Prosvet, мастерская",
+  "description": "Онлайн-запись в Prosvet, мастерская по детейлингу, тонировке и оклейке автомобилей: выберите услугу и удобное окно за 30 секунд.",
+  "start_url": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/",
+  "scope": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

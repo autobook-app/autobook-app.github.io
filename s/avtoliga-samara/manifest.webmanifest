@@ -1,0 +1,33 @@
+{
+  "id": "/s/avtoliga-samara/",
+  "name": "Студия детейлинга АВТОЛИГА",
+  "short_name": "АВТОЛИГА",
+  "description": "Онлайн-запись в студию АВТОЛИГА (Самара, ул. Молодёжная, 4А): бронирование полиуретановой плёнкой, керамика, полировка и локальный ремонт.",
+  "start_url": "/s/avtoliga-samara/",
+  "scope": "/s/avtoliga-samara/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/avtoliga-samara/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/avtoliga-samara/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/avtoliga-samara/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

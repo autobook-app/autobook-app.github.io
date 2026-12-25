@@ -1,0 +1,287 @@
+{
+  "tenant": {
+    "id": "preview-99-problems",
+    "slug": "99-problems",
+    "name": "99 Problems Detailing",
+    "short_name": "99 Problems",
+    "tagline": "Детейлинг-мойка, полировка, керамика, химчистка, оклейка плёнкой и шумка в Самаре",
+    "category_label": "Детейлинг-центр",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#EF4444",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (917) 123-00-99",
+    "address": "Самара, ул. Клиническая, 154",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9A%D0%BB%D0%B8%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%2C%20154",
+    "whatsapp": "+79171230099",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Подскажу цены 99 Problems в Самаре и найду свободное окно в боксе.",
+    "hero_image_url": "/s/99-problems/assets/hero.jpg",
+    "logo_url": "/s/99-problems/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-99-problems-wash-bay-1",
+      "tenant_id": "preview-99-problems",
+      "code": "wash-bay-1",
+      "name": "Мокрый бокс №1",
+      "description": "Детейлинг-мойка, очистка кузова и химчистка",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-99-problems-polish-bay-2",
+      "tenant_id": "preview-99-problems",
+      "code": "polish-bay-2",
+      "name": "Бокс полировки и керамики №2",
+      "description": "Полировка кузова/фар и нанесение защитных составов",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-99-problems-ppf-bay-3",
+      "tenant_id": "preview-99-problems",
+      "code": "ppf-bay-3",
+      "name": "Бокс плёнки и шумки №3",
+      "description": "Оклейка полиуретановой плёнкой и шумоизоляция",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-99-problems-detailing-wash",
+      "tenant_id": "preview-99-problems",
+      "code": "detailing-wash",
+      "category": "Мойка и уход",
+      "name": "3-фазная детейлинг-мойка",
+      "short_description": "Деликатная мойка кузова, дисков, арок и проёмов с турбосушкой и защитным кварцем.",
+      "price_rub": 2500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/99-problems/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-99-problems-wash-bay-1"
+      ]
+    },
+    {
+      "id": "svc-99-problems-body-polishing",
+      "tenant_id": "preview-99-problems",
+      "code": "body-polishing",
+      "category": "Полировка и защита",
+      "name": "Восстановительная полировка кузова (от)",
+      "short_description": "Удаление риски, голограмм и царапин с замером ЛКП и контролем под студийным светом.",
+      "price_rub": 10000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/99-problems/assets/polish.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-99-problems-polish-bay-2"
+      ]
+    },
+    {
+      "id": "svc-99-problems-ceramic-9h",
+      "tenant_id": "preview-99-problems",
+      "code": "ceramic-9h",
+      "category": "Полировка и защита",
+      "name": "Керамическое покрытие кузова (от)",
+      "short_description": "Стойкая защита кузова от дорожных реагентов, соли и выгорания с глубоким блеском.",
+      "price_rub": 12000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/99-problems/assets/polish.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-99-problems-polish-bay-2"
+      ]
+    },
+    {
+      "id": "svc-99-problems-interior-dry-clean",
+      "tenant_id": "preview-99-problems",
+      "code": "interior-dry-clean",
+      "category": "Салон",
+      "name": "Детейлинг-химчистка салона (от)",
+      "short_description": "Глубокая чистка кожи, текстиля, потолка и багажника с консервацией пластика.",
+      "price_rub": 9000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-99-problems-wash-bay-1",
+        "res-99-problems-polish-bay-2"
+      ]
+    },
+    {
+      "id": "svc-99-problems-headlights-polish",
+      "tenant_id": "preview-99-problems",
+      "code": "headlights-polish",
+      "category": "Полировка и защита",
+      "name": "Полировка фар (пара)",
+      "short_description": "Возвращение прозрачности оптики и защита от помутнения.",
+      "price_rub": 2000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-99-problems-polish-bay-2"
+      ]
+    },
+    {
+      "id": "svc-99-problems-ppf-risk-zones",
+      "tenant_id": "preview-99-problems",
+      "code": "ppf-risk-zones",
+      "category": "Плёнка и шумка",
+      "name": "Оклейка зон риска плёнкой PPF (от)",
+      "short_description": "Защита передней части авто полиуретановой плёнкой от сколов и пескоструя.",
+      "price_rub": 45000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-99-problems-ppf-bay-3"
+      ]
+    },
+    {
+      "id": "svc-99-problems-soundproofing",
+      "tenant_id": "preview-99-problems",
+      "code": "soundproofing",
+      "category": "Плёнка и шумка",
+      "name": "Шумоизоляция салона (от)",
+      "short_description": "Многослойная вибро- и шумоизоляция для максимальной тишины в салоне.",
+      "price_rub": 25000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 7,
+      "resource_ids": [
+        "res-99-problems-ppf-bay-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-99-problems-hero-main",
+      "tenant_id": "preview-99-problems",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/99-problems/assets/hero.jpg",
+      "alt": "Бокс детейлинг-центра 99 Problems в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-99-problems-gallery-1",
+      "tenant_id": "preview-99-problems",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/99-problems/assets/polish.jpg",
+      "alt": "Полировка и керамика в 99 Problems",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-99-problems-studio-logo",
+      "tenant_id": "preview-99-problems",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/99-problems/assets/icon.svg",
+      "alt": "Логотип 99 Problems",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

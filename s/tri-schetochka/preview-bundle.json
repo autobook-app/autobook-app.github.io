@@ -1,0 +1,266 @@
+{
+  "tenant": {
+    "id": "preview-tri-schetochka",
+    "slug": "tri-schetochka",
+    "name": "Три-Щёточка Детейлинг",
+    "short_name": "Три-Щёточка",
+    "tagline": "Глубокая химчистка и реставрация кожи LeTech, полировка кузова, керамика и плёнка на 9-й просеке",
+    "category_label": "Студия детейлинга и химчистки",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#14B8A6",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (999) 172-87-24",
+    "address": "Самара, 9-я просека, 2-я линия, 18А",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%209-%D1%8F%20%D0%BF%D1%80%D0%BE%D1%81%D0%B5%D0%BA%D0%B0%2C%202-%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%2C%2018%D0%90",
+    "whatsapp": "+79991728724",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу цены студии Три-Щёточка на 9-й просеке на химчистку, реставрацию кожи, полировку или плёнку и найду удобное время.",
+    "hero_image_url": "/s/tri-schetochka/assets/hero.jpg",
+    "logo_url": "/s/tri-schetochka/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-tri-schetochka-clean-leather-1",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "clean-leather-1",
+      "name": "Бокс химчистки и реставрации кожи №1",
+      "description": "Детейлинг-химчистка салона и уход за кожей по технологии LeTech",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-tri-schetochka-polish-ceramic-2",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "polish-ceramic-2",
+      "name": "Бокс полировки и керамики №2",
+      "description": "Полировка кузова и фар, нанесение керамических защитных составов",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-tri-schetochka-ppf-vinyl-3",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "ppf-vinyl-3",
+      "name": "Пост защитной и виниловой плёнки №3",
+      "description": "Оклейка полиуретановой и виниловой плёнкой кузова и зон риска",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-tri-schetochka-full-dry-clean",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "full-dry-clean",
+      "category": "Химчистка и кожа LeTech",
+      "name": "Комплексная химчистка салона (от)",
+      "short_description": "Тщательная чистка сидений, ковролина, потолка и пластика с деликатной сушкой.",
+      "price_rub": 7500,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/tri-schetochka/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-tri-schetochka-clean-leather-1"
+      ]
+    },
+    {
+      "id": "svc-tri-schetochka-leather-letech",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "leather-letech",
+      "category": "Химчистка и кожа LeTech",
+      "name": "Чистка и реставрация кожи LeTech (от)",
+      "short_description": "Бережное восстановление эластичности, матовости и цвета кожаных сидений и руля.",
+      "price_rub": 2500,
+      "duration_minutes": 150,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 20,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-tri-schetochka-clean-leather-1"
+      ]
+    },
+    {
+      "id": "svc-tri-schetochka-body-polishing",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "body-polishing",
+      "category": "Полировка и защита",
+      "name": "Полировка кузова автомобиля (от)",
+      "short_description": "Восстановление глубокого блеска лака, удаление мелкой риски и помутнений.",
+      "price_rub": 5000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/tri-schetochka/assets/polish.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-tri-schetochka-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-tri-schetochka-ceramic-coating",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "ceramic-coating",
+      "category": "Полировка и защита",
+      "name": "Защитное керамическое покрытие (от)",
+      "short_description": "Стойкий гидрофоб, карамельный блеск и защита кузова от агрессивной среды.",
+      "price_rub": 4900,
+      "duration_minutes": 210,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/tri-schetochka/assets/polish.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-tri-schetochka-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-tri-schetochka-headlights-polish",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "headlights-polish",
+      "category": "Полировка и защита",
+      "name": "Полировка фар (пара)",
+      "short_description": "Удаление матового налёта и возвращение полной светопропускаемости оптики.",
+      "price_rub": 1500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-tri-schetochka-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-tri-schetochka-ppf-elements",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "ppf-elements",
+      "category": "Защитная плёнка",
+      "name": "Оклейка полиуретановой / виниловой плёнкой (от)",
+      "short_description": "Защита уязвимых элементов и зон риска от сколов, царапин и пескоструя.",
+      "price_rub": 9000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-tri-schetochka-ppf-vinyl-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-tri-schetochka-hero-main",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/tri-schetochka/assets/hero.jpg",
+      "alt": "Студия Три-Щёточка на 9-й просеке в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-tri-schetochka-gallery-1",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/tri-schetochka/assets/polish.jpg",
+      "alt": "Полировка и защита кузова в Три-Щёточка",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-tri-schetochka-studio-logo",
+      "tenant_id": "preview-tri-schetochka",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/tri-schetochka/assets/icon.svg",
+      "alt": "Логотип Три-Щёточка",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

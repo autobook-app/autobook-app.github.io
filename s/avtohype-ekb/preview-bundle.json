@@ -1,0 +1,178 @@
+{
+  "tenant": {
+    "id": "preview-avtohype-ekb",
+    "slug": "avtohype-ekb",
+    "name": "АвтоХайп",
+    "short_name": "АвтоХайп",
+    "tagline": "Профессиональный уход и обслуживание автомобиля по предварительной записи",
+    "category_label": "Автосервис",
+    "mode": "preview",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#F59E0B",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (900) 000-00-00",
+    "address": "Екатеринбург, ул. Примерная, 1",
+    "city": "Екатеринбург",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в АвтоХайп и найти свободное окно.",
+    "hero_image_url": "/s/avtohype-ekb/assets/hero.svg",
+    "logo_url": "/s/avtohype-ekb/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-avtohype-ekb-bay-1",
+      "tenant_id": "preview-avtohype-ekb",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-avtohype-ekb-diagnostics",
+      "tenant_id": "preview-avtohype-ekb",
+      "code": "diagnostics",
+      "category": "Диагностика",
+      "name": "Защитные плёнки",
+      "short_description": "Чтение ошибок, проверка блоков управления и ходовой части.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtohype-ekb/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-avtohype-ekb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtohype-ekb-oil-change",
+      "tenant_id": "preview-avtohype-ekb",
+      "code": "oil-change",
+      "category": "ТО",
+      "name": "Полировка и химчистка",
+      "short_description": "Замена масла ДВС, масляного и воздушного фильтров.",
+      "price_rub": 1800,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtohype-ekb/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-avtohype-ekb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtohype-ekb-suspension",
+      "tenant_id": "preview-avtohype-ekb",
+      "code": "suspension",
+      "category": "Ремонт",
+      "name": "Комплексный уход",
+      "short_description": "Проверка подвески на подъёмнике и замена изношенных узлов.",
+      "price_rub": 2500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtohype-ekb/assets/hero.svg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-avtohype-ekb-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-avtohype-ekb-hero-main",
+      "tenant_id": "preview-avtohype-ekb",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/avtohype-ekb/assets/hero.svg",
+      "alt": "Обложка АвтоХайп",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-avtohype-ekb-studio-logo",
+      "tenant_id": "preview-avtohype-ekb",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/avtohype-ekb/assets/icon.svg",
+      "alt": "Логотип АвтоХайп",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

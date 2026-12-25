@@ -1,0 +1,1208 @@
+[
+  {
+    "slug": "99-problems",
+    "name": "99 Problems Detailing",
+    "shortName": "99 Problems",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Самара",
+    "accentHex": "#EF4444",
+    "mode": "preview"
+  },
+  {
+    "slug": "a3-deteyling-studiya-nsk",
+    "name": "А3",
+    "shortName": "А3",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Новосибирск",
+    "accentHex": "#EC4899",
+    "mode": "live"
+  },
+  {
+    "slug": "aa-premium-samara",
+    "name": "AA Premium Detailing",
+    "shortName": "AA Premium",
+    "categoryLabel": "Центр премиум-детейлинга",
+    "city": "Самара",
+    "accentHex": "#D4AF37",
+    "mode": "preview"
+  },
+  {
+    "slug": "admiral-avto-avtotehtsentr-kazan",
+    "name": "Адмирал Авто",
+    "shortName": "Адмирал Авто",
+    "categoryLabel": "Автотехцентр",
+    "city": "Казань",
+    "accentHex": "#E11D48",
+    "mode": "live"
+  },
+  {
+    "slug": "amg-detailing-perm",
+    "name": "Детейлинг студия АМГ",
+    "shortName": "АМГ",
+    "categoryLabel": "Премиум-детейлинг",
+    "city": "Пермь",
+    "accentHex": "#E11D48",
+    "mode": "live"
+  },
+  {
+    "slug": "ams-detailing-samara",
+    "name": "AMS Detailing",
+    "shortName": "AMS",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Самара",
+    "accentHex": "#0EA5E9",
+    "mode": "preview"
+  },
+  {
+    "slug": "apex-autoservice",
+    "name": "APEX Auto Service",
+    "shortName": "APEX",
+    "categoryLabel": "Автосервис",
+    "city": "Екатеринбург",
+    "accentHex": "#F59E0B",
+    "mode": "preview"
+  },
+  {
+    "slug": "art-garage-samara",
+    "name": "Арт-Гараж Детейлинг",
+    "shortName": "Арт-Гараж",
+    "categoryLabel": "Детейлинг и тюнинг-центр",
+    "city": "Самара",
+    "accentHex": "#DC2626",
+    "mode": "preview"
+  },
+  {
+    "slug": "auto-custom-deteyling-tsentr-chel",
+    "name": "Auto Custom, детейлинг-центр",
+    "shortName": "Auto Custom,",
+    "categoryLabel": "Автосервис",
+    "city": "Челябинск",
+    "accentHex": "#8B5CF6",
+    "mode": "live"
+  },
+  {
+    "slug": "auto-katana-ufa",
+    "name": "Auto Katana Studio",
+    "shortName": "Auto",
+    "categoryLabel": "Автосервис",
+    "city": "Уфа",
+    "accentHex": "#EF4444",
+    "mode": "preview"
+  },
+  {
+    "slug": "autopro63-samara",
+    "name": "AutoPro63 Детейлинг и PDR",
+    "shortName": "AutoPro63",
+    "categoryLabel": "Студия PDR и детейлинга",
+    "city": "Самара",
+    "accentHex": "#EF4444",
+    "mode": "preview"
+  },
+  {
+    "slug": "autoremount-service-avtoservis-chel",
+    "name": "AutoRemount-Service",
+    "shortName": "AutoRemount-Service",
+    "categoryLabel": "Автосервис",
+    "city": "Челябинск",
+    "accentHex": "#22C55E",
+    "mode": "live"
+  },
+  {
+    "slug": "avto-kep-avtoservis-nsk",
+    "name": "Авто-Кэп",
+    "shortName": "Авто-Кэп",
+    "categoryLabel": "Автосервис",
+    "city": "Новосибирск",
+    "accentHex": "#F43F5E",
+    "mode": "live"
+  },
+  {
+    "slug": "avto-ton-deteyling-studiya-ekb",
+    "name": "Авто тон",
+    "shortName": "Авто тон",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Екатеринбург",
+    "accentHex": "#3B82F6",
+    "mode": "live"
+  },
+  {
+    "slug": "avtohayp-tyuning-atele-ekb",
+    "name": "АвтоХайп, тюнинг-ателье",
+    "shortName": "АвтоХайп, тюнинг-ате",
+    "categoryLabel": "Шиномонтаж",
+    "city": "Екатеринбург",
+    "accentHex": "#3B82F6",
+    "mode": "live"
+  },
+  {
+    "slug": "avtohype-ekb",
+    "name": "АвтоХайп",
+    "shortName": "АвтоХайп",
+    "categoryLabel": "Автосервис",
+    "city": "Екатеринбург",
+    "accentHex": "#F59E0B",
+    "mode": "preview"
+  },
+  {
+    "slug": "avtokontinent-tmn",
+    "name": "АВТОКОНТИНЕНТ",
+    "shortName": "Континент",
+    "categoryLabel": "Автотехцентр",
+    "city": "Тюмень",
+    "accentHex": "#2563EB",
+    "mode": "live"
+  },
+  {
+    "slug": "avtokrepeg-samara",
+    "name": "Автокрепеж",
+    "shortName": "Автокрепеж",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#F59E0B",
+    "mode": "preview"
+  },
+  {
+    "slug": "avtolab-tehtsentr-nsk",
+    "name": "Автолаб, техцентр",
+    "shortName": "Автолаб, техцентр",
+    "categoryLabel": "Автосервис",
+    "city": "Новосибирск",
+    "accentHex": "#22C55E",
+    "mode": "live"
+  },
+  {
+    "slug": "avtoliga-samara",
+    "name": "Студия детейлинга АВТОЛИГА",
+    "shortName": "АВТОЛИГА",
+    "categoryLabel": "Студия детейлинга",
+    "city": "Самара",
+    "accentHex": "#3B82F6",
+    "mode": "preview"
+  },
+  {
+    "slug": "avtoliga-tehtsentr-kazan",
+    "name": "Автолига, техцентр",
+    "shortName": "Автолига, техцентр",
+    "categoryLabel": "Шиномонтаж",
+    "city": "Казань",
+    "accentHex": "#EAB308",
+    "mode": "live"
+  },
+  {
+    "slug": "avtomoyka-tut",
+    "name": "Автомойка. Тут",
+    "shortName": "Мойка.Тут",
+    "categoryLabel": "Детейлинг-мойка",
+    "city": "Самара",
+    "accentHex": "#22C55E",
+    "mode": "preview"
+  },
+  {
+    "slug": "avtookey-samara",
+    "name": "АвтоОкей",
+    "shortName": "АвтоОкей",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#16A34A",
+    "mode": "preview"
+  },
+  {
+    "slug": "avtopodbor-66-tsentr-kuzovnogo-remonta-ekb",
+    "name": "Автоподбор 66, центр кузовного ремонта",
+    "shortName": "Автоподбор 66,",
+    "categoryLabel": "Автосервис",
+    "city": "Екатеринбург",
+    "accentHex": "#F43F5E",
+    "mode": "live"
+  },
+  {
+    "slug": "avtosensey-samara",
+    "name": "АвтоСенсей Детейлинг",
+    "shortName": "АвтоСенсей",
+    "categoryLabel": "Детейлинг и автостекло",
+    "city": "Самара",
+    "accentHex": "#E11D48",
+    "mode": "preview"
+  },
+  {
+    "slug": "avtoservis-samara",
+    "name": "Автосервис",
+    "shortName": "Автосервис",
+    "categoryLabel": "Автосервис и шиномонтаж",
+    "city": "Самара",
+    "accentHex": "#10B981",
+    "mode": "preview"
+  },
+  {
+    "slug": "avtosmak-servisnaya-firma-chel",
+    "name": "АвтоСмак, сервисная фирма",
+    "shortName": "АвтоСмак, сервисная",
+    "categoryLabel": "Автосервис",
+    "city": "Челябинск",
+    "accentHex": "#EAB308",
+    "mode": "live"
+  },
+  {
+    "slug": "avtostil-avtotsentr-bronirovaniya-tonirovaniya-r",
+    "name": "АвтоСтиль, автоцентр бронирования, тонирования, ремонта стекла",
+    "shortName": "АвтоСтиль, автоцентр",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Челябинск",
+    "accentHex": "#F97316",
+    "mode": "live"
+  },
+  {
+    "slug": "aziat-avto-samara",
+    "name": "АЗИАТ АВТО",
+    "shortName": "АЗИАТ",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#EA580C",
+    "mode": "preview"
+  },
+  {
+    "slug": "bezpokraski-v8-tsentr-kuzovnogo-remonta-i-deteyl",
+    "name": "Bezpokraski V8",
+    "shortName": "Bezpokraski V8",
+    "categoryLabel": "Центр кузовного ремонта и детейлинга",
+    "city": "Казань",
+    "accentHex": "#E11D48",
+    "mode": "live"
+  },
+  {
+    "slug": "blesk-team-96-studiya-deteylinga-ekb",
+    "name": "Blesk Team 96",
+    "shortName": "Blesk Team",
+    "categoryLabel": "Студия детейлинга",
+    "city": "Екатеринбург",
+    "accentHex": "#14B8A6",
+    "mode": "live"
+  },
+  {
+    "slug": "brat-proizvodstvennyy-tseh-nsk",
+    "name": "Брат, производственный цех",
+    "shortName": "Брат, производственн",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Новосибирск",
+    "accentHex": "#EC4899",
+    "mode": "live"
+  },
+  {
+    "slug": "btc-detailing-car-wash-studiya-deteylinga-ekb",
+    "name": "BTC | Detailing & Car Wash",
+    "shortName": "BTC |",
+    "categoryLabel": "Студия детейлинга",
+    "city": "Екатеринбург",
+    "accentHex": "#EAB308",
+    "mode": "live"
+  },
+  {
+    "slug": "carbro22-brn",
+    "name": "CARBRO22",
+    "shortName": "CARBRO",
+    "categoryLabel": "Автомойка и детейлинг",
+    "city": "Барнаул",
+    "accentHex": "#EAB308",
+    "mode": "live"
+  },
+  {
+    "slug": "carhub-samara",
+    "name": "CarHub",
+    "shortName": "CarHub",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#3B82F6",
+    "mode": "preview"
+  },
+  {
+    "slug": "carzone-samara",
+    "name": "CarZone",
+    "shortName": "CarZone",
+    "categoryLabel": "Детейлинг-мойка",
+    "city": "Самара",
+    "accentHex": "#3B82F6",
+    "mode": "preview"
+  },
+  {
+    "slug": "chistodom-demo",
+    "name": "ЧистоДом Химчистка",
+    "shortName": "ЧистоДом",
+    "categoryLabel": "Химчистка мебели и клининг",
+    "city": "Самара",
+    "accentHex": "#2563EB",
+    "mode": "live"
+  },
+  {
+    "slug": "cleanlook-samara",
+    "name": "Cleanlook",
+    "shortName": "Cleanlook",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#10B981",
+    "mode": "preview"
+  },
+  {
+    "slug": "cto-kurgan",
+    "name": "Автосервис ЦТО",
+    "shortName": "ЦТО",
+    "categoryLabel": "СТО и техобслуживание",
+    "city": "Курган",
+    "accentHex": "#3B82F6",
+    "mode": "live"
+  },
+  {
+    "slug": "darkside-samara",
+    "name": "Dark Side",
+    "shortName": "Dark",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#6366F1",
+    "mode": "preview"
+  },
+  {
+    "slug": "delfin-avtomoyka-kazan",
+    "name": "Дельфин",
+    "shortName": "Дельфин",
+    "categoryLabel": "Автомойка",
+    "city": "Казань",
+    "accentHex": "#F97316",
+    "mode": "live"
+  },
+  {
+    "slug": "departament-detailing",
+    "name": "Департамент Детейлинга",
+    "shortName": "Департамент",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#F59E0B",
+    "mode": "preview"
+  },
+  {
+    "slug": "desbo-samara",
+    "name": "DESBO",
+    "shortName": "DESBO",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#9333EA",
+    "mode": "preview"
+  },
+  {
+    "slug": "detailing-1806-krd",
+    "name": "Детейлинг-центр 1806",
+    "shortName": "Детейлинг-центр",
+    "categoryLabel": "Автосервис",
+    "city": "Краснодар",
+    "accentHex": "#F97316",
+    "mode": "preview"
+  },
+  {
+    "slug": "detailing-ru-srt",
+    "name": "Детейлинг РУ",
+    "shortName": "РУ",
+    "categoryLabel": "Студия оклейки и тонировки",
+    "city": "Саратов",
+    "accentHex": "#F43F5E",
+    "mode": "live"
+  },
+  {
+    "slug": "detailing-sam",
+    "name": "Детейлинг Сам",
+    "shortName": "Детейлинг Сам",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Самара",
+    "accentHex": "#10B981",
+    "mode": "preview"
+  },
+  {
+    "slug": "dialog-avto-servis-avtoservis-kazan",
+    "name": "Диалог Авто Сервис",
+    "shortName": "Диалог Авто",
+    "categoryLabel": "Автосервис",
+    "city": "Казань",
+    "accentHex": "#F97316",
+    "mode": "live"
+  },
+  {
+    "slug": "ek-detailing-tmn",
+    "name": "E|K Детейлинг",
+    "shortName": "E|K",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Тюмень",
+    "accentHex": "#8B5CF6",
+    "mode": "live"
+  },
+  {
+    "slug": "fixauto-servis-avtoservis-chel",
+    "name": "Fixauto Сервис, автосервис",
+    "shortName": "Fixauto Сервис,",
+    "categoryLabel": "Шиномонтаж",
+    "city": "Челябинск",
+    "accentHex": "#F43F5E",
+    "mode": "live"
+  },
+  {
+    "slug": "gaiar-nn",
+    "name": "GAIAR Detailing",
+    "shortName": "GAIAR",
+    "categoryLabel": "Автосервис",
+    "city": "Нижний Новгород",
+    "accentHex": "#10B981",
+    "mode": "preview"
+  },
+  {
+    "slug": "garage-detailing-uly",
+    "name": "Garage Detailing",
+    "shortName": "GD",
+    "categoryLabel": "Детейлинг-мойка",
+    "city": "Ульяновск",
+    "accentHex": "#14B8A6",
+    "mode": "live"
+  },
+  {
+    "slug": "genesis-premium-deteyling-tsentr-nsk",
+    "name": "GENESIS PREMIUM, детейлинг-центр",
+    "shortName": "GENESIS PREMIUM,",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Новосибирск",
+    "accentHex": "#22C55E",
+    "mode": "live"
+  },
+  {
+    "slug": "goodzone-samara",
+    "name": "GOODZONE Detailing",
+    "shortName": "GOODZONE",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Самара",
+    "accentHex": "#8B5CF6",
+    "mode": "preview"
+  },
+  {
+    "slug": "graphite-detailing",
+    "name": "GRAPHITE Detailing",
+    "shortName": "GRAPHITE",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Москва",
+    "accentHex": "#E11D48",
+    "mode": "preview"
+  },
+  {
+    "slug": "green-detailing-nsk",
+    "name": "Green Detailing",
+    "shortName": "Green",
+    "categoryLabel": "Автосервис",
+    "city": "Новосибирск",
+    "accentHex": "#22C55E",
+    "mode": "preview"
+  },
+  {
+    "slug": "gurov-rnd",
+    "name": "Gurov Detailing",
+    "shortName": "Gurov",
+    "categoryLabel": "Автосервис",
+    "city": "Ростов-на-Дону",
+    "accentHex": "#E11D48",
+    "mode": "preview"
+  },
+  {
+    "slug": "highlight-srt",
+    "name": "ХАЙЛАЙТ",
+    "shortName": "HL",
+    "categoryLabel": "Студия ухода за авто",
+    "city": "Саратов",
+    "accentHex": "#A855F7",
+    "mode": "live"
+  },
+  {
+    "slug": "house-detailing",
+    "name": "Детейлинг-студия HOUSE",
+    "shortName": "HOUSE",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#D97706",
+    "mode": "preview"
+  },
+  {
+    "slug": "kult-detailing",
+    "name": "КУЛЬТ ДЕТЕЙЛИНГ",
+    "shortName": "КУЛЬТ",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#A855F7",
+    "mode": "preview"
+  },
+  {
+    "slug": "kuzovnaya-avtomasterskaya-nsk",
+    "name": "Кузовная автомастерская",
+    "shortName": "Кузовная автомастерс",
+    "categoryLabel": "Автосервис",
+    "city": "Новосибирск",
+    "accentHex": "#F97316",
+    "mode": "live"
+  },
+  {
+    "slug": "l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+    "name": "L Service",
+    "shortName": "L Service",
+    "categoryLabel": "Автосервис и техцентр",
+    "city": "Новосибирск",
+    "accentHex": "#EAB308",
+    "mode": "live"
+  },
+  {
+    "slug": "lagom-avto",
+    "name": "Lagom Avto",
+    "shortName": "Lagom Avto",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Самара",
+    "accentHex": "#8B5CF6",
+    "mode": "preview"
+  },
+  {
+    "slug": "levsha-samara",
+    "name": "ЛЕВША",
+    "shortName": "ЛЕВША",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#E11D48",
+    "mode": "preview"
+  },
+  {
+    "slug": "m1-molecula",
+    "name": "M1 MOLECULA",
+    "shortName": "M1",
+    "categoryLabel": "Детейлинг-мойка",
+    "city": "Самара",
+    "accentHex": "#06B6D4",
+    "mode": "preview"
+  },
+  {
+    "slug": "mango-detailing",
+    "name": "Детейлинг-центр Манго",
+    "shortName": "Манго",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Самара",
+    "accentHex": "#F97316",
+    "mode": "preview"
+  },
+  {
+    "slug": "marafet-samara",
+    "name": "Марафет Детейлинг",
+    "shortName": "Марафет",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#0EA5E9",
+    "mode": "preview"
+  },
+  {
+    "slug": "master-shin-samara",
+    "name": "Мастер Шин",
+    "shortName": "Мастер",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#EF4444",
+    "mode": "preview"
+  },
+  {
+    "slug": "memo-tlt",
+    "name": "MEMO Detailing Lab",
+    "shortName": "MEMO",
+    "categoryLabel": "Лаборатория детейлинга",
+    "city": "Тольятти",
+    "accentHex": "#10B981",
+    "mode": "live"
+  },
+  {
+    "slug": "mereya-studiya-deteylinga-chel",
+    "name": "Мерея",
+    "shortName": "Мерея",
+    "categoryLabel": "Студия детейлинга",
+    "city": "Челябинск",
+    "accentHex": "#06B6D4",
+    "mode": "live"
+  },
+  {
+    "slug": "moy-avto-avtoservis-po-remontu-i-obsluzhivaniyu",
+    "name": "Мой авто, автосервис по ремонту и обслуживанию японских автомобилей",
+    "shortName": "Мой авто,",
+    "categoryLabel": "Шиномонтаж",
+    "city": "Новосибирск",
+    "accentHex": "#E11D48",
+    "mode": "live"
+  },
+  {
+    "slug": "moykaterinburg-avtotsentr-ekb",
+    "name": "Мойкатеринбург, автоцентр",
+    "shortName": "Мойкатеринбург, авто",
+    "categoryLabel": "Шиномонтаж",
+    "city": "Екатеринбург",
+    "accentHex": "#EAB308",
+    "mode": "live"
+  },
+  {
+    "slug": "nemec-sto-tmn",
+    "name": "Автокомплекс Немец",
+    "shortName": "Немец",
+    "categoryLabel": "СТО и автомагазин",
+    "city": "Тюмень",
+    "accentHex": "#14B8A6",
+    "mode": "live"
+  },
+  {
+    "slug": "obnovi-salon-avtoatele-ekb",
+    "name": "Обнови салон, автоателье",
+    "shortName": "Обнови салон,",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Екатеринбург",
+    "accentHex": "#8B5CF6",
+    "mode": "live"
+  },
+  {
+    "slug": "one-design-samara",
+    "name": "One Design Detailing",
+    "shortName": "One Design",
+    "categoryLabel": "Студия оклейки и детейлинга",
+    "city": "Самара",
+    "accentHex": "#3B82F6",
+    "mode": "preview"
+  },
+  {
+    "slug": "panamera-samara",
+    "name": "PANAMERA",
+    "shortName": "PANAMERA",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#EAB308",
+    "mode": "preview"
+  },
+  {
+    "slug": "pantera-116-avtostudiya-kazan",
+    "name": "Pantera 116, автостудия",
+    "shortName": "Pantera 116,",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Казань",
+    "accentHex": "#F97316",
+    "mode": "live"
+  },
+  {
+    "slug": "pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+    "name": "PDR School",
+    "shortName": "PDR School",
+    "categoryLabel": "Центр по обучению удалению вмятин без покраски",
+    "city": "Новосибирск",
+    "accentHex": "#F43F5E",
+    "mode": "live"
+  },
+  {
+    "slug": "ph-detailing-kzn",
+    "name": "Ph DETAILING",
+    "shortName": "Ph",
+    "categoryLabel": "Автосервис",
+    "city": "Казань",
+    "accentHex": "#E11D48",
+    "mode": "preview"
+  },
+  {
+    "slug": "point-auto",
+    "name": "Point Auto",
+    "shortName": "Point Auto",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Самара",
+    "accentHex": "#10B981",
+    "mode": "preview"
+  },
+  {
+    "slug": "polirovka-far-54-nsk",
+    "name": "Полировка фар 54",
+    "shortName": "Полировка фар",
+    "categoryLabel": "Студия автосвета",
+    "city": "Новосибирск",
+    "accentHex": "#06B6D4",
+    "mode": "live"
+  },
+  {
+    "slug": "polirovka43-kirov",
+    "name": "Полировка 43",
+    "shortName": "П43",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Киров",
+    "accentHex": "#22C55E",
+    "mode": "live"
+  },
+  {
+    "slug": "pro-kachka-avtostudiya-chel",
+    "name": "Pro-качка, автостудия",
+    "shortName": "Pro-качка, автостуди",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Челябинск",
+    "accentHex": "#E11D48",
+    "mode": "live"
+  },
+  {
+    "slug": "problesk-samara",
+    "name": "ПроБлеск Детейлинг",
+    "shortName": "ПроБлеск",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#06B6D4",
+    "mode": "preview"
+  },
+  {
+    "slug": "prodisk-shinomontazhnaya-masterskaya-i-deteyling",
+    "name": "Prodisk, шиномонтажная мастерская и детейлинг",
+    "shortName": "Prodisk, шиномонтажн",
+    "categoryLabel": "Шиномонтаж",
+    "city": "Челябинск",
+    "accentHex": "#E11D48",
+    "mode": "live"
+  },
+  {
+    "slug": "prosvet-masterskaya-po-deteylingu-tonirovke-i-ok",
+    "name": "Prosvet, мастерская по детейлингу, тонировке и оклейке автомобилей",
+    "shortName": "Prosvet, мастерская",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Казань",
+    "accentHex": "#14B8A6",
+    "mode": "live"
+  },
+  {
+    "slug": "provokator-samara",
+    "name": "Provokator",
+    "shortName": "Provokator",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#EF4444",
+    "mode": "preview"
+  },
+  {
+    "slug": "pvp-detailing-nsk",
+    "name": "PVP Detailing",
+    "shortName": "PVP",
+    "categoryLabel": "Автосервис",
+    "city": "Новосибирск",
+    "accentHex": "#EF4444",
+    "mode": "preview"
+  },
+  {
+    "slug": "q100-masterskaya-ekb",
+    "name": "Q100, мастерская",
+    "shortName": "Q100, мастерская",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Екатеринбург",
+    "accentHex": "#14B8A6",
+    "mode": "live"
+  },
+  {
+    "slug": "rds-deteyling-tsentr-chel",
+    "name": "RDS",
+    "shortName": "RDS",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Челябинск",
+    "accentHex": "#8B5CF6",
+    "mode": "live"
+  },
+  {
+    "slug": "redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr",
+    "name": "RedLine Кузовной, центр кузовного ремонта и покраски автомобилей",
+    "shortName": "RedLine Кузовной,",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Казань",
+    "accentHex": "#E11D48",
+    "mode": "live"
+  },
+  {
+    "slug": "remarka-deteyling-studiya-nsk",
+    "name": "Remarka",
+    "shortName": "Remarka",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Новосибирск",
+    "accentHex": "#E11D48",
+    "mode": "live"
+  },
+  {
+    "slug": "restart-detailing-orb",
+    "name": "РЕСТАРТ ДЕТЕЙЛИНГ",
+    "shortName": "РЕСТАРТ",
+    "categoryLabel": "Студия бронировки и тонировки",
+    "city": "Оренбург",
+    "accentHex": "#F97316",
+    "mode": "live"
+  },
+  {
+    "slug": "rowl-studiya-avtosveta-nsk",
+    "name": "Rowl, студия автосвета",
+    "shortName": "Rowl, студия",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Новосибирск",
+    "accentHex": "#EC4899",
+    "mode": "live"
+  },
+  {
+    "slug": "service38-chel",
+    "name": "Автосервис 3/8\"",
+    "shortName": "3/8\"",
+    "categoryLabel": "Ремонт иномарок",
+    "city": "Челябинск",
+    "accentHex": "#F43F5E",
+    "mode": "live"
+  },
+  {
+    "slug": "servisok-samara",
+    "name": "СервисОК",
+    "shortName": "СервисОК",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#2563EB",
+    "mode": "preview"
+  },
+  {
+    "slug": "shinko-samara",
+    "name": "ШинКо",
+    "shortName": "ШинКо",
+    "categoryLabel": "Шинный центр",
+    "city": "Самара",
+    "accentHex": "#8B5CF6",
+    "mode": "preview"
+  },
+  {
+    "slug": "shinomontazh-r24",
+    "name": "Шиномонтаж R24",
+    "shortName": "Шиномонтаж",
+    "categoryLabel": "Шиномонтаж 24/7",
+    "city": "Самара",
+    "accentHex": "#F59E0B",
+    "mode": "preview"
+  },
+  {
+    "slug": "shinshilla-samara",
+    "name": "Шиншилла",
+    "shortName": "Шиншилла",
+    "categoryLabel": "Автомойка и химчистка",
+    "city": "Самара",
+    "accentHex": "#8B5CF6",
+    "mode": "preview"
+  },
+  {
+    "slug": "sk-sparking-samara",
+    "name": "SK Detailing (Спаркинг)",
+    "shortName": "SK Detailing",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#F59E0B",
+    "mode": "preview"
+  },
+  {
+    "slug": "skytech-pnz",
+    "name": "Небесные Технологии",
+    "shortName": "НТ",
+    "categoryLabel": "Детейлинг и удаление вмятин",
+    "city": "Пенза",
+    "accentHex": "#06B6D4",
+    "mode": "live"
+  },
+  {
+    "slug": "sman-lab-deteyling-tsentr-nsk",
+    "name": "Sman Lab., детейлинг-центр",
+    "shortName": "Sman Lab.,",
+    "categoryLabel": "Шиномонтаж",
+    "city": "Новосибирск",
+    "accentHex": "#E11D48",
+    "mode": "live"
+  },
+  {
+    "slug": "sman-lab-nsk",
+    "name": "Sman Lab",
+    "shortName": "Sman",
+    "categoryLabel": "Автосервис",
+    "city": "Новосибирск",
+    "accentHex": "#8B5CF6",
+    "mode": "preview"
+  },
+  {
+    "slug": "sp-detailing-samara",
+    "name": "SP Автосервис и Детейлинг",
+    "shortName": "SP Детейлинг",
+    "categoryLabel": "Детейлинг и автосервис",
+    "city": "Самара",
+    "accentHex": "#F97316",
+    "mode": "preview"
+  },
+  {
+    "slug": "specmax-samara",
+    "name": "СпецМаксСервис",
+    "shortName": "СпецМаксСервис",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#2563EB",
+    "mode": "preview"
+  },
+  {
+    "slug": "sto1-samara",
+    "name": "СТО №1",
+    "shortName": "СТО",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#DC2626",
+    "mode": "preview"
+  },
+  {
+    "slug": "studio-13-ufa",
+    "name": "13 STUDIO DETAILING",
+    "shortName": "13",
+    "categoryLabel": "Автосервис",
+    "city": "Уфа",
+    "accentHex": "#F59E0B",
+    "mode": "preview"
+  },
+  {
+    "slug": "studio-1798-ekb",
+    "name": "Detailing Studio 1798",
+    "shortName": "Detailing",
+    "categoryLabel": "Автосервис",
+    "city": "Екатеринбург",
+    "accentHex": "#3B82F6",
+    "mode": "preview"
+  },
+  {
+    "slug": "sunbeam-detailing",
+    "name": "Sunbeam Detailing",
+    "shortName": "Sunbeam",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#F97316",
+    "mode": "preview"
+  },
+  {
+    "slug": "svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+    "name": "Svetodiod96.ru",
+    "shortName": "Svetodiod96.ru",
+    "categoryLabel": "Федеральная сеть студий автосвета",
+    "city": "Казань",
+    "accentHex": "#EAB308",
+    "mode": "live"
+  },
+  {
+    "slug": "technolab-samara",
+    "name": "TechnoLab Detailing",
+    "shortName": "TechnoLab",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Самара",
+    "accentHex": "#06B6D4",
+    "mode": "preview"
+  },
+  {
+    "slug": "teyes-sibir-magazin-ustanovochnyy-tsentr-nsk",
+    "name": "Teyes Sibir",
+    "shortName": "Teyes Sibir",
+    "categoryLabel": "Магазин-установочный центр",
+    "city": "Новосибирск",
+    "accentHex": "#14B8A6",
+    "mode": "live"
+  },
+  {
+    "slug": "tonirovka-chelyabinskrf-tsentr-bronirovaniya-kuz",
+    "name": "Тонировка-челябинск.рф",
+    "shortName": "Тонировка-челябинск.рф",
+    "categoryLabel": "Бронирование и тонировка",
+    "city": "Челябинск",
+    "accentHex": "#8B5CF6",
+    "mode": "live"
+  },
+  {
+    "slug": "toyota-master-samara",
+    "name": "Тойота-Мастер",
+    "shortName": "Тойота-Мастер",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#EF4444",
+    "mode": "preview"
+  },
+  {
+    "slug": "toyota-tsentr-chelyabinsk-vostok-avtotsentr",
+    "name": "Тойота центр Челябинск Восток, автоцентр",
+    "shortName": "Тойота центр",
+    "categoryLabel": "Шиномонтаж",
+    "city": "Челябинск",
+    "accentHex": "#3B82F6",
+    "mode": "live"
+  },
+  {
+    "slug": "tranzit-avtokompleks-nsk",
+    "name": "Транзит",
+    "shortName": "Транзит",
+    "categoryLabel": "Автокомплекс",
+    "city": "Новосибирск",
+    "accentHex": "#EC4899",
+    "mode": "live"
+  },
+  {
+    "slug": "tri-schetochka",
+    "name": "Три-Щёточка Детейлинг",
+    "shortName": "Три-Щёточка",
+    "categoryLabel": "Студия детейлинга и химчистки",
+    "city": "Самара",
+    "accentHex": "#14B8A6",
+    "mode": "preview"
+  },
+  {
+    "slug": "trianon-perm",
+    "name": "Трианон Авто",
+    "shortName": "Трианон",
+    "categoryLabel": "Студия оклейки и детейлинга",
+    "city": "Пермь",
+    "accentHex": "#F97316",
+    "mode": "live"
+  },
+  {
+    "slug": "tsentr-remonta-vmyatin-nsk",
+    "name": "Центр ремонта вмятин",
+    "shortName": "Центр ремонта",
+    "categoryLabel": "Кузовной ремонт и PDR",
+    "city": "Новосибирск",
+    "accentHex": "#22C55E",
+    "mode": "live"
+  },
+  {
+    "slug": "tutdetailing-tmn",
+    "name": "ТутДетейлинг",
+    "shortName": "ТД",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Тюмень",
+    "accentHex": "#0EA5E9",
+    "mode": "live"
+  },
+  {
+    "slug": "udalenie-vmyatin-smr",
+    "name": "Удаление вмятин",
+    "shortName": "Удаление",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#F97316",
+    "mode": "preview"
+  },
+  {
+    "slug": "ugc-detailing-ekb",
+    "name": "UGC Detailing",
+    "shortName": "UGC",
+    "categoryLabel": "Автосервис",
+    "city": "Екатеринбург",
+    "accentHex": "#10B981",
+    "mode": "preview"
+  },
+  {
+    "slug": "ultrastyle-avtostudiya-kazan",
+    "name": "Ultrastyle",
+    "shortName": "Ultrastyle",
+    "categoryLabel": "Автостудия",
+    "city": "Казань",
+    "accentHex": "#06B6D4",
+    "mode": "live"
+  },
+  {
+    "slug": "uniavto-izh",
+    "name": "ЮНИ-АВТО",
+    "shortName": "ЮНИ",
+    "categoryLabel": "Центр детейлинга",
+    "city": "Ижевск",
+    "accentHex": "#EAB308",
+    "mode": "live"
+  },
+  {
+    "slug": "vag-place-samara",
+    "name": "VAG Place",
+    "shortName": "VAG",
+    "categoryLabel": "Автосервис",
+    "city": "Самара",
+    "accentHex": "#DC2626",
+    "mode": "preview"
+  },
+  {
+    "slug": "vartika-sto-tmn",
+    "name": "ВАРТИКА",
+    "shortName": "Вартика",
+    "categoryLabel": "Автосервис и запчасти",
+    "city": "Тюмень",
+    "accentHex": "#DC2626",
+    "mode": "live"
+  },
+  {
+    "slug": "vash-mekhanik-lpk",
+    "name": "Ваш Механик",
+    "shortName": "ВМ",
+    "categoryLabel": "Автосервис и шиномонтаж",
+    "city": "Липецк",
+    "accentHex": "#EF4444",
+    "mode": "live"
+  },
+  {
+    "slug": "viar-avto-samara",
+    "name": "ВИАР АВТО Детейлинг",
+    "shortName": "ВИАР АВТО",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#EAB308",
+    "mode": "preview"
+  },
+  {
+    "slug": "vinyl-style-avtoatele-kazan",
+    "name": "Vinyl Style, автоателье",
+    "shortName": "Vinyl Style,",
+    "categoryLabel": "Автосервис",
+    "city": "Казань",
+    "accentHex": "#06B6D4",
+    "mode": "live"
+  },
+  {
+    "slug": "vipton74-glavnyy-ofis-chel",
+    "name": "Виптон74",
+    "shortName": "Виптон74",
+    "categoryLabel": "Главный офис",
+    "city": "Челябинск",
+    "accentHex": "#22C55E",
+    "mode": "live"
+  },
+  {
+    "slug": "vkavto-studiya-po-remontu-stekla-i-deteyling-stu",
+    "name": "ВКавто, студия по ремонту стекла и детейлинг-студия",
+    "shortName": "ВКавто, студия",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Челябинск",
+    "accentHex": "#06B6D4",
+    "mode": "live"
+  },
+  {
+    "slug": "vosk-detailing",
+    "name": "Детейлинг Воск (VOSK)",
+    "shortName": "VOSK",
+    "categoryLabel": "Детейлинг-центр",
+    "city": "Самара",
+    "accentHex": "#F59E0B",
+    "mode": "preview"
+  },
+  {
+    "slug": "vservice-tsentr-kuzovnogo-remonta-ekb",
+    "name": "Vservice",
+    "shortName": "Vservice",
+    "categoryLabel": "Центр кузовного ремонта",
+    "city": "Екатеринбург",
+    "accentHex": "#F97316",
+    "mode": "live"
+  },
+  {
+    "slug": "youco-samara",
+    "name": "YOUCO",
+    "shortName": "YOUCO",
+    "categoryLabel": "Детейлинг-студия",
+    "city": "Самара",
+    "accentHex": "#0EA5E9",
+    "mode": "preview"
+  },
+  {
+    "slug": "yunion-motors-avtotehkompleks-ekb",
+    "name": "Юнион-Моторс",
+    "shortName": "Юнион-Моторс",
+    "categoryLabel": "Автотехкомплекс",
+    "city": "Екатеринбург",
+    "accentHex": "#3B82F6",
+    "mode": "live"
+  }
+]

@@ -1,0 +1,178 @@
+{
+  "tenant": {
+    "id": "preview-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr",
+    "slug": "redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr",
+    "name": "RedLine Кузовной, центр кузовного ремонта и покраски автомобилей",
+    "short_name": "RedLine Кузовной,",
+    "tagline": "Чистота и блеск вашего авто в надежных руках",
+    "category_label": "Детейлинг-студия",
+    "mode": "live",
+    "timezone": "Europe/Moscow",
+    "currency": "RUB",
+    "accent_hex": "#E11D48",
+    "background_hex": "#0B0C10",
+    "phone": "+79178888294",
+    "address": "Техническая улица, 7",
+    "city": "Казань",
+    "map_url": null,
+    "whatsapp": "+79872262525",
+    "telegram": "https://t.me/+79178888294",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в RedLine Кузовной, центр кузовного ремонта и покраски автомобилей и найти свободное окно.",
+    "hero_image_url": "/s/redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr/assets/hero.svg",
+    "logo_url": "/s/redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr-bay-1",
+      "tenant_id": "preview-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr-polishing",
+      "tenant_id": "preview-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr",
+      "code": "polishing",
+      "category": "Кузов",
+      "name": "Полировка кузова",
+      "short_description": "Восстановительная полировка ЛКП с удалением царапин и голограмм.",
+      "price_rub": 12000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr-bay-1"
+      ]
+    },
+    {
+      "id": "svc-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr-dry-cleaning",
+      "tenant_id": "preview-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr",
+      "code": "dry-cleaning",
+      "category": "Салон",
+      "name": "Химчистка салона",
+      "short_description": "Глубокая очистка сидений, потолка, пластика и ковролина.",
+      "price_rub": 8500,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr-bay-1"
+      ]
+    },
+    {
+      "id": "svc-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr-ceramic",
+      "tenant_id": "preview-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr",
+      "code": "ceramic",
+      "category": "Защита",
+      "name": "Керамическое покрытие",
+      "short_description": "Защита кузова керамикой в 2 слоя с гидрофобным эффектом.",
+      "price_rub": 18000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr/assets/hero.svg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr-hero-main",
+      "tenant_id": "preview-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr/assets/hero.svg",
+      "alt": "Обложка RedLine Кузовной, центр кузовного ремонта и покраски автомобилей",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr-studio-logo",
+      "tenant_id": "preview-redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/redline-kuzovnoy-tsentr-kuzovnogo-remonta-i-pokr/assets/icon.svg",
+      "alt": "Логотип RedLine Кузовной, центр кузовного ремонта и покраски автомобилей",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

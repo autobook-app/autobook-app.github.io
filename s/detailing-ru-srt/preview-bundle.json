@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-detailing-ru-srt",
+    "slug": "detailing-ru-srt",
+    "name": "Детейлинг РУ",
+    "short_name": "РУ",
+    "tagline": "Оклейка бронеплёнкой, тонировка стёкол и полировка кузова на Сокурском тракте",
+    "category_label": "Студия оклейки и тонировки",
+    "mode": "live",
+    "timezone": "Europe/Saratov",
+    "currency": "RUB",
+    "accent_hex": "#F43F5E",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (8452) 59-99-92",
+    "address": "Саратов, Сокурский тракт, 28А",
+    "city": "Саратов",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Детейлинг РУ и найти свободное окно.",
+    "hero_image_url": "/s/detailing-ru-srt/assets/hero.jpg",
+    "logo_url": "/s/detailing-ru-srt/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-detailing-ru-srt-bay-1",
+      "tenant_id": "preview-detailing-ru-srt",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-detailing-ru-srt-ppf-full",
+      "tenant_id": "preview-detailing-ru-srt",
+      "code": "ppf-full",
+      "category": "Бронеплёнка",
+      "name": "Полная оклейка бронеплёнкой",
+      "short_description": "Весь кузов в полиуретан — защита ЛКП на годы, плёнка самовосстанавливается.",
+      "price_rub": 95000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": true,
+      "image_url": "/s/detailing-ru-srt/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-detailing-ru-srt-bay-1"
+      ]
+    },
+    {
+      "id": "svc-detailing-ru-srt-tint",
+      "tenant_id": "preview-detailing-ru-srt",
+      "code": "tint",
+      "category": "Тонировка",
+      "name": "Тонировка стёкол",
+      "short_description": "Качественная плёнка, аккуратная установка без пыли и пузырей.",
+      "price_rub": 5000,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/detailing-ru-srt/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-detailing-ru-srt-bay-1"
+      ]
+    },
+    {
+      "id": "svc-detailing-ru-srt-polish",
+      "tenant_id": "preview-detailing-ru-srt",
+      "code": "polish",
+      "category": "Полировка",
+      "name": "Абразивная полировка кузова",
+      "short_description": "Снимаем голограммы и риски перед оклейкой или для блеска.",
+      "price_rub": 11000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/detailing-ru-srt/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-detailing-ru-srt-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-detailing-ru-srt-hero-main",
+      "tenant_id": "preview-detailing-ru-srt",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/detailing-ru-srt/assets/hero.jpg",
+      "alt": "Бокс Детейлинг РУ",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-detailing-ru-srt-gallery-1",
+      "tenant_id": "preview-detailing-ru-srt",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/detailing-ru-srt/assets/card1.jpg",
+      "alt": "Работы Детейлинг РУ",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-detailing-ru-srt-studio-logo",
+      "tenant_id": "preview-detailing-ru-srt",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/detailing-ru-srt/assets/icon.svg",
+      "alt": "Логотип Детейлинг РУ",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

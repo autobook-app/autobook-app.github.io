@@ -1,0 +1,267 @@
+{
+  "tenant": {
+    "id": "preview-technolab-samara",
+    "slug": "technolab-samara",
+    "name": "TechnoLab Detailing",
+    "short_name": "TechnoLab",
+    "tagline": "Детейлинг-мойка, восстановительная полировка, керамика 9H, химчистка и защита плёнкой в Самаре",
+    "category_label": "Детейлинг-центр",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#06B6D4",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (937) 184-87-24",
+    "address": "Самара, Бельский переулок, 5Б",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%91%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%205%D0%91",
+    "whatsapp": "+79371848724",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу услуги и цены детейлинг-центра TechnoLab (Бельский переулок, 5Б) и покажу свободные окна.",
+    "hero_image_url": "/s/technolab-samara/assets/hero.jpg",
+    "logo_url": "/s/technolab-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-technolab-samara-wash-care-1",
+      "tenant_id": "preview-technolab-samara",
+      "code": "wash-care-1",
+      "name": "Пост детейлинг-мойки и ухода №1",
+      "description": "Трёхфазная детейлинг-мойка, консервация кузова и антидождь",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-technolab-samara-polish-ceramic-2",
+      "tenant_id": "preview-technolab-samara",
+      "code": "polish-ceramic-2",
+      "name": "Бокс полировки и керамики №2",
+      "description": "Восстановительная полировка кузова, локальная подкраска сколов и керамика",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-technolab-samara-interior-ppf-3",
+      "tenant_id": "preview-technolab-samara",
+      "code": "interior-ppf-3",
+      "name": "Бокс химчистки и защиты №3",
+      "description": "Глубокая химчистка салона, защита кожи и бронирование зон риска плёнкой",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-technolab-samara-detailing-wash",
+      "tenant_id": "preview-technolab-samara",
+      "code": "detailing-wash",
+      "category": "Мойка и уход",
+      "name": "3-фазная детейлинг-мойка и уход (от)",
+      "short_description": "Деликатная ручная мойка кузова, дисков, арок и проёмов с турбосушкой.",
+      "price_rub": 2500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/technolab-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-technolab-samara-wash-care-1"
+      ]
+    },
+    {
+      "id": "svc-technolab-samara-body-polishing",
+      "tenant_id": "preview-technolab-samara",
+      "code": "body-polishing",
+      "category": "Полировка и покрытия",
+      "name": "Восстановительная полировка кузова (от)",
+      "short_description": "Устранение риски, царапин и голограмм с локальной реставрацией сколов.",
+      "price_rub": 12000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/technolab-samara/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-technolab-samara-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-technolab-samara-ceramic-coating",
+      "tenant_id": "preview-technolab-samara",
+      "code": "ceramic-coating",
+      "category": "Полировка и покрытия",
+      "name": "Защитное керамическое покрытие кузова (от)",
+      "short_description": "Глубокий зеркальный блеск, мощный гидрофоб и защита от реагентов.",
+      "price_rub": 10000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/technolab-samara/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-technolab-samara-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-technolab-samara-interior-dry-clean",
+      "tenant_id": "preview-technolab-samara",
+      "code": "interior-dry-clean",
+      "category": "Химчистка",
+      "name": "Комплексная детейлинг-химчистка салона (от)",
+      "short_description": "Чистка кожи, текстиля, потолка, пола и багажника с защитной консервацией.",
+      "price_rub": 8500,
+      "duration_minutes": 330,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-technolab-samara-interior-ppf-3"
+      ]
+    },
+    {
+      "id": "svc-technolab-samara-anti-rain",
+      "tenant_id": "preview-technolab-samara",
+      "code": "anti-rain",
+      "category": "Мойка и уход",
+      "name": "Покрытие «Антидождь» на стёкла (от)",
+      "short_description": "Стойкий водоотталкивающий состав на лобовое и боковые стёкла.",
+      "price_rub": 2000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-technolab-samara-wash-care-1",
+        "res-technolab-samara-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-technolab-samara-ppf-front",
+      "tenant_id": "preview-technolab-samara",
+      "code": "ppf-front",
+      "category": "Бронеплёнка",
+      "name": "Оклейка зон риска полиуретановой плёнкой (от)",
+      "short_description": "Защита передней части авто, оптики и уязвимых зон от сколов на трассе.",
+      "price_rub": 42000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-technolab-samara-interior-ppf-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-technolab-samara-hero-main",
+      "tenant_id": "preview-technolab-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/technolab-samara/assets/hero.jpg",
+      "alt": "Бокс детейлинг-центра TechnoLab в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-technolab-samara-gallery-1",
+      "tenant_id": "preview-technolab-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/technolab-samara/assets/ceramic.jpg",
+      "alt": "Полировка и керамика в TechnoLab",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-technolab-samara-studio-logo",
+      "tenant_id": "preview-technolab-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/technolab-samara/assets/icon.svg",
+      "alt": "Логотип TechnoLab",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "/s/btc-detailing-car-wash-studiya-deteylinga-ekb/",
+  "name": "BTC | Detailing & Car Wash",
+  "short_name": "BTC |",
+  "description": "Онлайн-запись в BTC | Detailing & Car Wash (Екатеринбург): выберите услугу и свободное окно за 30 секунд.",
+  "start_url": "/s/btc-detailing-car-wash-studiya-deteylinga-ekb/",
+  "scope": "/s/btc-detailing-car-wash-studiya-deteylinga-ekb/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/btc-detailing-car-wash-studiya-deteylinga-ekb/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/btc-detailing-car-wash-studiya-deteylinga-ekb/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/btc-detailing-car-wash-studiya-deteylinga-ekb/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

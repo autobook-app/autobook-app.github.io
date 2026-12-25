@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-avtokontinent-tmn",
+    "slug": "avtokontinent-tmn",
+    "name": "АВТОКОНТИНЕНТ",
+    "short_name": "Континент",
+    "tagline": "Автосервис и магазин запчастей в одном здании: ТО, ремонт ходовой и 3D развал-схождение",
+    "category_label": "Автотехцентр",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#2563EB",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (3452) 66-66-00",
+    "address": "Тюмень, ул. Мельникайте, 8А",
+    "city": "Тюмень",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в АВТОКОНТИНЕНТ и найти свободное окно.",
+    "hero_image_url": "/s/avtokontinent-tmn/assets/hero.jpg",
+    "logo_url": "/s/avtokontinent-tmn/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-avtokontinent-tmn-bay-1",
+      "tenant_id": "preview-avtokontinent-tmn",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-avtokontinent-tmn-wheel-align-3d",
+      "tenant_id": "preview-avtokontinent-tmn",
+      "code": "wheel-align-3d",
+      "category": "Сход-развал",
+      "name": "3D развал-схождение обеих осей",
+      "short_description": "Точная регулировка углов колёс на 3D-стенде после ремонта подвески или смены шин.",
+      "price_rub": 2200,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtokontinent-tmn/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-avtokontinent-tmn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtokontinent-tmn-scheduled-to",
+      "tenant_id": "preview-avtokontinent-tmn",
+      "code": "scheduled-to",
+      "category": "Плановое ТО",
+      "name": "Плановое ТО и замена технических жидкостей",
+      "short_description": "Замена масла, фильтров, антифриза и тормозной жидкости с подбором запчастей.",
+      "price_rub": 1800,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtokontinent-tmn/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-avtokontinent-tmn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtokontinent-tmn-chassis-check",
+      "tenant_id": "preview-avtokontinent-tmn",
+      "code": "chassis-check",
+      "category": "Диагностика",
+      "name": "Комплексная диагностика подвески и ДВС",
+      "short_description": "Осмотр на подъёмнике с дефектовочной ведомостью и расчётом ремонта.",
+      "price_rub": 1000,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtokontinent-tmn/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-avtokontinent-tmn-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-avtokontinent-tmn-hero-main",
+      "tenant_id": "preview-avtokontinent-tmn",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/avtokontinent-tmn/assets/hero.jpg",
+      "alt": "Бокс АВТОКОНТИНЕНТ",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-avtokontinent-tmn-gallery-1",
+      "tenant_id": "preview-avtokontinent-tmn",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/avtokontinent-tmn/assets/card1.jpg",
+      "alt": "Работы АВТОКОНТИНЕНТ",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-avtokontinent-tmn-studio-logo",
+      "tenant_id": "preview-avtokontinent-tmn",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/avtokontinent-tmn/assets/icon.svg",
+      "alt": "Логотип АВТОКОНТИНЕНТ",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

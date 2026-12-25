@@ -1,0 +1,33 @@
+{
+  "id": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/",
+  "name": "Svetodiod96.ru",
+  "short_name": "Svetodiod96.ru",
+  "description": "Онлайн-запись в Svetodiod96.ru (Казань): выберите услугу и свободное окно за 30 секунд.",
+  "start_url": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/",
+  "scope": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+    "slug": "pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+    "name": "PDR School",
+    "short_name": "PDR School",
+    "tagline": "Кузовной ремонт, выправление вмятин с сохранением заводского окраса и защита ЛКП",
+    "category_label": "Центр по обучению удалению вмятин без покраски",
+    "mode": "live",
+    "timezone": "Asia/Novosibirsk",
+    "currency": "RUB",
+    "accent_hex": "#F43F5E",
+    "background_hex": "#0B0C10",
+    "phone": "+79231436000",
+    "address": "Новосибирск, улица Мира, 61 к1",
+    "city": "Новосибирск",
+    "map_url": null,
+    "whatsapp": "+79231436000",
+    "telegram": "https://t.me/+79231436000",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в PDR School и записаться на удобное время.",
+    "hero_image_url": "/s/pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati/assets/hero.jpg",
+    "logo_url": "/s/pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-bay-1",
+      "tenant_id": "preview-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-pdr-inspect",
+      "tenant_id": "preview-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+      "code": "pdr-inspect",
+      "category": "Вмятины (PDR)",
+      "name": "Осмотр и удаление вмятин без покраски",
+      "short_description": "Выправление вмятин после парковки и града с сохранением родной краски.",
+      "price_rub": 3500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-bay-1"
+      ]
+    },
+    {
+      "id": "svc-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-local-body",
+      "tenant_id": "preview-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+      "code": "local-body",
+      "category": "Кузов",
+      "name": "Локальная полировка и уход за ЛКП",
+      "short_description": "Убираем притёртости, царапины на лаке и следы контакта.",
+      "price_rub": 6500,
+      "duration_minutes": 150,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-bay-1"
+      ]
+    },
+    {
+      "id": "svc-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-ppf-protect",
+      "tenant_id": "preview-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+      "code": "ppf-protect",
+      "category": "Защита",
+      "name": "Оклейка уязвимых элементов плёнкой",
+      "short_description": "Защита фар, капота, порогов и кромки крыши антигравийным полиуретаном.",
+      "price_rub": 14000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-hero-main",
+      "tenant_id": "preview-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati/assets/hero.jpg",
+      "alt": "Бокс PDR School",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-gallery-1",
+      "tenant_id": "preview-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati/assets/card1.jpg",
+      "alt": "Работы PDR School",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati-studio-logo",
+      "tenant_id": "preview-pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/pdr-school-tsentr-po-obucheniyu-udaleniyu-vmyati/assets/icon.svg",
+      "alt": "Логотип PDR School",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

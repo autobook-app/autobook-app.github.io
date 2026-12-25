@@ -1,0 +1,33 @@
+{
+  "id": "/s/sman-lab-nsk/",
+  "name": "Sman Lab",
+  "short_name": "Sman",
+  "description": "Онлайн-запись в Sman Lab: выберите услугу и удобное окно за 30 секунд.",
+  "start_url": "/s/sman-lab-nsk/",
+  "scope": "/s/sman-lab-nsk/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/sman-lab-nsk/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/sman-lab-nsk/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/sman-lab-nsk/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

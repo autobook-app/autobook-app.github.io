@@ -1,0 +1,178 @@
+{
+  "tenant": {
+    "id": "preview-toyota-tsentr-chelyabinsk-vostok-avtotsentr",
+    "slug": "toyota-tsentr-chelyabinsk-vostok-avtotsentr",
+    "name": "Тойота центр Челябинск Восток, автоцентр",
+    "short_name": "Тойота центр",
+    "tagline": "Сезонная переобувка, правка дисков и хранение колес",
+    "category_label": "Шиномонтаж",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#3B82F6",
+    "background_hex": "#0B0C10",
+    "phone": "+73517799097",
+    "address": "проспект Ленина, 3е",
+    "city": "Челябинск",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Тойота центр Челябинск Восток, автоцентр и найти свободное окно.",
+    "hero_image_url": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/assets/hero.svg",
+    "logo_url": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-toyota-tsentr-chelyabinsk-vostok-avtotsentr-bay-1",
+      "tenant_id": "preview-toyota-tsentr-chelyabinsk-vostok-avtotsentr",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-toyota-tsentr-chelyabinsk-vostok-avtotsentr-tire-change",
+      "tenant_id": "preview-toyota-tsentr-chelyabinsk-vostok-avtotsentr",
+      "code": "tire-change",
+      "category": "Шиномонтаж",
+      "name": "Комплексная переобувка R16–R18",
+      "short_description": "Снятие/установка, демонтаж/монтаж и балансировка 4 колёс.",
+      "price_rub": 2400,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-toyota-tsentr-chelyabinsk-vostok-avtotsentr-bay-1"
+      ]
+    },
+    {
+      "id": "svc-toyota-tsentr-chelyabinsk-vostok-avtotsentr-rim-repair",
+      "tenant_id": "preview-toyota-tsentr-chelyabinsk-vostok-avtotsentr",
+      "code": "rim-repair",
+      "category": "Диски",
+      "name": "Правка литого диска",
+      "short_description": "Устранение геометрии и биения диска на гидравлическом стенде.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-toyota-tsentr-chelyabinsk-vostok-avtotsentr-bay-1"
+      ]
+    },
+    {
+      "id": "svc-toyota-tsentr-chelyabinsk-vostok-avtotsentr-balancing",
+      "tenant_id": "preview-toyota-tsentr-chelyabinsk-vostok-avtotsentr",
+      "code": "balancing",
+      "category": "Шиномонтаж",
+      "name": "Балансировка 4 колёс",
+      "short_description": "Точная балансировка с проверкой давления.",
+      "price_rub": 1200,
+      "duration_minutes": 30,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 10,
+      "allow_multiday": false,
+      "image_url": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/assets/hero.svg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-toyota-tsentr-chelyabinsk-vostok-avtotsentr-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-toyota-tsentr-chelyabinsk-vostok-avtotsentr-hero-main",
+      "tenant_id": "preview-toyota-tsentr-chelyabinsk-vostok-avtotsentr",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/assets/hero.svg",
+      "alt": "Обложка Тойота центр Челябинск Восток, автоцентр",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-toyota-tsentr-chelyabinsk-vostok-avtotsentr-studio-logo",
+      "tenant_id": "preview-toyota-tsentr-chelyabinsk-vostok-avtotsentr",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/assets/icon.svg",
+      "alt": "Логотип Тойота центр Челябинск Восток, автоцентр",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

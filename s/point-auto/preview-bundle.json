@@ -1,0 +1,317 @@
+{
+  "tenant": {
+    "id": "preview-point-auto",
+    "slug": "point-auto",
+    "name": "Point Auto",
+    "short_name": "Point Auto",
+    "tagline": "Детейлинг, перешив салона, полировка, керамика и окрас дисков в Самаре",
+    "category_label": "Детейлинг-центр",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#10B981",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (927) 717-96-97",
+    "address": "Самара, ул. Дальняя, 1",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D1%8F%D1%8F%2C%201",
+    "whatsapp": "+79277179697",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Point Auto (Самара), подскажу цены и найду свободное окно.",
+    "hero_image_url": "/s/point-auto/assets/hero.jpg",
+    "logo_url": "/s/point-auto/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-point-auto-detail-bay-1",
+      "tenant_id": "preview-point-auto",
+      "code": "detail-bay-1",
+      "name": "Детейлинг-бокс №1",
+      "description": "Комплексная мойка, полировка, керамика и оклейка PPF",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-point-auto-interior-bay-2",
+      "tenant_id": "preview-point-auto",
+      "code": "interior-bay-2",
+      "name": "Ателье салона №2",
+      "description": "Химчистка, перешив руля/салона, покраска кожи и шумоизоляция",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-point-auto-paint-bay-3",
+      "tenant_id": "preview-point-auto",
+      "code": "paint-bay-3",
+      "name": "Пост дисков и стайлинга №3",
+      "description": "Покраска дисков и суппортов, тонировка, полировка оптики",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-point-auto-complex-wash",
+      "tenant_id": "preview-point-auto",
+      "code": "complex-wash",
+      "category": "Мойка и уход",
+      "name": "Комплексная детейлинг-мойка",
+      "short_description": "Деликатная мойка кузова, проёмов, дисков и быстрая уборка салона профессиональной химией.",
+      "price_rub": 3200,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/point-auto/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-point-auto-detail-bay-1"
+      ]
+    },
+    {
+      "id": "svc-point-auto-body-polishing",
+      "tenant_id": "preview-point-auto",
+      "code": "body-polishing",
+      "category": "Кузов и защита",
+      "name": "Полировка кузова (от)",
+      "short_description": "Удаление риски, паутинки и помутнений лака с восстановлением заводского глянца.",
+      "price_rub": 10000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/point-auto/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-point-auto-detail-bay-1"
+      ]
+    },
+    {
+      "id": "svc-point-auto-ceramic-coating",
+      "tenant_id": "preview-point-auto",
+      "code": "ceramic-coating",
+      "category": "Кузов и защита",
+      "name": "Защитные покрытия и керамика (от)",
+      "short_description": "Гидрофобный и антистатический щит для ЛКП от дорожной химии и ультрафиолета.",
+      "price_rub": 6000,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-point-auto-detail-bay-1"
+      ]
+    },
+    {
+      "id": "svc-point-auto-interior-dry-clean",
+      "tenant_id": "preview-point-auto",
+      "code": "interior-dry-clean",
+      "category": "Салон и перешив",
+      "name": "Химчистка салона (от)",
+      "short_description": "Глубокая чистка кожи, алькантары, текстиля и пластика с безопасной сушкой.",
+      "price_rub": 10000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-point-auto-interior-bay-2"
+      ]
+    },
+    {
+      "id": "svc-point-auto-steering-wheel-retrim",
+      "tenant_id": "preview-point-auto",
+      "code": "steering-wheel-retrim",
+      "category": "Салон и перешив",
+      "name": "Перешив руля (от)",
+      "short_description": "Перетяжка руля премиальной кожей или алькантарой с подбором заводской строчки.",
+      "price_rub": 5000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-point-auto-interior-bay-2"
+      ]
+    },
+    {
+      "id": "svc-point-auto-ppf-armor-elements",
+      "tenant_id": "preview-point-auto",
+      "code": "ppf-armor-elements",
+      "category": "Кузов и защита",
+      "name": "Оклейка бронеплёнкой PPF (элемент от)",
+      "short_description": "Защита фар, зон под ручками, порогов или передней части полиуретановой плёнкой.",
+      "price_rub": 2000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-point-auto-detail-bay-1",
+        "res-point-auto-paint-bay-3"
+      ]
+    },
+    {
+      "id": "svc-point-auto-headlights-polish-tint",
+      "tenant_id": "preview-point-auto",
+      "code": "headlights-polish-tint",
+      "category": "Стайлинг",
+      "name": "Полировка фар / тонировка (от)",
+      "short_description": "Восстановление прозрачности оптики или качественная тонировка стёкол атермальной/тёмной плёнкой.",
+      "price_rub": 2000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 7,
+      "resource_ids": [
+        "res-point-auto-paint-bay-3"
+      ]
+    },
+    {
+      "id": "svc-point-auto-wheels-calipers-paint",
+      "tenant_id": "preview-point-auto",
+      "code": "wheels-calipers-paint",
+      "category": "Стайлинг",
+      "name": "Покраска дисков / суппортов (от)",
+      "short_description": "Профессиональная окраска комплекта дисков (от 10 000 ₽) или суппортов (от 8 000 ₽).",
+      "price_rub": 8000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 8,
+      "resource_ids": [
+        "res-point-auto-paint-bay-3"
+      ]
+    },
+    {
+      "id": "svc-point-auto-soundproofing-cabin",
+      "tenant_id": "preview-point-auto",
+      "code": "soundproofing-cabin",
+      "category": "Салон и перешив",
+      "name": "Шумоизоляция салона (от)",
+      "short_description": "Комплексная многослойная вибро- и шумоизоляция салона для акустического комфорта.",
+      "price_rub": 20000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 9,
+      "resource_ids": [
+        "res-point-auto-interior-bay-2"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-point-auto-hero-main",
+      "tenant_id": "preview-point-auto",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/point-auto/assets/hero.jpg",
+      "alt": "Бокс студии Point Auto в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-point-auto-studio-logo",
+      "tenant_id": "preview-point-auto",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/point-auto/assets/icon.svg",
+      "alt": "Логотип Point Auto",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

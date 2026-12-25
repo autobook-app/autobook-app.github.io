@@ -1,0 +1,33 @@
+{
+  "id": "/s/mereya-studiya-deteylinga-chel/",
+  "name": "Мерея",
+  "short_name": "Мерея",
+  "description": "Онлайн-запись в Мерея (Челябинск): выберите услугу и свободное окно за 30 секунд.",
+  "start_url": "/s/mereya-studiya-deteylinga-chel/",
+  "scope": "/s/mereya-studiya-deteylinga-chel/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/mereya-studiya-deteylinga-chel/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/mereya-studiya-deteylinga-chel/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/mereya-studiya-deteylinga-chel/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

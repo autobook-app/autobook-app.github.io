@@ -1,0 +1,327 @@
+{
+  "tenant": {
+    "id": "preview-mango-detailing",
+    "slug": "mango-detailing",
+    "name": "Детейлинг-центр Манго",
+    "short_name": "Манго",
+    "tagline": "Оклейка PPF, химчистка, полировка стёкол, защита оптики и дооснащение в Самаре",
+    "category_label": "Детейлинг-центр",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#F97316",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (927) 774-70-05",
+    "address": "Самара, 1-я Малая ул., 52 (территория АЗС «Олви»)",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%201-%D1%8F%20%D0%9C%D0%B0%D0%BB%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2052",
+    "whatsapp": "+79277747005",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу цены детейлинг-центра «Манго» в Самаре и найду свободное окно в боксе.",
+    "hero_image_url": "/s/mango-detailing/assets/hero.jpg",
+    "logo_url": "/s/mango-detailing/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-mango-detailing-ppf-bay-1",
+      "tenant_id": "preview-mango-detailing",
+      "code": "ppf-bay-1",
+      "name": "Бокс плёнки и оптики №1",
+      "description": "Оклейка зон риска PPF, защита фар и полировка стёкол",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-mango-detailing-clean-bay-2",
+      "tenant_id": "preview-mango-detailing",
+      "code": "clean-bay-2",
+      "name": "Бокс химчистки и кварца №2",
+      "description": "Химчистка с разбором, кварцевые составы и полировка",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-mango-detailing-tech-bay-3",
+      "tenant_id": "preview-mango-detailing",
+      "code": "tech-bay-3",
+      "name": "Пост дооснащения №3",
+      "description": "Защитные сетки, русификация мультимедиа и камеры 360°",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-mango-detailing-interior-deep-clean",
+      "tenant_id": "preview-mango-detailing",
+      "code": "interior-deep-clean",
+      "category": "Уход и защита",
+      "name": "Химчистка салона с разбором (от)",
+      "short_description": "Тщательная химчистка всех поверхностей и скрытых зон салона с бережной сушкой.",
+      "price_rub": 6000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/mango-detailing/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-mango-detailing-clean-bay-2"
+      ]
+    },
+    {
+      "id": "svc-mango-detailing-quartz-coating",
+      "tenant_id": "preview-mango-detailing",
+      "code": "quartz-coating",
+      "category": "Уход и защита",
+      "name": "Кварцевое защитное покрытие кузова",
+      "short_description": "Быстрое гидрофобное покрытие для блеска и защиты кузова от грязи и осадков.",
+      "price_rub": 2000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-mango-detailing-clean-bay-2"
+      ]
+    },
+    {
+      "id": "svc-mango-detailing-headlights-ppf",
+      "tenant_id": "preview-mango-detailing",
+      "code": "headlights-ppf",
+      "category": "Плёнка PPF",
+      "name": "Защита передней оптики от сколов",
+      "short_description": "Оклейка фар прозрачным полиуретаном для защиты от пескоструя, гравия и помутнения.",
+      "price_rub": 4000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/mango-detailing/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-mango-detailing-ppf-bay-1"
+      ]
+    },
+    {
+      "id": "svc-mango-detailing-ppf-risk-zones-pack",
+      "tenant_id": "preview-mango-detailing",
+      "code": "ppf-risk-zones-pack",
+      "category": "Плёнка PPF",
+      "name": "Оклейка зон риска полиуретаном (комплекс)",
+      "short_description": "Капот, передний бампер, крылья, фары, стойки и зеркала — максимальная защита передней части.",
+      "price_rub": 59000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": "/s/mango-detailing/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-mango-detailing-ppf-bay-1"
+      ]
+    },
+    {
+      "id": "svc-mango-detailing-windshield-polishing",
+      "tenant_id": "preview-mango-detailing",
+      "code": "windshield-polishing",
+      "category": "Стёкла и мото",
+      "name": "Полировка лобового стекла (от)",
+      "short_description": "Устранение затёртостей от дворников и мелких царапин без оптических искажений.",
+      "price_rub": 7000,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-mango-detailing-ppf-bay-1",
+        "res-mango-detailing-clean-bay-2"
+      ]
+    },
+    {
+      "id": "svc-mango-detailing-moto-polishing",
+      "tenant_id": "preview-mango-detailing",
+      "code": "moto-polishing",
+      "category": "Стёкла и мото",
+      "name": "Полировка мотоцикла",
+      "short_description": "Деликатная полировка пластика, бака и хромированных элементов мотоцикла.",
+      "price_rub": 9000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-mango-detailing-clean-bay-2"
+      ]
+    },
+    {
+      "id": "svc-mango-detailing-radiator-mesh",
+      "tenant_id": "preview-mango-detailing",
+      "code": "radiator-mesh",
+      "category": "Дооснащение",
+      "name": "Установка защитных сеток в бампер",
+      "short_description": "Защита радиатора от камней и насекомых с аккуратным скрытым креплением.",
+      "price_rub": 5000,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 7,
+      "resource_ids": [
+        "res-mango-detailing-tech-bay-3"
+      ]
+    },
+    {
+      "id": "svc-mango-detailing-multimedia-russification",
+      "tenant_id": "preview-mango-detailing",
+      "code": "multimedia-russification",
+      "category": "Дооснащение",
+      "name": "Русификация авто (мультимедиа)",
+      "short_description": "Перевод меню, приборной панели и настройка навигации под РФ. Доступна рассрочка.",
+      "price_rub": 25000,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 8,
+      "resource_ids": [
+        "res-mango-detailing-tech-bay-3"
+      ]
+    },
+    {
+      "id": "svc-mango-detailing-camera-360-install",
+      "tenant_id": "preview-mango-detailing",
+      "code": "camera-360-install",
+      "category": "Дооснащение",
+      "name": "Установка кругового обзора 360°",
+      "short_description": "Монтаж и калибровка системы кругового обзора на совместимую мультимедиа.",
+      "price_rub": 30000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 9,
+      "resource_ids": [
+        "res-mango-detailing-tech-bay-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "22:00",
+      "last_intake_time": "20:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-mango-detailing-hero-main",
+      "tenant_id": "preview-mango-detailing",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/mango-detailing/assets/hero.jpg",
+      "alt": "Бокс детейлинг-центра Манго в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-mango-detailing-gallery-1",
+      "tenant_id": "preview-mango-detailing",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/mango-detailing/assets/ppf.jpg",
+      "alt": "Оклейка фар и зон риска полиуретановой плёнкой",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-mango-detailing-studio-logo",
+      "tenant_id": "preview-mango-detailing",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/mango-detailing/assets/icon.svg",
+      "alt": "Логотип Манго Детейлинг",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-dialog-avto-servis-avtoservis-kazan",
+    "slug": "dialog-avto-servis-avtoservis-kazan",
+    "name": "Диалог Авто Сервис",
+    "short_name": "Диалог Авто",
+    "tagline": "Компьютерная диагностика, плановое ТО и слесарный ремонт с честной сметой",
+    "category_label": "Автосервис",
+    "mode": "live",
+    "timezone": "Europe/Moscow",
+    "currency": "RUB",
+    "accent_hex": "#F97316",
+    "background_hex": "#0B0C10",
+    "phone": "+78432335748",
+    "address": "Казань, улица Декабристов, 79",
+    "city": "Казань",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Диалог Авто Сервис и записаться на удобное время.",
+    "hero_image_url": "/s/dialog-avto-servis-avtoservis-kazan/assets/hero.jpg",
+    "logo_url": "/s/dialog-avto-servis-avtoservis-kazan/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-dialog-avto-servis-avtoservis-kazan-bay-1",
+      "tenant_id": "preview-dialog-avto-servis-avtoservis-kazan",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-dialog-avto-servis-avtoservis-kazan-diagnostics",
+      "tenant_id": "preview-dialog-avto-servis-avtoservis-kazan",
+      "code": "diagnostics",
+      "category": "Диагностика",
+      "name": "Компьютерная диагностика и осмотр ходовой",
+      "short_description": "Чтение электронных блоков сканером и проверка подвески на подъёмнике.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/dialog-avto-servis-avtoservis-kazan/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-dialog-avto-servis-avtoservis-kazan-bay-1"
+      ]
+    },
+    {
+      "id": "svc-dialog-avto-servis-avtoservis-kazan-oil-service",
+      "tenant_id": "preview-dialog-avto-servis-avtoservis-kazan",
+      "code": "oil-service",
+      "category": "ТО и масла",
+      "name": "Плановое ТО: замена масла и фильтров",
+      "short_description": "Замена масла ДВС, масляного, воздушного и салонного фильтров.",
+      "price_rub": 1800,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/dialog-avto-servis-avtoservis-kazan/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-dialog-avto-servis-avtoservis-kazan-bay-1"
+      ]
+    },
+    {
+      "id": "svc-dialog-avto-servis-avtoservis-kazan-chassis-repair",
+      "tenant_id": "preview-dialog-avto-servis-avtoservis-kazan",
+      "code": "chassis-repair",
+      "category": "Ремонт",
+      "name": "Ремонт подвески и тормозной системы",
+      "short_description": "Замена рычагов, стоек, колодок и дисков с согласованием сметы.",
+      "price_rub": 3000,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/dialog-avto-servis-avtoservis-kazan/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-dialog-avto-servis-avtoservis-kazan-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-dialog-avto-servis-avtoservis-kazan-hero-main",
+      "tenant_id": "preview-dialog-avto-servis-avtoservis-kazan",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/dialog-avto-servis-avtoservis-kazan/assets/hero.jpg",
+      "alt": "Бокс Диалог Авто Сервис",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-dialog-avto-servis-avtoservis-kazan-gallery-1",
+      "tenant_id": "preview-dialog-avto-servis-avtoservis-kazan",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/dialog-avto-servis-avtoservis-kazan/assets/card1.jpg",
+      "alt": "Работы Диалог Авто Сервис",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-dialog-avto-servis-avtoservis-kazan-studio-logo",
+      "tenant_id": "preview-dialog-avto-servis-avtoservis-kazan",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/dialog-avto-servis-avtoservis-kazan/assets/icon.svg",
+      "alt": "Логотип Диалог Авто Сервис",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

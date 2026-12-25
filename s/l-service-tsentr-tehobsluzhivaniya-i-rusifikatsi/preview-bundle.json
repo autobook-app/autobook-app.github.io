@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+    "slug": "l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+    "name": "L Service",
+    "short_name": "L Service",
+    "tagline": "Обслуживание и ремонт автомобилей: двигатели, подвеска, масла и электрика",
+    "category_label": "Автосервис и техцентр",
+    "mode": "live",
+    "timezone": "Asia/Novosibirsk",
+    "currency": "RUB",
+    "accent_hex": "#EAB308",
+    "background_hex": "#0B0C10",
+    "phone": "+79963775959",
+    "address": "Новосибирск, 9 Ноября, 245",
+    "city": "Новосибирск",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": "https://t.me/li_service54",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в L Service и записаться на удобное время.",
+    "hero_image_url": "/s/l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi/assets/hero.jpg",
+    "logo_url": "/s/l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-bay-1",
+      "tenant_id": "preview-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-diagnostics",
+      "tenant_id": "preview-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+      "code": "diagnostics",
+      "category": "Диагностика",
+      "name": "Компьютерная диагностика и осмотр ходовой",
+      "short_description": "Чтение электронных блоков сканером и проверка подвески на подъёмнике.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-bay-1"
+      ]
+    },
+    {
+      "id": "svc-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-oil-service",
+      "tenant_id": "preview-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+      "code": "oil-service",
+      "category": "ТО и масла",
+      "name": "Плановое ТО: замена масла и фильтров",
+      "short_description": "Замена масла ДВС, масляного, воздушного и салонного фильтров.",
+      "price_rub": 1800,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-bay-1"
+      ]
+    },
+    {
+      "id": "svc-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-chassis-repair",
+      "tenant_id": "preview-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+      "code": "chassis-repair",
+      "category": "Ремонт",
+      "name": "Ремонт подвески и тормозной системы",
+      "short_description": "Замена рычагов, стоек, колодок и дисков с согласованием сметы.",
+      "price_rub": 3000,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-hero-main",
+      "tenant_id": "preview-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi/assets/hero.jpg",
+      "alt": "Бокс L Service",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-gallery-1",
+      "tenant_id": "preview-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi/assets/card1.jpg",
+      "alt": "Работы L Service",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi-studio-logo",
+      "tenant_id": "preview-l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/l-service-tsentr-tehobsluzhivaniya-i-rusifikatsi/assets/icon.svg",
+      "alt": "Логотип L Service",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

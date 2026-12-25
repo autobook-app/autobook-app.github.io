@@ -1,0 +1,266 @@
+{
+  "tenant": {
+    "id": "preview-autopro63-samara",
+    "slug": "autopro63-samara",
+    "name": "AutoPro63 Детейлинг и PDR",
+    "short_name": "AutoPro63",
+    "tagline": "Удаление вмятин без покраски PDR, бронеплёнка, полировка, Bi-LED свет и химчистка на Карбышева",
+    "category_label": "Студия PDR и детейлинга",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#EF4444",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (937) 990-30-02",
+    "address": "Самара, ул. Карбышева, 63В",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9A%D0%B0%D1%80%D0%B1%D1%8B%D1%88%D0%B5%D0%B2%D0%B0%2C%2063%D0%92",
+    "whatsapp": "+79379903002",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Подскажу расценки студии AutoPro63 (ул. Карбышева, 63В) на удаление вмятин PDR, полировку, бронеплёнку или свет и покажу свободные окна.",
+    "hero_image_url": "/s/autopro63-samara/assets/hero.jpg",
+    "logo_url": "/s/autopro63-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-autopro63-samara-pdr-bay-1",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "pdr-bay-1",
+      "name": "Пост удаления вмятин PDR №1",
+      "description": "Ювелирное выправление вмятин без покраски с сохранением заводского ЛКП",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-autopro63-samara-polish-ppf-2",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "polish-ppf-2",
+      "name": "Бокс полировки и бронеплёнки №2",
+      "description": "Полировка кузова и фар, керамика и оклейка антигравийной плёнкой",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-autopro63-samara-light-clean-3",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "light-clean-3",
+      "name": "Бокс оптики Bi-LED и детейлинга салона №3",
+      "description": "Установка Bi-LED линз, безопасная мойка двигателя и химчистка интерьера",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-autopro63-samara-pdr-dent-repair",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "pdr-dent-repair",
+      "category": "Ремонт вмятин PDR",
+      "name": "Удаление вмятин без покраски PDR (от)",
+      "short_description": "Локальное выправление вмятин после парковки, снега или града с сохранением родной краски.",
+      "price_rub": 1500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/autopro63-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-autopro63-samara-pdr-bay-1"
+      ]
+    },
+    {
+      "id": "svc-autopro63-samara-headlights-ppf",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "headlights-ppf",
+      "category": "Бронеплёнка и свет",
+      "name": "Оклейка фар / зон кузова бронеплёнкой (от)",
+      "short_description": "Защита оптики и уязвимых элементов полиуретановой плёнкой от сколов и пескоструя.",
+      "price_rub": 2000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/autopro63-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-autopro63-samara-polish-ppf-2"
+      ]
+    },
+    {
+      "id": "svc-autopro63-samara-biled-upgrade",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "biled-upgrade",
+      "category": "Бронеплёнка и свет",
+      "name": "Установка Bi-LED модулей в фары (от)",
+      "short_description": "Модернизация головного света с чёткой светотеневой границей и настройкой на стенде.",
+      "price_rub": 8000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-autopro63-samara-light-clean-3"
+      ]
+    },
+    {
+      "id": "svc-autopro63-samara-engine-bay-wash",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "engine-bay-wash",
+      "category": "Детейлинг и уход",
+      "name": "Безопасная детейлинг-мойка двигателя (от)",
+      "short_description": "Деликатная очистка и консервация подкапотного пространства диэлектрическим составом.",
+      "price_rub": 2000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-autopro63-samara-light-clean-3"
+      ]
+    },
+    {
+      "id": "svc-autopro63-samara-body-polishing",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "body-polishing",
+      "category": "Детейлинг и уход",
+      "name": "Детейлинг-полировка кузова + защита (от)",
+      "short_description": "Восстановление зеркального блеска ЛКП и нанесение защитного керамического состава.",
+      "price_rub": 11000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/autopro63-samara/assets/ppf.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-autopro63-samara-polish-ppf-2"
+      ]
+    },
+    {
+      "id": "svc-autopro63-samara-interior-dry-clean",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "interior-dry-clean",
+      "category": "Детейлинг и уход",
+      "name": "Комплексный детейлинг и химчистка салона (от)",
+      "short_description": "Глубокая чистка сидений, пола, потолка и труднодоступных зон интерьера.",
+      "price_rub": 8000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-autopro63-samara-light-clean-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-autopro63-samara-hero-main",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/autopro63-samara/assets/hero.jpg",
+      "alt": "Бокс студии AutoPro63 на Карбышева в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-autopro63-samara-gallery-1",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/autopro63-samara/assets/ppf.jpg",
+      "alt": "Бронеплёнка и полировка в AutoPro63",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-autopro63-samara-studio-logo",
+      "tenant_id": "preview-autopro63-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/autopro63-samara/assets/icon.svg",
+      "alt": "Логотип AutoPro63",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

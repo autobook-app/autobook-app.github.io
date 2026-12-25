@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-trianon-perm",
+    "slug": "trianon-perm",
+    "name": "Трианон Авто",
+    "short_name": "Трианон",
+    "tagline": "Поклеешная и детейлинг с 2009 года: антигравийные плёнки, керамика и 3-фазная мойка",
+    "category_label": "Студия оклейки и детейлинга",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#F97316",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (963) 883-97-25",
+    "address": "Пермь, ул. Советская, 104/2",
+    "city": "Пермь",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Трианон Авто и найти свободное окно.",
+    "hero_image_url": "/s/trianon-perm/assets/hero.jpg",
+    "logo_url": "/s/trianon-perm/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-trianon-perm-bay-1",
+      "tenant_id": "preview-trianon-perm",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-trianon-perm-wash-3phase",
+      "tenant_id": "preview-trianon-perm",
+      "code": "wash-3phase",
+      "category": "Детейлинг-мойка",
+      "name": "Трёхфазная мойка кузова и салона",
+      "short_description": "Двухфазный бесконтакт + ручная мойка крупнопористой губкой и сушка турбосушкой.",
+      "price_rub": 2000,
+      "duration_minutes": 75,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/trianon-perm/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-trianon-perm-bay-1"
+      ]
+    },
+    {
+      "id": "svc-trianon-perm-pokleeshnaya-ppf",
+      "tenant_id": "preview-trianon-perm",
+      "code": "pokleeshnaya-ppf",
+      "category": "Поклеешная",
+      "name": "Антигравийная оклейка (винил / полиуретан)",
+      "short_description": "Бронирование ударной части авто, оптики, зон под ручками и порогов.",
+      "price_rub": 16500,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/trianon-perm/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-trianon-perm-bay-1"
+      ]
+    },
+    {
+      "id": "svc-trianon-perm-noise-polish",
+      "tenant_id": "preview-trianon-perm",
+      "code": "noise-polish",
+      "category": "Полировка",
+      "name": "Полировка кузова и оптики",
+      "short_description": "Устранение паутинки после моек и восстановление прозрачности фар.",
+      "price_rub": 7500,
+      "duration_minutes": 210,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/trianon-perm/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-trianon-perm-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-trianon-perm-hero-main",
+      "tenant_id": "preview-trianon-perm",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/trianon-perm/assets/hero.jpg",
+      "alt": "Бокс Трианон Авто",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-trianon-perm-gallery-1",
+      "tenant_id": "preview-trianon-perm",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/trianon-perm/assets/card1.jpg",
+      "alt": "Работы Трианон Авто",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-trianon-perm-studio-logo",
+      "tenant_id": "preview-trianon-perm",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/trianon-perm/assets/icon.svg",
+      "alt": "Логотип Трианон Авто",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

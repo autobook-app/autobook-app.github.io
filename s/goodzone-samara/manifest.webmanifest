@@ -1,0 +1,33 @@
+{
+  "id": "/s/goodzone-samara/",
+  "name": "GOODZONE Detailing",
+  "short_name": "GOODZONE",
+  "description": "Онлайн-запись в студию детейлинга GOODZONE / Гудзон (Самара, ул. Ново-Урицкая, 10А): полиуретановая и цветная плёнка, полировка, керамика, нанокомплекс, химчистка и PDR.",
+  "start_url": "/s/goodzone-samara/",
+  "scope": "/s/goodzone-samara/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/goodzone-samara/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/goodzone-samara/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/goodzone-samara/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

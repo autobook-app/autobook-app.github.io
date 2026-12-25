@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-delfin-avtomoyka-kazan",
+    "slug": "delfin-avtomoyka-kazan",
+    "name": "Дельфин",
+    "short_name": "Дельфин",
+    "tagline": "Комплексная автомойка и детейлинг-уход: чистота кузова, дисков и салона без царапин",
+    "category_label": "Автомойка",
+    "mode": "live",
+    "timezone": "Europe/Moscow",
+    "currency": "RUB",
+    "accent_hex": "#F97316",
+    "background_hex": "#0B0C10",
+    "phone": "+78432602202",
+    "address": "Казань, улица Рустема Яхина, 2Б",
+    "city": "Казань",
+    "map_url": null,
+    "whatsapp": "+79662602202",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Дельфин и записаться на удобное время.",
+    "hero_image_url": "/s/delfin-avtomoyka-kazan/assets/hero.jpg",
+    "logo_url": "/s/delfin-avtomoyka-kazan/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-delfin-avtomoyka-kazan-bay-1",
+      "tenant_id": "preview-delfin-avtomoyka-kazan",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-delfin-avtomoyka-kazan-complex-wash",
+      "tenant_id": "preview-delfin-avtomoyka-kazan",
+      "code": "complex-wash",
+      "category": "Мойка",
+      "name": "Комплексная двухфазная мойка",
+      "short_description": "Бережная мойка кузова, коврики, пылесос салона, протирка пластика и стёкол.",
+      "price_rub": 1400,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/delfin-avtomoyka-kazan/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-delfin-avtomoyka-kazan-bay-1"
+      ]
+    },
+    {
+      "id": "svc-delfin-avtomoyka-kazan-detail-wash",
+      "tenant_id": "preview-delfin-avtomoyka-kazan",
+      "code": "detail-wash",
+      "category": "Уход",
+      "name": "Трёхфазная детейлинг-мойка с воском",
+      "short_description": "Очистка дисков, арок и дверных проёмов с гидрофобной консервацией.",
+      "price_rub": 2200,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/delfin-avtomoyka-kazan/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-delfin-avtomoyka-kazan-bay-1"
+      ]
+    },
+    {
+      "id": "svc-delfin-avtomoyka-kazan-interior-clean",
+      "tenant_id": "preview-delfin-avtomoyka-kazan",
+      "code": "interior-clean",
+      "category": "Салон",
+      "name": "Химчистка сидений и пола",
+      "short_description": "Глубокая очистка тканевого или кожаного салона гипоаллергенной химией.",
+      "price_rub": 5500,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/delfin-avtomoyka-kazan/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-delfin-avtomoyka-kazan-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-delfin-avtomoyka-kazan-hero-main",
+      "tenant_id": "preview-delfin-avtomoyka-kazan",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/delfin-avtomoyka-kazan/assets/hero.jpg",
+      "alt": "Бокс Дельфин",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-delfin-avtomoyka-kazan-gallery-1",
+      "tenant_id": "preview-delfin-avtomoyka-kazan",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/delfin-avtomoyka-kazan/assets/card1.jpg",
+      "alt": "Работы Дельфин",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-delfin-avtomoyka-kazan-studio-logo",
+      "tenant_id": "preview-delfin-avtomoyka-kazan",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/delfin-avtomoyka-kazan/assets/icon.svg",
+      "alt": "Логотип Дельфин",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

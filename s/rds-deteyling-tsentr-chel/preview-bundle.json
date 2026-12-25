@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-rds-deteyling-tsentr-chel",
+    "slug": "rds-deteyling-tsentr-chel",
+    "name": "RDS",
+    "short_name": "RDS",
+    "tagline": "Восстановительная полировка, защитная керамика и глубокая химчистка салона",
+    "category_label": "Детейлинг-центр",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#8B5CF6",
+    "background_hex": "#0B0C10",
+    "phone": "+79080936474",
+    "address": "Челябинск, улица Университетская Набережная, 68 ст3",
+    "city": "Челябинск",
+    "map_url": null,
+    "whatsapp": "+79080936474",
+    "telegram": "https://t.me/rds_detailing",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в RDS и записаться на удобное время.",
+    "hero_image_url": "/s/rds-deteyling-tsentr-chel/assets/hero.jpg",
+    "logo_url": "/s/rds-deteyling-tsentr-chel/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-rds-deteyling-tsentr-chel-bay-1",
+      "tenant_id": "preview-rds-deteyling-tsentr-chel",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-rds-deteyling-tsentr-chel-polishing",
+      "tenant_id": "preview-rds-deteyling-tsentr-chel",
+      "code": "polishing",
+      "category": "Полировка",
+      "name": "Восстановительная полировка кузова",
+      "short_description": "Удаление мелкой риски и голограмм с замером толщины ЛКП.",
+      "price_rub": 12000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/rds-deteyling-tsentr-chel/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-rds-deteyling-tsentr-chel-bay-1"
+      ]
+    },
+    {
+      "id": "svc-rds-deteyling-tsentr-chel-ceramic",
+      "tenant_id": "preview-rds-deteyling-tsentr-chel",
+      "code": "ceramic",
+      "category": "Защита",
+      "name": "Керамическое покрытие 9H",
+      "short_description": "Защита кузова в 2 слоя с мощным гидрофобом и глубоким блеском.",
+      "price_rub": 18000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/rds-deteyling-tsentr-chel/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-rds-deteyling-tsentr-chel-bay-1"
+      ]
+    },
+    {
+      "id": "svc-rds-deteyling-tsentr-chel-dry-cleaning",
+      "tenant_id": "preview-rds-deteyling-tsentr-chel",
+      "code": "dry-cleaning",
+      "category": "Салон",
+      "name": "Глубокая химчистка салона",
+      "short_description": "Деликатная очистка сидений, ковролина, потолка и пластика.",
+      "price_rub": 8500,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/rds-deteyling-tsentr-chel/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-rds-deteyling-tsentr-chel-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-rds-deteyling-tsentr-chel-hero-main",
+      "tenant_id": "preview-rds-deteyling-tsentr-chel",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/rds-deteyling-tsentr-chel/assets/hero.jpg",
+      "alt": "Бокс RDS",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-rds-deteyling-tsentr-chel-gallery-1",
+      "tenant_id": "preview-rds-deteyling-tsentr-chel",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/rds-deteyling-tsentr-chel/assets/card1.jpg",
+      "alt": "Работы RDS",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-rds-deteyling-tsentr-chel-studio-logo",
+      "tenant_id": "preview-rds-deteyling-tsentr-chel",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/rds-deteyling-tsentr-chel/assets/icon.svg",
+      "alt": "Логотип RDS",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+    "slug": "svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+    "name": "Svetodiod96.ru",
+    "short_name": "Svetodiod96.ru",
+    "tagline": "Профессиональный автосвет: установка Bi-LED линз, полировка и бронирование фар",
+    "category_label": "Федеральная сеть студий автосвета",
+    "mode": "live",
+    "timezone": "Europe/Moscow",
+    "currency": "RUB",
+    "accent_hex": "#EAB308",
+    "background_hex": "#0B0C10",
+    "phone": "+78432118090",
+    "address": "Казань, улица Рашида Вагапова, 6а",
+    "city": "Казань",
+    "map_url": null,
+    "whatsapp": "+79999992686",
+    "telegram": "https://t.me/svetodiod96ru",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Svetodiod96.ru и записаться на удобное время.",
+    "hero_image_url": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/assets/hero.jpg",
+    "logo_url": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-bay-1",
+      "tenant_id": "preview-svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-biled-install",
+      "tenant_id": "preview-svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+      "code": "biled-install",
+      "category": "Автосвет",
+      "name": "Установка Bi-LED линз в фары",
+      "short_description": "Яркий ближний и дальний свет с чёткой светотеневой границей.",
+      "price_rub": 16500,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-bay-1"
+      ]
+    },
+    {
+      "id": "svc-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-headlight-polish",
+      "tenant_id": "preview-svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+      "code": "headlight-polish",
+      "category": "Оптика",
+      "name": "Полировка и бронирование фар",
+      "short_description": "Убираем помутнение и желтизну, закрываем полиуретановой плёнкой.",
+      "price_rub": 4500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-bay-1"
+      ]
+    },
+    {
+      "id": "svc-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-fog-light",
+      "tenant_id": "preview-svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+      "code": "fog-light",
+      "category": "Регулировка",
+      "name": "Герметизация и настройка света на стенде",
+      "short_description": "Устранение запотевания фар и точная регулировка по прибору.",
+      "price_rub": 2500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-hero-main",
+      "tenant_id": "preview-svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/assets/hero.jpg",
+      "alt": "Бокс Svetodiod96.ru",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-gallery-1",
+      "tenant_id": "preview-svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/assets/card1.jpg",
+      "alt": "Работы Svetodiod96.ru",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-svetodiod96ru-federalnaya-set-studiy-avtosveta-k-studio-logo",
+      "tenant_id": "preview-svetodiod96ru-federalnaya-set-studiy-avtosveta-k",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/svetodiod96ru-federalnaya-set-studiy-avtosveta-k/assets/icon.svg",
+      "alt": "Логотип Svetodiod96.ru",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

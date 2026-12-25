@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-polirovka-far-54-nsk",
+    "slug": "polirovka-far-54-nsk",
+    "name": "Полировка фар 54",
+    "short_name": "Полировка фар",
+    "tagline": "Профессиональный автосвет: установка Bi-LED линз, полировка и бронирование фар",
+    "category_label": "Студия автосвета",
+    "mode": "live",
+    "timezone": "Asia/Novosibirsk",
+    "currency": "RUB",
+    "accent_hex": "#06B6D4",
+    "background_hex": "#0B0C10",
+    "phone": "+79137175499",
+    "address": "Новосибирск, улица Связистов, 161/1 к Ж",
+    "city": "Новосибирск",
+    "map_url": null,
+    "whatsapp": "+79137175499",
+    "telegram": "https://t.me/+79137175499",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Полировка фар 54 и записаться на удобное время.",
+    "hero_image_url": "/s/polirovka-far-54-nsk/assets/hero.jpg",
+    "logo_url": "/s/polirovka-far-54-nsk/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-polirovka-far-54-nsk-bay-1",
+      "tenant_id": "preview-polirovka-far-54-nsk",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-polirovka-far-54-nsk-biled-install",
+      "tenant_id": "preview-polirovka-far-54-nsk",
+      "code": "biled-install",
+      "category": "Автосвет",
+      "name": "Установка Bi-LED линз в фары",
+      "short_description": "Яркий ближний и дальний свет с чёткой светотеневой границей.",
+      "price_rub": 16500,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/polirovka-far-54-nsk/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-polirovka-far-54-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-polirovka-far-54-nsk-headlight-polish",
+      "tenant_id": "preview-polirovka-far-54-nsk",
+      "code": "headlight-polish",
+      "category": "Оптика",
+      "name": "Полировка и бронирование фар",
+      "short_description": "Убираем помутнение и желтизну, закрываем полиуретановой плёнкой.",
+      "price_rub": 4500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/polirovka-far-54-nsk/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-polirovka-far-54-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-polirovka-far-54-nsk-fog-light",
+      "tenant_id": "preview-polirovka-far-54-nsk",
+      "code": "fog-light",
+      "category": "Регулировка",
+      "name": "Герметизация и настройка света на стенде",
+      "short_description": "Устранение запотевания фар и точная регулировка по прибору.",
+      "price_rub": 2500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/polirovka-far-54-nsk/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-polirovka-far-54-nsk-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-polirovka-far-54-nsk-hero-main",
+      "tenant_id": "preview-polirovka-far-54-nsk",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/polirovka-far-54-nsk/assets/hero.jpg",
+      "alt": "Бокс Полировка фар 54",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-polirovka-far-54-nsk-gallery-1",
+      "tenant_id": "preview-polirovka-far-54-nsk",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/polirovka-far-54-nsk/assets/card1.jpg",
+      "alt": "Работы Полировка фар 54",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-polirovka-far-54-nsk-studio-logo",
+      "tenant_id": "preview-polirovka-far-54-nsk",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/polirovka-far-54-nsk/assets/icon.svg",
+      "alt": "Логотип Полировка фар 54",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}
