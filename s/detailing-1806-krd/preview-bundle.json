@@ -1,0 +1,178 @@
+{
+  "tenant": {
+    "id": "preview-detailing-1806-krd",
+    "slug": "detailing-1806-krd",
+    "name": "Детейлинг-центр 1806",
+    "short_name": "Детейлинг-центр",
+    "tagline": "Профессиональный уход и обслуживание автомобиля по предварительной записи",
+    "category_label": "Автосервис",
+    "mode": "preview",
+    "timezone": "Europe/Moscow",
+    "currency": "RUB",
+    "accent_hex": "#F97316",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (900) 000-00-00",
+    "address": "Краснодар, ул. Примерная, 1",
+    "city": "Краснодар",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Детейлинг-центр 1806 и найти свободное окно.",
+    "hero_image_url": "/s/detailing-1806-krd/assets/hero.svg",
+    "logo_url": "/s/detailing-1806-krd/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-detailing-1806-krd-bay-1",
+      "tenant_id": "preview-detailing-1806-krd",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-detailing-1806-krd-diagnostics",
+      "tenant_id": "preview-detailing-1806-krd",
+      "code": "diagnostics",
+      "category": "Диагностика",
+      "name": "Детейлинг-мойка",
+      "short_description": "Чтение ошибок, проверка блоков управления и ходовой части.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/detailing-1806-krd/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-detailing-1806-krd-bay-1"
+      ]
+    },
+    {
+      "id": "svc-detailing-1806-krd-oil-change",
+      "tenant_id": "preview-detailing-1806-krd",
+      "code": "oil-change",
+      "category": "ТО",
+      "name": "Полировка кузова и фар",
+      "short_description": "Замена масла ДВС, масляного и воздушного фильтров.",
+      "price_rub": 1800,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/detailing-1806-krd/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-detailing-1806-krd-bay-1"
+      ]
+    },
+    {
+      "id": "svc-detailing-1806-krd-suspension",
+      "tenant_id": "preview-detailing-1806-krd",
+      "code": "suspension",
+      "category": "Ремонт",
+      "name": "Оклейка плёнками",
+      "short_description": "Проверка подвески на подъёмнике и замена изношенных узлов.",
+      "price_rub": 2500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/detailing-1806-krd/assets/hero.svg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-detailing-1806-krd-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-detailing-1806-krd-hero-main",
+      "tenant_id": "preview-detailing-1806-krd",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/detailing-1806-krd/assets/hero.svg",
+      "alt": "Обложка Детейлинг-центр 1806",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-detailing-1806-krd-studio-logo",
+      "tenant_id": "preview-detailing-1806-krd",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/detailing-1806-krd/assets/icon.svg",
+      "alt": "Логотип Детейлинг-центр 1806",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

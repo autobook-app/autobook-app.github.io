@@ -1,0 +1,178 @@
+{
+  "tenant": {
+    "id": "preview-avtosmak-servisnaya-firma-chel",
+    "slug": "avtosmak-servisnaya-firma-chel",
+    "name": "АвтоСмак, сервисная фирма",
+    "short_name": "АвтоСмак, сервисная",
+    "tagline": "Полный цикл сервисного обслуживания и ремонта авто",
+    "category_label": "Автосервис",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#EAB308",
+    "background_hex": "#0B0C10",
+    "phone": "+73512336336",
+    "address": "проспект Победы, 293а/1",
+    "city": "Челябинск",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": "https://t.me/+79127778585",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в АвтоСмак, сервисная фирма и найти свободное окно.",
+    "hero_image_url": "/s/avtosmak-servisnaya-firma-chel/assets/hero.svg",
+    "logo_url": "/s/avtosmak-servisnaya-firma-chel/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-avtosmak-servisnaya-firma-chel-bay-1",
+      "tenant_id": "preview-avtosmak-servisnaya-firma-chel",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-avtosmak-servisnaya-firma-chel-diagnostics",
+      "tenant_id": "preview-avtosmak-servisnaya-firma-chel",
+      "code": "diagnostics",
+      "category": "Диагностика",
+      "name": "Компьютерная диагностика",
+      "short_description": "Чтение ошибок, проверка блоков управления и ходовой части.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtosmak-servisnaya-firma-chel/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-avtosmak-servisnaya-firma-chel-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtosmak-servisnaya-firma-chel-oil-change",
+      "tenant_id": "preview-avtosmak-servisnaya-firma-chel",
+      "code": "oil-change",
+      "category": "ТО",
+      "name": "Замена масла и фильтров",
+      "short_description": "Замена масла ДВС, масляного и воздушного фильтров.",
+      "price_rub": 1800,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtosmak-servisnaya-firma-chel/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-avtosmak-servisnaya-firma-chel-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtosmak-servisnaya-firma-chel-suspension",
+      "tenant_id": "preview-avtosmak-servisnaya-firma-chel",
+      "code": "suspension",
+      "category": "Ремонт",
+      "name": "Диагностика и ремонт ходовой",
+      "short_description": "Проверка подвески на подъёмнике и замена изношенных узлов.",
+      "price_rub": 2500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtosmak-servisnaya-firma-chel/assets/hero.svg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-avtosmak-servisnaya-firma-chel-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-avtosmak-servisnaya-firma-chel-hero-main",
+      "tenant_id": "preview-avtosmak-servisnaya-firma-chel",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/avtosmak-servisnaya-firma-chel/assets/hero.svg",
+      "alt": "Обложка АвтоСмак, сервисная фирма",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-avtosmak-servisnaya-firma-chel-studio-logo",
+      "tenant_id": "preview-avtosmak-servisnaya-firma-chel",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/avtosmak-servisnaya-firma-chel/assets/icon.svg",
+      "alt": "Логотип АвтоСмак, сервисная фирма",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

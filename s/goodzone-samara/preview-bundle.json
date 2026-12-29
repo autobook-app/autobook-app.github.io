@@ -1,0 +1,286 @@
+{
+  "tenant": {
+    "id": "preview-goodzone-samara",
+    "slug": "goodzone-samara",
+    "name": "GOODZONE Detailing",
+    "short_name": "GOODZONE",
+    "tagline": "Оклейка цветным и прозрачным полиуретаном, полировка, керамика 9H, химчистка и PDR в Самаре",
+    "category_label": "Детейлинг-центр",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#8B5CF6",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (927) 702-55-57",
+    "address": "Самара, ул. Ново-Урицкая, 10А",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9D%D0%BE%D0%B2%D0%BE-%D0%A3%D1%80%D0%B8%D1%86%D0%BA%D0%B0%D1%8F%2C%2010%D0%90",
+    "whatsapp": "+79277025557",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу актуальный прайс студии GOODZONE (ул. Ново-Урицкая, 10А) и помогу выбрать свободное окно.",
+    "hero_image_url": "/s/goodzone-samara/assets/hero.jpg",
+    "logo_url": "/s/goodzone-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-goodzone-samara-nano-wash-1",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "nano-wash-1",
+      "name": "Детейлинг-пост мойки и ухода №1",
+      "description": "Фирменный нанокомплекс GOODZONE, мойка двигателя, антидождь и озонирование",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-goodzone-samara-polish-clean-2",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "polish-clean-2",
+      "name": "Бокс полировки, керамики и химчистки №2",
+      "description": "Детейлинг-полировка кузова, керамика 9H, полная химчистка и пропитка кожи",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-goodzone-samara-ppf-pdr-3",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "ppf-pdr-3",
+      "name": "Бокс плёнки, антихрома и PDR №3",
+      "description": "Оклейка прозрачным и цветным полиуретаном, бронь лобового и удаление вмятин PDR",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-goodzone-samara-nanocomplex-wash",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "nanocomplex-wash",
+      "category": "Мойка и уход",
+      "name": "Фирменный нанокомплекс от GOODZONE (от)",
+      "short_description": "Деликатная многофазная мойка кузова и салона с защитным гидрофобным составом.",
+      "price_rub": 3300,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/goodzone-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-goodzone-samara-nano-wash-1"
+      ]
+    },
+    {
+      "id": "svc-goodzone-samara-detailing-polishing",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "detailing-polishing",
+      "category": "Полировка и керамика",
+      "name": "Детейлинг-полировка кузова (от)",
+      "short_description": "Глубокое выведение риски, паутинки и помутнений лака до выставочного блеска.",
+      "price_rub": 16000,
+      "duration_minutes": 390,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/goodzone-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-goodzone-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-goodzone-samara-ceramic-9h",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "ceramic-9h",
+      "category": "Полировка и керамика",
+      "name": "Керамическое покрытие кузова 9H (от)",
+      "short_description": "Долговечная защита ЛКП, насыщенный цвет и мощный водоотталкивающий эффект.",
+      "price_rub": 10000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/goodzone-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-goodzone-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-goodzone-samara-full-dry-clean",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "full-dry-clean",
+      "category": "Химчистка и кожа",
+      "name": "Полная детейлинг-химчистка салона (от)",
+      "short_description": "Глубокая очистка всех поверхностей интерьера с уходом и защитой материалов.",
+      "price_rub": 12000,
+      "duration_minutes": 330,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-goodzone-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-goodzone-samara-headlights-ppf",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "headlights-ppf",
+      "category": "Бронеплёнка и PDR",
+      "name": "Оклейка фар антигравийной плёнкой (от)",
+      "short_description": "Бронирование головной оптики полиуретаном (прозрачным или с лёгким притемнением).",
+      "price_rub": 6000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-goodzone-samara-ppf-pdr-3"
+      ]
+    },
+    {
+      "id": "svc-goodzone-samara-windshield-ppf",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "windshield-ppf",
+      "category": "Бронеплёнка и PDR",
+      "name": "Бронирование лобового стекла плёнкой (от)",
+      "short_description": "Защита лобового стекла от сколов, звёздочек и трещин на трассе.",
+      "price_rub": 12000,
+      "duration_minutes": 150,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 20,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-goodzone-samara-ppf-pdr-3"
+      ]
+    },
+    {
+      "id": "svc-goodzone-samara-pdr-repair",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "pdr-repair",
+      "category": "Бронеплёнка и PDR",
+      "name": "Удаление вмятин без покраски PDR (от)",
+      "short_description": "Ювелирное выправление вмятин с полным сохранением заводского окраса.",
+      "price_rub": 1000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 7,
+      "resource_ids": [
+        "res-goodzone-samara-ppf-pdr-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-goodzone-samara-hero-main",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/goodzone-samara/assets/hero.jpg",
+      "alt": "Бокс студии GOODZONE (Гудзон) на Ново-Урицкой в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-goodzone-samara-gallery-1",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/goodzone-samara/assets/ppf.jpg",
+      "alt": "Оклейка полиуретаном и полировка в GOODZONE",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-goodzone-samara-studio-logo",
+      "tenant_id": "preview-goodzone-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/goodzone-samara/assets/icon.svg",
+      "alt": "Логотип GOODZONE",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

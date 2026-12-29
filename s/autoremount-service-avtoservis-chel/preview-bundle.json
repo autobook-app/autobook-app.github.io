@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-autoremount-service-avtoservis-chel",
+    "slug": "autoremount-service-avtoservis-chel",
+    "name": "AutoRemount-Service",
+    "short_name": "AutoRemount-Service",
+    "tagline": "Компьютерная диагностика, плановое ТО и слесарный ремонт с честной сметой",
+    "category_label": "Автосервис",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#22C55E",
+    "background_hex": "#0B0C10",
+    "phone": "+73512334133",
+    "address": "Челябинск, Копейское шоссе, 36а/1",
+    "city": "Челябинск",
+    "map_url": null,
+    "whatsapp": "+79507254818",
+    "telegram": "https://t.me/+79507254818",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в AutoRemount-Service и записаться на удобное время.",
+    "hero_image_url": "/s/autoremount-service-avtoservis-chel/assets/hero.jpg",
+    "logo_url": "/s/autoremount-service-avtoservis-chel/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-autoremount-service-avtoservis-chel-bay-1",
+      "tenant_id": "preview-autoremount-service-avtoservis-chel",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-autoremount-service-avtoservis-chel-diagnostics",
+      "tenant_id": "preview-autoremount-service-avtoservis-chel",
+      "code": "diagnostics",
+      "category": "Диагностика",
+      "name": "Компьютерная диагностика и осмотр ходовой",
+      "short_description": "Чтение электронных блоков сканером и проверка подвески на подъёмнике.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/autoremount-service-avtoservis-chel/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-autoremount-service-avtoservis-chel-bay-1"
+      ]
+    },
+    {
+      "id": "svc-autoremount-service-avtoservis-chel-oil-service",
+      "tenant_id": "preview-autoremount-service-avtoservis-chel",
+      "code": "oil-service",
+      "category": "ТО и масла",
+      "name": "Плановое ТО: замена масла и фильтров",
+      "short_description": "Замена масла ДВС, масляного, воздушного и салонного фильтров.",
+      "price_rub": 1800,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/autoremount-service-avtoservis-chel/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-autoremount-service-avtoservis-chel-bay-1"
+      ]
+    },
+    {
+      "id": "svc-autoremount-service-avtoservis-chel-chassis-repair",
+      "tenant_id": "preview-autoremount-service-avtoservis-chel",
+      "code": "chassis-repair",
+      "category": "Ремонт",
+      "name": "Ремонт подвески и тормозной системы",
+      "short_description": "Замена рычагов, стоек, колодок и дисков с согласованием сметы.",
+      "price_rub": 3000,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/autoremount-service-avtoservis-chel/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-autoremount-service-avtoservis-chel-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-autoremount-service-avtoservis-chel-hero-main",
+      "tenant_id": "preview-autoremount-service-avtoservis-chel",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/autoremount-service-avtoservis-chel/assets/hero.jpg",
+      "alt": "Бокс AutoRemount-Service",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-autoremount-service-avtoservis-chel-gallery-1",
+      "tenant_id": "preview-autoremount-service-avtoservis-chel",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/autoremount-service-avtoservis-chel/assets/card1.jpg",
+      "alt": "Работы AutoRemount-Service",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-autoremount-service-avtoservis-chel-studio-logo",
+      "tenant_id": "preview-autoremount-service-avtoservis-chel",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/autoremount-service-avtoservis-chel/assets/icon.svg",
+      "alt": "Логотип AutoRemount-Service",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

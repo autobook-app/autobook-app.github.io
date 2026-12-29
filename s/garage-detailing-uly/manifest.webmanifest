@@ -1,0 +1,33 @@
+{
+  "id": "/s/garage-detailing-uly/",
+  "name": "Garage Detailing",
+  "short_name": "GD",
+  "description": "Онлайн-запись в Garage Detailing: выберите услугу и удобное окно за 30 секунд.",
+  "start_url": "/s/garage-detailing-uly/",
+  "scope": "/s/garage-detailing-uly/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/garage-detailing-uly/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/garage-detailing-uly/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/garage-detailing-uly/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

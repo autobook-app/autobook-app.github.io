@@ -1,0 +1,33 @@
+{
+  "id": "/s/marafet-samara/",
+  "name": "Марафет Детейлинг",
+  "short_name": "Марафет",
+  "description": "Онлайн-запись в студию Марафет Детейлинг (Самара, ул. Авроры, 156В): двух- и трёхфазная мойка, полировка, керамика, химчистка, бронеплёнка и PDR.",
+  "start_url": "/s/marafet-samara/",
+  "scope": "/s/marafet-samara/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/marafet-samara/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/marafet-samara/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/marafet-samara/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

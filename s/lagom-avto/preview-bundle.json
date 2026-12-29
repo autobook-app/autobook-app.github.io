@@ -1,0 +1,298 @@
+{
+  "tenant": {
+    "id": "preview-lagom-avto",
+    "slug": "lagom-avto",
+    "name": "Lagom Avto",
+    "short_name": "Lagom Avto",
+    "tagline": "Сеть детейлинг-центров в Самаре: полировка, химчистка, предпродажная подготовка и PDR",
+    "category_label": "Детейлинг-центр",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#8B5CF6",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (964) 991-99-57",
+    "address": "Самара, ул. Аминева, 18А (также Антонова-Овсеенко, 46Б)",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%90%D0%BC%D0%B8%D0%BD%D0%B5%D0%B2%D0%B0%2C%2018%D0%90",
+    "whatsapp": "+79649919957",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу точный прайс Lagom Avto в Самаре и помогу выбрать удобное окно в боксе.",
+    "hero_image_url": "/s/lagom-avto/assets/hero.jpg",
+    "logo_url": "/s/lagom-avto/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-lagom-avto-polish-post-1",
+      "tenant_id": "preview-lagom-avto",
+      "code": "polish-post-1",
+      "name": "Пост полировки и нанопокрытий №1",
+      "description": "Полировка кузова, фар и нанесение защитных составов",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-lagom-avto-cabin-post-2",
+      "tenant_id": "preview-lagom-avto",
+      "code": "cabin-post-2",
+      "name": "Пост химчистки и салона №2",
+      "description": "Полная химчистка, защита кожи, озонация и предпродажка",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-lagom-avto-pdr-post-3",
+      "tenant_id": "preview-lagom-avto",
+      "code": "pdr-post-3",
+      "name": "Пост PDR и комплексов №3",
+      "description": "Удаление вмятин без покраски и комплексные работы",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-lagom-avto-body-polishing",
+      "tenant_id": "preview-lagom-avto",
+      "code": "body-polishing",
+      "category": "Полировка и защита",
+      "name": "Полировка кузова (от)",
+      "short_description": "Удаление паутинки, мелких царапин и возвращение глубокого зеркального блеска.",
+      "price_rub": 5190,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/lagom-avto/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-lagom-avto-polish-post-1"
+      ]
+    },
+    {
+      "id": "svc-lagom-avto-full-dry-cleaning",
+      "tenant_id": "preview-lagom-avto",
+      "code": "full-dry-cleaning",
+      "category": "Салон",
+      "name": "Полная химчистка салона (от)",
+      "short_description": "Комплексная глубокая чистка всех зон салона с деликатной обработкой кожи и текстиля.",
+      "price_rub": 10600,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-lagom-avto-cabin-post-2"
+      ]
+    },
+    {
+      "id": "svc-lagom-avto-presale-prep",
+      "tenant_id": "preview-lagom-avto",
+      "code": "presale-prep",
+      "category": "Комплексы",
+      "name": "Предпродажная подготовка (комплекс)",
+      "short_description": "Приведение кузова, салона и подкапотного пространства в идеальный товарный вид.",
+      "price_rub": 11500,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/lagom-avto/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-lagom-avto-cabin-post-2",
+        "res-lagom-avto-pdr-post-3"
+      ]
+    },
+    {
+      "id": "svc-lagom-avto-nano-body-protection",
+      "tenant_id": "preview-lagom-avto",
+      "code": "nano-body-protection",
+      "category": "Полировка и защита",
+      "name": "Нанопокрытие и защита кузова (от)",
+      "short_description": "Долговременный защитный слой от реагентов, соли и выгорания с гидрофобным эффектом.",
+      "price_rub": 7790,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-lagom-avto-polish-post-1"
+      ]
+    },
+    {
+      "id": "svc-lagom-avto-leather-protection",
+      "tenant_id": "preview-lagom-avto",
+      "code": "leather-protection",
+      "category": "Салон",
+      "name": "Защита кожи нанопокрытием",
+      "short_description": "Предотвращает окрашивание от джинсов, пересыхание и истирание кожаных сидений.",
+      "price_rub": 3250,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-lagom-avto-cabin-post-2"
+      ]
+    },
+    {
+      "id": "svc-lagom-avto-headlights-polish",
+      "tenant_id": "preview-lagom-avto",
+      "code": "headlights-polish",
+      "category": "Полировка и защита",
+      "name": "Полировка фар (от)",
+      "short_description": "Быстрое возвращение прозрачности оптики и яркости головного света.",
+      "price_rub": 1345,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-lagom-avto-polish-post-1",
+        "res-lagom-avto-pdr-post-3"
+      ]
+    },
+    {
+      "id": "svc-lagom-avto-pdr-dent-removal",
+      "tenant_id": "preview-lagom-avto",
+      "code": "pdr-dent-removal",
+      "category": "Комплексы",
+      "name": "Удаление вмятин без покраски (PDR)",
+      "short_description": "Выправление парковочных и градовых вмятин без перекраса детали.",
+      "price_rub": 1160,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 7,
+      "resource_ids": [
+        "res-lagom-avto-pdr-post-3"
+      ]
+    },
+    {
+      "id": "svc-lagom-avto-ozone-deodorize",
+      "tenant_id": "preview-lagom-avto",
+      "code": "ozone-deodorize",
+      "category": "Салон",
+      "name": "Озонация и удаление запахов",
+      "short_description": "Антибактериальная обработка салона и системы кондиционирования, устранение запаха табака.",
+      "price_rub": 1290,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 8,
+      "resource_ids": [
+        "res-lagom-avto-cabin-post-2"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-lagom-avto-hero-main",
+      "tenant_id": "preview-lagom-avto",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/lagom-avto/assets/hero.jpg",
+      "alt": "Бокс детейлинг-центра Lagom Avto в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-lagom-avto-studio-logo",
+      "tenant_id": "preview-lagom-avto",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/lagom-avto/assets/icon.svg",
+      "alt": "Логотип Lagom Avto",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "tenant": {
+    "id": "preview-chistodom-demo",
+    "slug": "chistodom-demo",
+    "name": "ЧистоДом Химчистка",
+    "short_name": "ЧистоДом",
+    "tagline": "Выездная химчистка диванов, матрасов, кресел и ковров на дому с сушкой и удалением запахов",
+    "category_label": "Химчистка мебели и клининг",
+    "mode": "live",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#2563EB",
+    "background_hex": "#F8FAFC",
+    "phone": "+7 (927) 000-00-00",
+    "address": "Выезд по всему городу • бесплатно от 2 500 ₽",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0",
+    "whatsapp": "+79270000000",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу стоимость химчистки дивана, матраса или ковра и покажу ближайшие окна для выезда мастера.",
+    "hero_image_url": "/s/chistodom-demo/assets/hero.jpg",
+    "logo_url": "/s/chistodom-demo/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-chistodom-demo-master-1",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "master-1",
+      "name": "Мастер Алексей",
+      "description": null,
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-chistodom-demo-master-2",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "master-2",
+      "name": "Мастер Дмитрий",
+      "description": null,
+      "is_active": true,
+      "sort_order": 2
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-chistodom-demo-sofa-straight",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "sofa-straight",
+      "category": "Диваны",
+      "name": "Химчистка прямого дивана (2–3 места)",
+      "short_description": "Глубокая экстракторная чистка обивки и подушек, выведение пятен и ополаскивание кондиционером.",
+      "price_rub": 2800,
+      "duration_minutes": 75,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/chistodom-demo/assets/sofa.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-chistodom-demo-master-1",
+        "res-chistodom-demo-master-2"
+      ]
+    },
+    {
+      "id": "svc-chistodom-demo-sofa-corner",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "sofa-corner",
+      "category": "Диваны",
+      "name": "Химчистка углового дивана с оттоманкой",
+      "short_description": "Полная чистка посадочных мест, подлокотников, спального блока и съёмных подушек.",
+      "price_rub": 3900,
+      "duration_minutes": 105,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/chistodom-demo/assets/sofa.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-chistodom-demo-master-1",
+        "res-chistodom-demo-master-2"
+      ]
+    },
+    {
+      "id": "svc-chistodom-demo-mattress-double",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "mattress-double",
+      "category": "Матрасы",
+      "name": "Химчистка двуспального матраса (2 стороны)",
+      "short_description": "Удаление жёлтых пятен, пылевых клещей и запахов гипоаллергенными составами.",
+      "price_rub": 2600,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/chistodom-demo/assets/hero.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-chistodom-demo-master-1",
+        "res-chistodom-demo-master-2"
+      ]
+    },
+    {
+      "id": "svc-chistodom-demo-armchair-set",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "armchair-set",
+      "category": "Кресла и стулья",
+      "name": "Химчистка кресла или комплекта из 4 стульев",
+      "short_description": "Деликатная чистка велюра, рогожки, флока и микровелюра с нейтрализацией химии.",
+      "price_rub": 1400,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/chistodom-demo/assets/sofa.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-chistodom-demo-master-1",
+        "res-chistodom-demo-master-2"
+      ]
+    },
+    {
+      "id": "svc-chistodom-demo-carpet-deep",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "carpet-deep",
+      "category": "Ковры и уборка",
+      "name": "Глубокая чистка ковра на дому (до 6 м²)",
+      "short_description": "Роторная обработка ворса, вымывание песка и запахов домашних животных.",
+      "price_rub": 2200,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/chistodom-demo/assets/hero.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-chistodom-demo-master-1",
+        "res-chistodom-demo-master-2"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:00",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-chistodom-demo-hero-main",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/chistodom-demo/assets/hero.jpg",
+      "alt": "Выездная химчистка мягкой мебели ЧистоДом",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-chistodom-demo-gallery-1",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/chistodom-demo/assets/sofa.jpg",
+      "alt": "Глубокая экстракторная чистка дивана",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-chistodom-demo-studio-logo",
+      "tenant_id": "preview-chistodom-demo",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/chistodom-demo/assets/icon.svg",
+      "alt": "Логотип ЧистоДом",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

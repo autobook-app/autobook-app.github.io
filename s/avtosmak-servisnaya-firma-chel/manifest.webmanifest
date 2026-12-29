@@ -1,0 +1,33 @@
+{
+  "id": "/s/avtosmak-servisnaya-firma-chel/",
+  "name": "АвтоСмак, сервисная фирма",
+  "short_name": "АвтоСмак, сервисная",
+  "description": "Онлайн-запись в АвтоСмак, сервисная фирма: выберите услугу и удобное окно за 30 секунд.",
+  "start_url": "/s/avtosmak-servisnaya-firma-chel/",
+  "scope": "/s/avtosmak-servisnaya-firma-chel/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/avtosmak-servisnaya-firma-chel/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/avtosmak-servisnaya-firma-chel/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/avtosmak-servisnaya-firma-chel/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-amg-detailing-perm",
+    "slug": "amg-detailing-perm",
+    "name": "Детейлинг студия АМГ",
+    "short_name": "АМГ",
+    "tagline": "Оклейка полиуретаном и винилом, керамическое покрытие, кузовной уход и химчистка",
+    "category_label": "Премиум-детейлинг",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#E11D48",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (950) 457-48-58",
+    "address": "Пермь, ул. Козьмы Минина, 2",
+    "city": "Пермь",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Детейлинг студия АМГ и найти свободное окно.",
+    "hero_image_url": "/s/amg-detailing-perm/assets/hero.jpg",
+    "logo_url": "/s/amg-detailing-perm/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-amg-detailing-perm-bay-1",
+      "tenant_id": "preview-amg-detailing-perm",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-amg-detailing-perm-ppf-wrap",
+      "tenant_id": "preview-amg-detailing-perm",
+      "code": "ppf-wrap",
+      "category": "Оклейка плёнкой",
+      "name": "Оклейка полиуретановой / виниловой плёнкой",
+      "short_description": "Антигравийная защита кузова и фар от пескоструя, гравия и реагентов.",
+      "price_rub": 18000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/amg-detailing-perm/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-amg-detailing-perm-bay-1"
+      ]
+    },
+    {
+      "id": "svc-amg-detailing-perm-ceramic-coat",
+      "tenant_id": "preview-amg-detailing-perm",
+      "code": "ceramic-coat",
+      "category": "Керамика",
+      "name": "Керамическое покрытие кузова",
+      "short_description": "Насыщенный зеркальный блеск и мощный гидрофобный эффект до 18 месяцев.",
+      "price_rub": 12000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/amg-detailing-perm/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-amg-detailing-perm-bay-1"
+      ]
+    },
+    {
+      "id": "svc-amg-detailing-perm-deep-clean",
+      "tenant_id": "preview-amg-detailing-perm",
+      "code": "deep-clean",
+      "category": "Химчистка",
+      "name": "Глубокая очистка и химчистка салона",
+      "short_description": "Детальная проработка каждой кнопки, шва, воздуховодов и обивки.",
+      "price_rub": 8000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/amg-detailing-perm/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-amg-detailing-perm-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-amg-detailing-perm-hero-main",
+      "tenant_id": "preview-amg-detailing-perm",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/amg-detailing-perm/assets/hero.jpg",
+      "alt": "Бокс Детейлинг студия АМГ",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-amg-detailing-perm-gallery-1",
+      "tenant_id": "preview-amg-detailing-perm",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/amg-detailing-perm/assets/card1.jpg",
+      "alt": "Работы Детейлинг студия АМГ",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-amg-detailing-perm-studio-logo",
+      "tenant_id": "preview-amg-detailing-perm",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/amg-detailing-perm/assets/icon.svg",
+      "alt": "Логотип Детейлинг студия АМГ",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "tenant": {
+    "id": "preview-avtoliga-samara",
+    "slug": "avtoliga-samara",
+    "name": "Студия детейлинга АВТОЛИГА",
+    "short_name": "АВТОЛИГА",
+    "tagline": "Оклейка полиуретановой плёнкой, защитные покрытия, полировка и локальный ремонт в Самаре",
+    "category_label": "Студия детейлинга",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#3B82F6",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (996) 721-81-11",
+    "address": "Самара, ул. Молодёжная, 4А",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%BD%D0%B0%D1%8F%2C%204%D0%90",
+    "whatsapp": "+79967218111",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу стоимость оклейки плёнкой и детейлинга в студии АВТОЛИГА (Самара) и подберу свободное время.",
+    "hero_image_url": "/s/avtoliga-samara/assets/hero.jpg",
+    "logo_url": "/s/avtoliga-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-avtoliga-samara-ppf-bay-1",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "ppf-bay-1",
+      "name": "Бокс оклейки PPF №1",
+      "description": "Бронирование кузова, фар, капота и зон риска полиуретаном",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-avtoliga-samara-repair-bay-2",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "repair-bay-2",
+      "name": "Бокс полировки и ремонта №2",
+      "description": "Полировка, защитные покрытия и локальный ремонт",
+      "is_active": true,
+      "sort_order": 2
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-avtoliga-samara-ppf-headlights",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "ppf-headlights",
+      "category": "Бронеплёнка PPF",
+      "name": "Оклейка фар полиуретаном (комплект от)",
+      "short_description": "Защита передней оптики антигравийной плёнкой 190–200 мкм с самовосстановлением.",
+      "price_rub": 8000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtoliga-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-avtoliga-samara-ppf-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtoliga-samara-ppf-hood",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "ppf-hood",
+      "category": "Бронеплёнка PPF",
+      "name": "Оклейка капота полиуретаном (от)",
+      "short_description": "Бесшовная защита капота с аккуратным подворотом краёв от сколов и реагентов.",
+      "price_rub": 18000,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/avtoliga-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-avtoliga-samara-ppf-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtoliga-samara-ppf-front-bumper",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "ppf-front-bumper",
+      "category": "Бронеплёнка PPF",
+      "name": "Оклейка переднего бампера PPF (от)",
+      "short_description": "Защита самой уязвимой зоны автомобиля антигравийной плёнкой.",
+      "price_rub": 20000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-avtoliga-samara-ppf-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtoliga-samara-ppf-risk-pack",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "ppf-risk-pack",
+      "category": "Бронеплёнка PPF",
+      "name": "Комплекс «Зоны риска» PPF (1–2 дня)",
+      "short_description": "Капот, бампер, крылья, фары, зеркала и зона погрузки багажника под ключ.",
+      "price_rub": 55000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": "/s/avtoliga-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-avtoliga-samara-ppf-bay-1"
+      ]
+    },
+    {
+      "id": "svc-avtoliga-samara-ceramic-protection",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "ceramic-protection",
+      "category": "Защита и ремонт",
+      "name": "Защитное керамическое покрытие (от)",
+      "short_description": "Подготовка кузова и нанесение керамического состава 9H для блеска и гидрофоба.",
+      "price_rub": 10000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-avtoliga-samara-repair-bay-2"
+      ]
+    },
+    {
+      "id": "svc-avtoliga-samara-local-repair",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "local-repair",
+      "category": "Защита и ремонт",
+      "name": "Локальный ремонт и полировка элемента (от)",
+      "short_description": "Устранение притиров, сколов и локальных повреждений без лишнего перекраса.",
+      "price_rub": 3500,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-avtoliga-samara-repair-bay-2"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "17:00",
+      "last_intake_time": "15:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-avtoliga-samara-hero-main",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/avtoliga-samara/assets/hero.jpg",
+      "alt": "Бокс студии АВТОЛИГА в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-avtoliga-samara-gallery-1",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/avtoliga-samara/assets/ppf.jpg",
+      "alt": "Оклейка полиуретановой плёнкой в АВТОЛИГА",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-avtoliga-samara-studio-logo",
+      "tenant_id": "preview-avtoliga-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/avtoliga-samara/assets/icon.svg",
+      "alt": "Логотип АВТОЛИГА",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

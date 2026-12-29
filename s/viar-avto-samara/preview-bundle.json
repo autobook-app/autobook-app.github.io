@@ -1,0 +1,267 @@
+{
+  "tenant": {
+    "id": "preview-viar-avto-samara",
+    "slug": "viar-avto-samara",
+    "name": "ВИАР АВТО Детейлинг",
+    "short_name": "ВИАР АВТО",
+    "tagline": "Бережная полировка кузова, оклейка матовой и прозрачной плёнкой PPF, химчистка, PDR и шумка в Самаре",
+    "category_label": "Детейлинг-студия",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#EAB308",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (999) 170-92-09",
+    "address": "Самара, ул. Санфировой, 106Б",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D0%B0%D0%BD%D1%84%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%2C%20106%D0%91",
+    "whatsapp": "+79991709209",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу услуги студии ВИАР АВТО (ул. Санфировой, 106Б) и помогу выбрать удобное окно для записи.",
+    "hero_image_url": "/s/viar-avto-samara/assets/hero.jpg",
+    "logo_url": "/s/viar-avto-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-viar-avto-samara-polish-bay-1",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "polish-bay-1",
+      "name": "Бокс полировки и защитных составов №1",
+      "description": "Деликатная полировка без среза лишнего лака, керамика, жидкое стекло и антидождь",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-viar-avto-samara-clean-leather-2",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "clean-leather-2",
+      "name": "Бокс химчистки и реставрации салона №2",
+      "description": "Комплексная химчистка интерьера, восстановление кожи и шумоизоляция",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-viar-avto-samara-ppf-pdr-3",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "ppf-pdr-3",
+      "name": "Бокс плёнки PPF и PDR №3",
+      "description": "Оклейка глянцевым, матовым и цветным полиуретаном, выправление вмятин PDR",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-viar-avto-samara-body-polishing",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "body-polishing",
+      "category": "Полировка и керамика",
+      "name": "Восстановительная полировка кузова (от)",
+      "short_description": "Деликатное устранение царапин и голограмм с сохранением толщины заводского лака.",
+      "price_rub": 12000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/viar-avto-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-viar-avto-samara-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-viar-avto-samara-ceramic-shield",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "ceramic-shield",
+      "category": "Полировка и керамика",
+      "name": "Нанесение керамики / жидкого стекла (от)",
+      "short_description": "Глубокий мокрый блеск, защита от зимних реагентов и стойкий гидрофоб.",
+      "price_rub": 9000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/viar-avto-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-viar-avto-samara-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-viar-avto-samara-full-dry-clean",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "full-dry-clean",
+      "category": "Салон и кожа",
+      "name": "Комплексная химчистка салона (от)",
+      "short_description": "Глубокая чистка кожи, текстиля, потолка и пластика с реставрацией потёртостей.",
+      "price_rub": 9000,
+      "duration_minutes": 330,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-viar-avto-samara-clean-leather-2"
+      ]
+    },
+    {
+      "id": "svc-viar-avto-samara-pdr-dent-removal",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "pdr-dent-removal",
+      "category": "Плёнка PPF и PDR",
+      "name": "Удаление вмятин без покраски PDR (от)",
+      "short_description": "Точное выправление парковочных и градовых вмятин без шпаклёвки и перекраса.",
+      "price_rub": 2000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-viar-avto-samara-ppf-pdr-3"
+      ]
+    },
+    {
+      "id": "svc-viar-avto-samara-headlights-ppf",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "headlights-ppf",
+      "category": "Плёнка PPF и PDR",
+      "name": "Полировка и бронирование фар плёнкой (от)",
+      "short_description": "Восстановление прозрачности оптики и защита полиуретановой бронеплёнкой.",
+      "price_rub": 3500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-viar-avto-samara-ppf-pdr-3",
+        "res-viar-avto-samara-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-viar-avto-samara-ppf-risk-zones",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "ppf-risk-zones",
+      "category": "Плёнка PPF и PDR",
+      "name": "Оклейка зон риска полиуретановой плёнкой PPF (от)",
+      "short_description": "Бронирование ударной части кузова прозрачной или матовой антигравийной плёнкой.",
+      "price_rub": 42000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-viar-avto-samara-ppf-pdr-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-viar-avto-samara-hero-main",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/viar-avto-samara/assets/hero.jpg",
+      "alt": "Бокс студии ВИАР АВТО на Санфировой в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-viar-avto-samara-gallery-1",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/viar-avto-samara/assets/ppf.jpg",
+      "alt": "Оклейка плёнкой PPF и полировка в ВИАР АВТО",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-viar-avto-samara-studio-logo",
+      "tenant_id": "preview-viar-avto-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/viar-avto-samara/assets/icon.svg",
+      "alt": "Логотип ВИАР АВТО",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

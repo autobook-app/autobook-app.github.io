@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-blesk-team-96-studiya-deteylinga-ekb",
+    "slug": "blesk-team-96-studiya-deteylinga-ekb",
+    "name": "Blesk Team 96",
+    "short_name": "Blesk Team",
+    "tagline": "Детейлинг-студия с акцентом на детали: возвращаем заводской блеск и глубину цвета",
+    "category_label": "Студия детейлинга",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#14B8A6",
+    "background_hex": "#0B0C10",
+    "phone": "+79126015016",
+    "address": "Екатеринбург, Артинская улица, 17а",
+    "city": "Екатеринбург",
+    "map_url": null,
+    "whatsapp": "+79126015016",
+    "telegram": "https://t.me/Blesk_detailing",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Blesk Team 96 и записаться на удобное время.",
+    "hero_image_url": "/s/blesk-team-96-studiya-deteylinga-ekb/assets/hero.jpg",
+    "logo_url": "/s/blesk-team-96-studiya-deteylinga-ekb/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-blesk-team-96-studiya-deteylinga-ekb-bay-1",
+      "tenant_id": "preview-blesk-team-96-studiya-deteylinga-ekb",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-blesk-team-96-studiya-deteylinga-ekb-polishing",
+      "tenant_id": "preview-blesk-team-96-studiya-deteylinga-ekb",
+      "code": "polishing",
+      "category": "Полировка",
+      "name": "Восстановительная полировка кузова",
+      "short_description": "Удаление мелкой риски и голограмм с замером толщины ЛКП.",
+      "price_rub": 12000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/blesk-team-96-studiya-deteylinga-ekb/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-blesk-team-96-studiya-deteylinga-ekb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-blesk-team-96-studiya-deteylinga-ekb-ceramic",
+      "tenant_id": "preview-blesk-team-96-studiya-deteylinga-ekb",
+      "code": "ceramic",
+      "category": "Защита",
+      "name": "Керамическое покрытие 9H",
+      "short_description": "Защита кузова в 2 слоя с мощным гидрофобом и глубоким блеском.",
+      "price_rub": 18000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/blesk-team-96-studiya-deteylinga-ekb/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-blesk-team-96-studiya-deteylinga-ekb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-blesk-team-96-studiya-deteylinga-ekb-dry-cleaning",
+      "tenant_id": "preview-blesk-team-96-studiya-deteylinga-ekb",
+      "code": "dry-cleaning",
+      "category": "Салон",
+      "name": "Глубокая химчистка салона",
+      "short_description": "Деликатная очистка сидений, ковролина, потолка и пластика.",
+      "price_rub": 8500,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/blesk-team-96-studiya-deteylinga-ekb/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-blesk-team-96-studiya-deteylinga-ekb-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-blesk-team-96-studiya-deteylinga-ekb-hero-main",
+      "tenant_id": "preview-blesk-team-96-studiya-deteylinga-ekb",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/blesk-team-96-studiya-deteylinga-ekb/assets/hero.jpg",
+      "alt": "Бокс Blesk Team 96",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-blesk-team-96-studiya-deteylinga-ekb-gallery-1",
+      "tenant_id": "preview-blesk-team-96-studiya-deteylinga-ekb",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/blesk-team-96-studiya-deteylinga-ekb/assets/card1.jpg",
+      "alt": "Работы Blesk Team 96",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-blesk-team-96-studiya-deteylinga-ekb-studio-logo",
+      "tenant_id": "preview-blesk-team-96-studiya-deteylinga-ekb",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/blesk-team-96-studiya-deteylinga-ekb/assets/icon.svg",
+      "alt": "Логотип Blesk Team 96",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

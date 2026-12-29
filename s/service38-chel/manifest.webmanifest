@@ -1,0 +1,33 @@
+{
+  "id": "/s/service38-chel/",
+  "name": "Автосервис 3/8\"",
+  "short_name": "3/8\"",
+  "description": "Онлайн-запись в Автосервис 3/8\": выберите услугу и удобное окно за 30 секунд.",
+  "start_url": "/s/service38-chel/",
+  "scope": "/s/service38-chel/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/service38-chel/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/service38-chel/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/service38-chel/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

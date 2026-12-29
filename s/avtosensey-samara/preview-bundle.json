@@ -1,0 +1,266 @@
+{
+  "tenant": {
+    "id": "preview-avtosensey-samara",
+    "slug": "avtosensey-samara",
+    "name": "АвтоСенсей Детейлинг",
+    "short_name": "АвтоСенсей",
+    "tagline": "Полировка кузова и лобовых стёкол, бронеплёнка, ремонт сколов, тонировка и химчистка в Самаре",
+    "category_label": "Детейлинг и автостекло",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#E11D48",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (937) 997-88-77",
+    "address": "Самара, ул. Аминева, 10А",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%90%D0%BC%D0%B8%D0%BD%D0%B5%D0%B2%D0%B0%2C%2010%D0%90",
+    "whatsapp": "+79379978877",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу цены центра АвтоСенсей (ул. Аминева, 10А) на полировку, автостекло, плёнку или химчистку и помогу выбрать время.",
+    "hero_image_url": "/s/avtosensey-samara/assets/hero.jpg",
+    "logo_url": "/s/avtosensey-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-avtosensey-samara-glass-tint-1",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "glass-tint-1",
+      "name": "Пост автостекла и тонировки №1",
+      "description": "Полировка лобовых стёкол, ремонт сколов/трещин и тонировка",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-avtosensey-samara-polish-clean-2",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "polish-clean-2",
+      "name": "Бокс полировки и химчистки №2",
+      "description": "Полировка кузова и фар, защитная керамика, антидождь и химчистка",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-avtosensey-samara-ppf-pdr-3",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "ppf-pdr-3",
+      "name": "Пост бронеплёнки и PDR №3",
+      "description": "Оклейка антигравийной плёнкой, шумоизоляция и удаление вмятин без покраски",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-avtosensey-samara-windshield-polish",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "windshield-polish",
+      "category": "Автостекло и тонировка",
+      "name": "Полировка лобового стекла (от затёртостей)",
+      "short_description": "Удаление потёртостей от дворников и мелкого пескоструя без эффекта линзы + антидождь.",
+      "price_rub": 6000,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 20,
+      "allow_multiday": false,
+      "image_url": "/s/avtosensey-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-avtosensey-samara-glass-tint-1"
+      ]
+    },
+    {
+      "id": "svc-avtosensey-samara-chip-repair",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "chip-repair",
+      "category": "Автостекло и тонировка",
+      "name": "Ремонт сколов и трещин лобового стекла (от)",
+      "short_description": "Остановка трещины и заполнение скола полимером с восстановлением прозрачности.",
+      "price_rub": 1000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-avtosensey-samara-glass-tint-1"
+      ]
+    },
+    {
+      "id": "svc-avtosensey-samara-window-tinting",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "window-tinting",
+      "category": "Автостекло и тонировка",
+      "name": "Тонировка стёкол автомобиля (полусфера от)",
+      "short_description": "Аккуратная тонировка качественной атермальной или затемняющей плёнкой без заломов.",
+      "price_rub": 3500,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-avtosensey-samara-glass-tint-1"
+      ]
+    },
+    {
+      "id": "svc-avtosensey-samara-body-polishing",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "body-polishing",
+      "category": "Полировка и химчистка",
+      "name": "Восстановительная полировка кузова (от)",
+      "short_description": "Глубокое обновление лакокрасочного покрытия, устранение царапин и защита блеска.",
+      "price_rub": 9500,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/avtosensey-samara/assets/ppf.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-avtosensey-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-avtosensey-samara-interior-dry-clean",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "interior-dry-clean",
+      "category": "Полировка и химчистка",
+      "name": "Комплексная химчистка салона (от)",
+      "short_description": "Полная очистка сидений, пола, потолка и пластика с устранением запахов.",
+      "price_rub": 7500,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-avtosensey-samara-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-avtosensey-samara-ppf-elements",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "ppf-elements",
+      "category": "Бронеплёнка и PDR",
+      "name": "Оклейка антигравийной плёнкой (элемент / зоны риска от)",
+      "short_description": "Бронирование фар, капота, полосы над лобовым стеклом, стоек и зон под ручками.",
+      "price_rub": 1500,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/avtosensey-samara/assets/ppf.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-avtosensey-samara-ppf-pdr-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-avtosensey-samara-hero-main",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/avtosensey-samara/assets/hero.jpg",
+      "alt": "Детейлинг-центр АвтоСенсей на Аминева в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-avtosensey-samara-gallery-1",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/avtosensey-samara/assets/ppf.jpg",
+      "alt": "Полировка и защита кузова в АвтоСенсей",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-avtosensey-samara-studio-logo",
+      "tenant_id": "preview-avtosensey-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/avtosensey-samara/assets/icon.svg",
+      "alt": "Логотип АвтоСенсей",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "/s/papa-chistit-nsk/",
+  "name": "Папа Чистит · Химчистка",
+  "short_name": "Папа Чистит",
+  "description": "Онлайн-расчёт и заявка на выездную химчистку диванов, матрасов и кресел в Новосибирске.",
+  "start_url": "/s/papa-chistit-nsk/",
+  "scope": "/s/papa-chistit-nsk/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#F8FAFC",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/papa-chistit-nsk/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/papa-chistit-nsk/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/papa-chistit-nsk/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

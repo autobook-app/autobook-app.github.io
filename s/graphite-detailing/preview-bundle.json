@@ -1,0 +1,248 @@
+{
+  "tenant": {
+    "id": "preview-graphite-detailing",
+    "slug": "graphite-detailing",
+    "name": "GRAPHITE Detailing",
+    "short_name": "GRAPHITE",
+    "tagline": "Премиальный детейлинг, полировка и оклейка PPF в закрытых боксах",
+    "category_label": "Детейлинг-студия",
+    "mode": "preview",
+    "timezone": "Europe/Moscow",
+    "currency": "RUB",
+    "accent_hex": "#E11D48",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (495) 840-19-20",
+    "address": "Москва, Ленинградский проспект, 37к4, боксы 1–3",
+    "city": "Москва",
+    "map_url": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2037",
+    "whatsapp": "+74958401920",
+    "telegram": "graphite_detailing_demo",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать уход для авто, назову точную цену и найду ближайшее окно в боксе.",
+    "hero_image_url": "/s/graphite-detailing/assets/hero.jpg",
+    "logo_url": "/s/graphite-detailing/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-graphite-detailing-wash-bay-1",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "wash-bay-1",
+      "name": "Мокрый бокс №1",
+      "description": "3-фазная мойка, очистка дисков и подготовка кузова",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-graphite-detailing-detail-bay-2",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "detail-bay-2",
+      "name": "Детейлинг-бокс №2",
+      "description": "Свет Scangrip, полировка, химчистка и керамика",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-graphite-detailing-ppf-bay-3",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "ppf-bay-3",
+      "name": "Чистая зона PPF №3",
+      "description": "Беспылевая камера для полиуретановой плёнки и комплексных работ",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-graphite-detailing-detailing-wash-3phase",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "detailing-wash-3phase",
+      "category": "Мойка и уход",
+      "name": "3-фазная детейлинг-мойка",
+      "short_description": "Деликатная бесконтактная фаза, ручная мойка кистями, очистка дисков, сушка турбосушкой и кварц.",
+      "price_rub": 4500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/graphite-detailing/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-graphite-detailing-wash-bay-1",
+        "res-graphite-detailing-detail-bay-2"
+      ]
+    },
+    {
+      "id": "svc-graphite-detailing-interior-dry-clean",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "interior-dry-clean",
+      "category": "Салон",
+      "name": "Детейлинг-химчистка салона",
+      "short_description": "Глубокая чистка кожи, алькантары и текстиля паром, озонация и консервация кожи матовым составом.",
+      "price_rub": 16500,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-graphite-detailing-detail-bay-2"
+      ]
+    },
+    {
+      "id": "svc-graphite-detailing-polish-ceramic-2layer",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "polish-ceramic-2layer",
+      "category": "Кузов и защита",
+      "name": "Восстановительная полировка + 2 слоя керамики",
+      "short_description": "Удаление 85–95% риски и голограмм, обезжиривание и нанесение двух слоёв керамики 9H с гидрофобом.",
+      "price_rub": 42000,
+      "duration_minutes": 480,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/graphite-detailing/assets/gallery-ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-graphite-detailing-detail-bay-2",
+        "res-graphite-detailing-ppf-bay-3"
+      ]
+    },
+    {
+      "id": "svc-graphite-detailing-ppf-front-zone",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "ppf-front-zone",
+      "category": "Оклейка PPF",
+      "name": "Оклейка зон риска полиуретаном",
+      "short_description": "Бампер, капот, фары, крылья, стойки и зеркала плёнкой с самовосстановлением от сколов.",
+      "price_rub": 78000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": "/s/graphite-detailing/assets/gallery-ceramic.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-graphite-detailing-ppf-bay-3"
+      ]
+    },
+    {
+      "id": "svc-graphite-detailing-ppf-full-body",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "ppf-full-body",
+      "category": "Оклейка PPF",
+      "name": "Полная оклейка кузова PPF (2 дня)",
+      "short_description": "Защита всего кузова глянцевым или матовым полиуретаном с подворотом краёв и проверкой через 7 дней.",
+      "price_rub": 215000,
+      "duration_minutes": 2880,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": "/s/graphite-detailing/assets/hero.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-graphite-detailing-ppf-bay-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-graphite-detailing-hero-main",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/graphite-detailing/assets/hero.jpg",
+      "alt": "Бокс студии GRAPHITE Detailing",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-graphite-detailing-gallery-1",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/graphite-detailing/assets/gallery-ceramic.jpg",
+      "alt": "Гидрофобный эффект керамического покрытия",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-graphite-detailing-studio-logo",
+      "tenant_id": "preview-graphite-detailing",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/graphite-detailing/assets/icon.svg",
+      "alt": "Логотип GRAPHITE Detailing",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

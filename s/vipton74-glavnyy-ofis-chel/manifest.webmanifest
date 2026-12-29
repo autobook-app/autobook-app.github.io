@@ -1,0 +1,33 @@
+{
+  "id": "/s/vipton74-glavnyy-ofis-chel/",
+  "name": "Виптон74",
+  "short_name": "Виптон74",
+  "description": "Онлайн-запись в Виптон74 (Челябинск): выберите услугу и свободное окно за 30 секунд.",
+  "start_url": "/s/vipton74-glavnyy-ofis-chel/",
+  "scope": "/s/vipton74-glavnyy-ofis-chel/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/vipton74-glavnyy-ofis-chel/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/vipton74-glavnyy-ofis-chel/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/vipton74-glavnyy-ofis-chel/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

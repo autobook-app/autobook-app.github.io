@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-uniavto-izh",
+    "slug": "uniavto-izh",
+    "name": "ЮНИ-АВТО",
+    "short_name": "ЮНИ",
+    "tagline": "Полировка кузова и оптики, керамика, тонировка и установка LED-модулей в фары",
+    "category_label": "Центр детейлинга",
+    "mode": "live",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#EAB308",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (912) 007-06-93",
+    "address": "Ижевск, проезд Дзержинского, 5А, корп. 1",
+    "city": "Ижевск",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в ЮНИ-АВТО и найти свободное окно.",
+    "hero_image_url": "/s/uniavto-izh/assets/hero.jpg",
+    "logo_url": "/s/uniavto-izh/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-uniavto-izh-bay-1",
+      "tenant_id": "preview-uniavto-izh",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-uniavto-izh-led",
+      "tenant_id": "preview-uniavto-izh",
+      "code": "led",
+      "category": "Свет",
+      "name": "Установка LED-модулей в фары",
+      "short_description": "Би-LED линзы с правильной светотеневой границей — светит далеко и не слепит.",
+      "price_rub": 14000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/uniavto-izh/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-uniavto-izh-bay-1"
+      ]
+    },
+    {
+      "id": "svc-uniavto-izh-optic-polish",
+      "tenant_id": "preview-uniavto-izh",
+      "code": "optic-polish",
+      "category": "Полировка",
+      "name": "Полировка фар и фонарей",
+      "short_description": "Убираем желтизну и муть с оптики, защищаем лаком от повторного помутнения.",
+      "price_rub": 2500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/uniavto-izh/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-uniavto-izh-bay-1"
+      ]
+    },
+    {
+      "id": "svc-uniavto-izh-ceramic",
+      "tenant_id": "preview-uniavto-izh",
+      "code": "ceramic",
+      "category": "Защита",
+      "name": "Керамика на кузов",
+      "short_description": "Глубокий блеск и гидрофоб, машина дольше остаётся чистой.",
+      "price_rub": 15000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/uniavto-izh/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-uniavto-izh-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-uniavto-izh-hero-main",
+      "tenant_id": "preview-uniavto-izh",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/uniavto-izh/assets/hero.jpg",
+      "alt": "Бокс ЮНИ-АВТО",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-uniavto-izh-gallery-1",
+      "tenant_id": "preview-uniavto-izh",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/uniavto-izh/assets/card1.jpg",
+      "alt": "Работы ЮНИ-АВТО",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-uniavto-izh-studio-logo",
+      "tenant_id": "preview-uniavto-izh",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/uniavto-izh/assets/icon.svg",
+      "alt": "Логотип ЮНИ-АВТО",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

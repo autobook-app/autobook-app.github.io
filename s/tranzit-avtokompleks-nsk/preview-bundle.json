@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-tranzit-avtokompleks-nsk",
+    "slug": "tranzit-avtokompleks-nsk",
+    "name": "Транзит",
+    "short_name": "Транзит",
+    "tagline": "Бережный уход за кузовом и салоном: полировка, бронеплёнка и защита ЛКП",
+    "category_label": "Автокомплекс",
+    "mode": "live",
+    "timezone": "Asia/Novosibirsk",
+    "currency": "RUB",
+    "accent_hex": "#EC4899",
+    "background_hex": "#0B0C10",
+    "phone": "+73832871597",
+    "address": "Новосибирск, Краснояровское шоссе, 7а к3",
+    "city": "Новосибирск",
+    "map_url": null,
+    "whatsapp": "+79130061597",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Транзит и записаться на удобное время.",
+    "hero_image_url": "/s/tranzit-avtokompleks-nsk/assets/hero.jpg",
+    "logo_url": "/s/tranzit-avtokompleks-nsk/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-tranzit-avtokompleks-nsk-bay-1",
+      "tenant_id": "preview-tranzit-avtokompleks-nsk",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-tranzit-avtokompleks-nsk-polishing",
+      "tenant_id": "preview-tranzit-avtokompleks-nsk",
+      "code": "polishing",
+      "category": "Полировка",
+      "name": "Восстановительная полировка кузова",
+      "short_description": "Удаление мелкой риски и голограмм с замером толщины ЛКП.",
+      "price_rub": 12000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tranzit-avtokompleks-nsk/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-tranzit-avtokompleks-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-tranzit-avtokompleks-nsk-ceramic",
+      "tenant_id": "preview-tranzit-avtokompleks-nsk",
+      "code": "ceramic",
+      "category": "Защита",
+      "name": "Керамическое покрытие 9H",
+      "short_description": "Защита кузова в 2 слоя с мощным гидрофобом и глубоким блеском.",
+      "price_rub": 18000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tranzit-avtokompleks-nsk/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-tranzit-avtokompleks-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-tranzit-avtokompleks-nsk-dry-cleaning",
+      "tenant_id": "preview-tranzit-avtokompleks-nsk",
+      "code": "dry-cleaning",
+      "category": "Салон",
+      "name": "Глубокая химчистка салона",
+      "short_description": "Деликатная очистка сидений, ковролина, потолка и пластика.",
+      "price_rub": 8500,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tranzit-avtokompleks-nsk/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-tranzit-avtokompleks-nsk-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-tranzit-avtokompleks-nsk-hero-main",
+      "tenant_id": "preview-tranzit-avtokompleks-nsk",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/tranzit-avtokompleks-nsk/assets/hero.jpg",
+      "alt": "Бокс Транзит",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-tranzit-avtokompleks-nsk-gallery-1",
+      "tenant_id": "preview-tranzit-avtokompleks-nsk",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/tranzit-avtokompleks-nsk/assets/card1.jpg",
+      "alt": "Работы Транзит",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-tranzit-avtokompleks-nsk-studio-logo",
+      "tenant_id": "preview-tranzit-avtokompleks-nsk",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/tranzit-avtokompleks-nsk/assets/icon.svg",
+      "alt": "Логотип Транзит",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "/s/point-auto/",
+  "name": "Point Auto",
+  "short_name": "Point Auto",
+  "description": "Онлайн-запись в Point Auto (Самара, ул. Дальняя, 1): комплексная мойка, полировка, химчистка, керамика, бронеплёнка и перешив руля.",
+  "start_url": "/s/point-auto/",
+  "scope": "/s/point-auto/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/point-auto/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/point-auto/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/point-auto/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

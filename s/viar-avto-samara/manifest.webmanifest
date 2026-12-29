@@ -1,0 +1,33 @@
+{
+  "id": "/s/viar-avto-samara/",
+  "name": "ВИАР АВТО Детейлинг",
+  "short_name": "ВИАР АВТО",
+  "description": "Онлайн-запись в студию ВИАР АВТО (Самара, ул. Санфировой, 106Б): восстановительная полировка, керамика, антигравийная плёнка PPF, химчистка, реставрация кожи и PDR.",
+  "start_url": "/s/viar-avto-samara/",
+  "scope": "/s/viar-avto-samara/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/viar-avto-samara/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/viar-avto-samara/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/viar-avto-samara/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

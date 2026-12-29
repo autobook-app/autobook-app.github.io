@@ -1,0 +1,33 @@
+{
+  "id": "/s/avtostil-avtotsentr-bronirovaniya-tonirovaniya-r/",
+  "name": "АвтоСтиль, автоцентр бронирования, тонирования, ремонта стекла",
+  "short_name": "АвтоСтиль, автоцентр",
+  "description": "Онлайн-запись в АвтоСтиль, автоцентр бронирования, тонирования, ремонта стекла: выберите услугу и удобное окно за 30 секунд.",
+  "start_url": "/s/avtostil-avtotsentr-bronirovaniya-tonirovaniya-r/",
+  "scope": "/s/avtostil-avtotsentr-bronirovaniya-tonirovaniya-r/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/avtostil-avtotsentr-bronirovaniya-tonirovaniya-r/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/avtostil-avtotsentr-bronirovaniya-tonirovaniya-r/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/avtostil-avtotsentr-bronirovaniya-tonirovaniya-r/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

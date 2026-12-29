@@ -1,0 +1,267 @@
+{
+  "tenant": {
+    "id": "preview-vosk-detailing",
+    "slug": "vosk-detailing",
+    "name": "Детейлинг Воск (VOSK)",
+    "short_name": "VOSK",
+    "tagline": "Защитные покрытия, полировка, бронеплёнка, глубокая чистка кузова и уход за кожей на Волжском шоссе",
+    "category_label": "Детейлинг-центр",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#F59E0B",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (927) 214-88-88",
+    "address": "Самара, Волжское шоссе, 104",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%92%D0%BE%D0%BB%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2C%20104",
+    "whatsapp": "+79272148888",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу цены центра Детейлинг Воск (Волжское шоссе, 104) на полировку, защитные покрытия, химчистку или плёнку и найду удобное время.",
+    "hero_image_url": "/s/vosk-detailing/assets/hero.jpg",
+    "logo_url": "/s/vosk-detailing/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-vosk-detailing-care-wax-1",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "care-wax-1",
+      "name": "Пост глубокой чистки и воска №1",
+      "description": "Деконтаминация кузова, твёрдый воск, антидождь и консервация пластика/кожи",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-vosk-detailing-polish-ceramic-2",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "polish-ceramic-2",
+      "name": "Студия полировки и керамики №2",
+      "description": "Восстановительная полировка, керамические покрытия и жидкое стекло",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-vosk-detailing-ppf-interior-3",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "ppf-interior-3",
+      "name": "Бокс антигравийной плёнки и химчистки №3",
+      "description": "Оклейка полиуретановой плёнкой и комплексная химчистка салона",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-vosk-detailing-wax-anti-rain",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "wax-anti-rain",
+      "category": "Защитные покрытия и уход",
+      "name": "Твёрдый воск / Антидождь / Консервация (от)",
+      "short_description": "Глубокая очистка кузова и нанесение премиального воска или водоотталкивающего состава.",
+      "price_rub": 2000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vosk-detailing/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-vosk-detailing-care-wax-1"
+      ]
+    },
+    {
+      "id": "svc-vosk-detailing-leather-chrome-care",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "leather-chrome-care",
+      "category": "Защитные покрытия и уход",
+      "name": "Обработка кожи салона / Чистка хрома (от)",
+      "short_description": "Деликатное очищение и защитная пропитка кожаных элементов, уход за хромом и пластиком.",
+      "price_rub": 1500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-vosk-detailing-care-wax-1",
+        "res-vosk-detailing-ppf-interior-3"
+      ]
+    },
+    {
+      "id": "svc-vosk-detailing-body-polishing",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "body-polishing",
+      "category": "Полировка и керамика",
+      "name": "Восстановительная полировка кузова (от)",
+      "short_description": "Многоэтапное удаление царапин, риски и помутнений лака под студийным светом.",
+      "price_rub": 12000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/vosk-detailing/assets/polish.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-vosk-detailing-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-vosk-detailing-ceramic-liquid-glass",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "ceramic-liquid-glass",
+      "category": "Полировка и керамика",
+      "name": "Керамическое покрытие / Жидкое стекло (от)",
+      "short_description": "Долговременная защита блеска кузова, насыщенный цвет и мощный гидрофоб.",
+      "price_rub": 9000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/vosk-detailing/assets/polish.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-vosk-detailing-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-vosk-detailing-full-dry-clean",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "full-dry-clean",
+      "category": "Химчистка и плёнка",
+      "name": "Комплексная детейлинг-химчистка салона (от)",
+      "short_description": "Глубокая чистка сидений, ковролина, потолка и дверных карт с бережной сушкой.",
+      "price_rub": 8500,
+      "duration_minutes": 330,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-vosk-detailing-ppf-interior-3"
+      ]
+    },
+    {
+      "id": "svc-vosk-detailing-ppf-elements",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "ppf-elements",
+      "category": "Химчистка и плёнка",
+      "name": "Оклейка защитной полиуретановой плёнкой (элементы / фары от)",
+      "short_description": "Бронирование оптики, стоек, погрузочной зоны и передней части кузова от сколов.",
+      "price_rub": 5000,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 20,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-vosk-detailing-ppf-interior-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-vosk-detailing-hero-main",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/vosk-detailing/assets/hero.jpg",
+      "alt": "Бокс центра Детейлинг Воск на Волжском шоссе в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-vosk-detailing-gallery-1",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/vosk-detailing/assets/polish.jpg",
+      "alt": "Полировка и защитные покрытия в VOSK Detailing",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-vosk-detailing-studio-logo",
+      "tenant_id": "preview-vosk-detailing",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/vosk-detailing/assets/icon.svg",
+      "alt": "Логотип VOSK Detailing",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

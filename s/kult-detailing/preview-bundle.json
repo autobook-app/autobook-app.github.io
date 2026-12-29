@@ -1,0 +1,267 @@
+{
+  "tenant": {
+    "id": "preview-kult-detailing",
+    "slug": "kult-detailing",
+    "name": "КУЛЬТ ДЕТЕЙЛИНГ",
+    "short_name": "КУЛЬТ",
+    "tagline": "Полировка кузова и стёкол, керамика 9H, антигравийная плёнка, химчистка и шумоизоляция в Самаре",
+    "category_label": "Детейлинг-студия",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#A855F7",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (937) 203-73-72",
+    "address": "Самара, 5-я ул. Мазин угол, 49",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%205-%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9C%D0%B0%D0%B7%D0%B8%D0%BD%20%D1%83%D0%B3%D0%BE%D0%BB%2C%2049",
+    "whatsapp": "+79372037372",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Подскажу услуги и расценки студии КУЛЬТ ДЕТЕЙЛИНГ в Самаре и покажу свободные окна для записи.",
+    "hero_image_url": "/s/kult-detailing/assets/hero.jpg",
+    "logo_url": "/s/kult-detailing/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-kult-detailing-polish-bay-1",
+      "tenant_id": "preview-kult-detailing",
+      "code": "polish-bay-1",
+      "name": "Бокс полировки и керамики №1",
+      "description": "Восстановительная полировка кузова, стёкол, фар и нанесение керамики",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-kult-detailing-clean-noise-2",
+      "tenant_id": "preview-kult-detailing",
+      "code": "clean-noise-2",
+      "name": "Бокс химчистки и шумоизоляции №2",
+      "description": "Глубокая химчистка салона с разбором и комплексная шумоизоляция",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-kult-detailing-ppf-tint-3",
+      "tenant_id": "preview-kult-detailing",
+      "code": "ppf-tint-3",
+      "name": "Бокс бронеплёнки и тонировки №3",
+      "description": "Оклейка зон риска и кузова полиуретановой антигравийной плёнкой",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-kult-detailing-body-polishing",
+      "tenant_id": "preview-kult-detailing",
+      "code": "body-polishing",
+      "category": "Полировка и защита",
+      "name": "Восстановительная полировка кузова (от)",
+      "short_description": "Многоэтапное устранение риски, царапин и голограмм с восстановлением глубины цвета.",
+      "price_rub": 12000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/kult-detailing/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-kult-detailing-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-kult-detailing-ceramic-9h",
+      "tenant_id": "preview-kult-detailing",
+      "code": "ceramic-9h",
+      "category": "Полировка и защита",
+      "name": "Защитное керамическое покрытие 9H (от)",
+      "short_description": "Стойкая защита кузова от химии и выгорания, мощный гидрофоб и зеркальный блеск.",
+      "price_rub": 10000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/kult-detailing/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-kult-detailing-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-kult-detailing-interior-dry-clean",
+      "tenant_id": "preview-kult-detailing",
+      "code": "interior-dry-clean",
+      "category": "Салон и комфорт",
+      "name": "Химчистка салона с разбором (от)",
+      "short_description": "Деликатная глубокая чистка сидений, пола, потолка, пластика и кожи с консервацией.",
+      "price_rub": 9000,
+      "duration_minutes": 330,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-kult-detailing-clean-noise-2"
+      ]
+    },
+    {
+      "id": "svc-kult-detailing-glass-headlights",
+      "tenant_id": "preview-kult-detailing",
+      "code": "glass-headlights",
+      "category": "Полировка и защита",
+      "name": "Полировка фар и стёкол (от)",
+      "short_description": "Восстановление прозрачности оптики и удаление затёртостей со стёкол.",
+      "price_rub": 2500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-kult-detailing-polish-bay-1",
+        "res-kult-detailing-ppf-tint-3"
+      ]
+    },
+    {
+      "id": "svc-kult-detailing-ppf-risk-zones",
+      "tenant_id": "preview-kult-detailing",
+      "code": "ppf-risk-zones",
+      "category": "Бронеплёнка",
+      "name": "Оклейка зон риска полиуретановой плёнкой (от)",
+      "short_description": "Защита капота, бампера, фар, стоек, зеркал и зон под ручками от сколов.",
+      "price_rub": 42000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-kult-detailing-ppf-tint-3"
+      ]
+    },
+    {
+      "id": "svc-kult-detailing-soundproofing",
+      "tenant_id": "preview-kult-detailing",
+      "code": "soundproofing",
+      "category": "Салон и комфорт",
+      "name": "Комплексная шумоизоляция салона (от)",
+      "short_description": "Многослойная вибро- и шумоизоляция дверей, арок, пола и багажника.",
+      "price_rub": 28000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-kult-detailing-clean-noise-2"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-kult-detailing-hero-main",
+      "tenant_id": "preview-kult-detailing",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/kult-detailing/assets/hero.jpg",
+      "alt": "Бокс студии КУЛЬТ ДЕТЕЙЛИНГ в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-kult-detailing-gallery-1",
+      "tenant_id": "preview-kult-detailing",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/kult-detailing/assets/ceramic.jpg",
+      "alt": "Керамическая защита кузова в КУЛЬТ ДЕТЕЙЛИНГ",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-kult-detailing-studio-logo",
+      "tenant_id": "preview-kult-detailing",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/kult-detailing/assets/icon.svg",
+      "alt": "Логотип КУЛЬТ ДЕТЕЙЛИНГ",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

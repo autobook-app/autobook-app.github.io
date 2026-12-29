@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0B0C10"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="#F59E0B" stroke-width="14" stroke-opacity="0.9"/>
+  <text x="242" y="308" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="148" fill="#F4F6FA" letter-spacing="-4">SK</text>
+  <path d="M386 132L396 162L426 172L396 182L386 212L376 182L346 172L376 162L386 132Z" fill="#F59E0B"/>
+</svg>

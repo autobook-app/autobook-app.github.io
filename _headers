@@ -1,0 +1,11 @@
+/s/*/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+  Service-Worker-Allowed: /s/
+
+/s/*/owner/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/s/*/manifest.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+  Cache-Control: public, max-age=300

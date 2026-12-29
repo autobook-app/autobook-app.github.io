@@ -1,0 +1,267 @@
+{
+  "tenant": {
+    "id": "preview-detailing-sam",
+    "slug": "detailing-sam",
+    "name": "Детейлинг Сам",
+    "short_name": "Детейлинг Сам",
+    "tagline": "Профессиональная полировка, бронеплёнка, химчистка, мойка радиаторов и детейлинг-уход на Авроры",
+    "category_label": "Детейлинг-центр",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#10B981",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (908) 388-10-00",
+    "address": "Самара, ул. Авроры, 114А, к. 8",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%90%D0%B2%D1%80%D0%BE%D1%80%D1%8B%2C%20114%D0%90%D0%BA8",
+    "whatsapp": "+79083881000",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу цены студии Детейлинг Сам на Авроры, 114А и покажу свободные слоты для записи.",
+    "hero_image_url": "/s/detailing-sam/assets/hero.jpg",
+    "logo_url": "/s/detailing-sam/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-detailing-sam-wash-bay-1",
+      "tenant_id": "preview-detailing-sam",
+      "code": "wash-bay-1",
+      "name": "Мокрый детейлинг-пост №1",
+      "description": "Комплексная детейлинг-мойка кузова, подкапотного пространства и радиаторов",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-detailing-sam-polish-clean-2",
+      "tenant_id": "preview-detailing-sam",
+      "code": "polish-clean-2",
+      "name": "Бокс полировки и химчистки №2",
+      "description": "Восстановительная полировка, защитные составы и химчистка со снятием сидений",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-detailing-sam-ppf-tint-3",
+      "tenant_id": "preview-detailing-sam",
+      "code": "ppf-tint-3",
+      "name": "Пост плёнки, тонировки и PDR №3",
+      "description": "Оклейка полиуретановой бронеплёнкой, тонировка и удаление вмятин",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-detailing-sam-complex-wash",
+      "tenant_id": "preview-detailing-sam",
+      "code": "complex-wash",
+      "category": "Мойка и сервис",
+      "name": "Комплексная детейлинг-мойка кузова (от)",
+      "short_description": "Тщательная многофазная мойка кузова, арок, дисков и дверных проёмов с сушкой.",
+      "price_rub": 2500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/detailing-sam/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-detailing-sam-wash-bay-1"
+      ]
+    },
+    {
+      "id": "svc-detailing-sam-full-dry-clean",
+      "tenant_id": "preview-detailing-sam",
+      "code": "full-dry-clean",
+      "category": "Химчистка",
+      "name": "Химчистка салона со снятием сидений (от)",
+      "short_description": "Глубокая очистка пола, сидений, потолка, пластика и труднодоступных зон с сушкой.",
+      "price_rub": 8000,
+      "duration_minutes": 330,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-detailing-sam-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-detailing-sam-polish-plus-ceramic",
+      "tenant_id": "preview-detailing-sam",
+      "code": "polish-plus-ceramic",
+      "category": "Полировка и защита",
+      "name": "Восстановительная полировка + защитное покрытие (от)",
+      "short_description": "Комплексное удаление царапин и защита лака керамикой / жидким стеклом.",
+      "price_rub": 15000,
+      "duration_minutes": 390,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/detailing-sam/assets/polish.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-detailing-sam-polish-clean-2"
+      ]
+    },
+    {
+      "id": "svc-detailing-sam-radiator-wash",
+      "tenant_id": "preview-detailing-sam",
+      "code": "radiator-wash",
+      "category": "Мойка и сервис",
+      "name": "Детейлинг-мойка радиаторов (от)",
+      "short_description": "Бережная промывка сот радиаторов охлаждения и кондиционера без замятия ламелей.",
+      "price_rub": 5000,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 20,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-detailing-sam-wash-bay-1"
+      ]
+    },
+    {
+      "id": "svc-detailing-sam-headlights-polish",
+      "tenant_id": "preview-detailing-sam",
+      "code": "headlights-polish",
+      "category": "Полировка и защита",
+      "name": "Полировка фар (пара)",
+      "short_description": "Устранение помутнения и мелких сколов оптики для яркого света.",
+      "price_rub": 1500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-detailing-sam-polish-clean-2",
+        "res-detailing-sam-ppf-tint-3"
+      ]
+    },
+    {
+      "id": "svc-detailing-sam-ppf-armor",
+      "tenant_id": "preview-detailing-sam",
+      "code": "ppf-armor",
+      "category": "Плёнка и тонировка",
+      "name": "Оклейка полиуретановой бронеплёнкой (зоны риска от)",
+      "short_description": "Защита передней части кузова и уязвимых элементов от сколов и пескоструя.",
+      "price_rub": 42000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-detailing-sam-ppf-tint-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:30",
+      "last_intake_time": "18:00",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:30",
+      "last_intake_time": "18:00",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:30",
+      "last_intake_time": "18:00",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:30",
+      "last_intake_time": "18:00",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:30",
+      "last_intake_time": "18:00",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-detailing-sam-hero-main",
+      "tenant_id": "preview-detailing-sam",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/detailing-sam/assets/hero.jpg",
+      "alt": "Бокс студии Детейлинг Сам на Авроры в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-detailing-sam-gallery-1",
+      "tenant_id": "preview-detailing-sam",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/detailing-sam/assets/polish.jpg",
+      "alt": "Полировка и защита кузова в Детейлинг Сам",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-detailing-sam-studio-logo",
+      "tenant_id": "preview-detailing-sam",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/detailing-sam/assets/icon.svg",
+      "alt": "Логотип Детейлинг Сам",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

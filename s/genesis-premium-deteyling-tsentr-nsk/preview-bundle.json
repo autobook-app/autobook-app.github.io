@@ -1,0 +1,178 @@
+{
+  "tenant": {
+    "id": "preview-genesis-premium-deteyling-tsentr-nsk",
+    "slug": "genesis-premium-deteyling-tsentr-nsk",
+    "name": "GENESIS PREMIUM, детейлинг-центр",
+    "short_name": "GENESIS PREMIUM,",
+    "tagline": "Детейлинг-студия премиум-уровня с гарантией результата",
+    "category_label": "Детейлинг-студия",
+    "mode": "live",
+    "timezone": "Asia/Novosibirsk",
+    "currency": "RUB",
+    "accent_hex": "#22C55E",
+    "background_hex": "#0B0C10",
+    "phone": "+73832864666",
+    "address": "1905 года, 21/4",
+    "city": "Новосибирск",
+    "map_url": null,
+    "whatsapp": "+79137368300",
+    "telegram": "https://t.me/+79137368300",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в GENESIS PREMIUM, детейлинг-центр и найти свободное окно.",
+    "hero_image_url": "/s/genesis-premium-deteyling-tsentr-nsk/assets/hero.svg",
+    "logo_url": "/s/genesis-premium-deteyling-tsentr-nsk/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-genesis-premium-deteyling-tsentr-nsk-bay-1",
+      "tenant_id": "preview-genesis-premium-deteyling-tsentr-nsk",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-genesis-premium-deteyling-tsentr-nsk-polishing",
+      "tenant_id": "preview-genesis-premium-deteyling-tsentr-nsk",
+      "code": "polishing",
+      "category": "Кузов",
+      "name": "Полировка кузова",
+      "short_description": "Восстановительная полировка ЛКП с удалением царапин и голограмм.",
+      "price_rub": 12000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/genesis-premium-deteyling-tsentr-nsk/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-genesis-premium-deteyling-tsentr-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-genesis-premium-deteyling-tsentr-nsk-dry-cleaning",
+      "tenant_id": "preview-genesis-premium-deteyling-tsentr-nsk",
+      "code": "dry-cleaning",
+      "category": "Салон",
+      "name": "Химчистка салона",
+      "short_description": "Глубокая очистка сидений, потолка, пластика и ковролина.",
+      "price_rub": 8500,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/genesis-premium-deteyling-tsentr-nsk/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-genesis-premium-deteyling-tsentr-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-genesis-premium-deteyling-tsentr-nsk-ceramic",
+      "tenant_id": "preview-genesis-premium-deteyling-tsentr-nsk",
+      "code": "ceramic",
+      "category": "Защита",
+      "name": "Керамическое покрытие",
+      "short_description": "Защита кузова керамикой в 2 слоя с гидрофобным эффектом.",
+      "price_rub": 18000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/genesis-premium-deteyling-tsentr-nsk/assets/hero.svg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-genesis-premium-deteyling-tsentr-nsk-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-genesis-premium-deteyling-tsentr-nsk-hero-main",
+      "tenant_id": "preview-genesis-premium-deteyling-tsentr-nsk",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/genesis-premium-deteyling-tsentr-nsk/assets/hero.svg",
+      "alt": "Обложка GENESIS PREMIUM, детейлинг-центр",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-genesis-premium-deteyling-tsentr-nsk-studio-logo",
+      "tenant_id": "preview-genesis-premium-deteyling-tsentr-nsk",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/genesis-premium-deteyling-tsentr-nsk/assets/icon.svg",
+      "alt": "Логотип GENESIS PREMIUM, детейлинг-центр",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

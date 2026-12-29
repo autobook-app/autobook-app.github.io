@@ -1,0 +1,267 @@
+{
+  "tenant": {
+    "id": "preview-sk-sparking-samara",
+    "slug": "sk-sparking-samara",
+    "name": "SK Detailing (Спаркинг)",
+    "short_name": "SK Detailing",
+    "tagline": "Многоэтапная полировка кузова, химчистка салона, бронеплёнка и предпродажная подготовка в Самаре",
+    "category_label": "Детейлинг-студия",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#F59E0B",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (927) 009-04-88",
+    "address": "Самара, ул. Юридическая, 112",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%AE%D1%80%D0%B8%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20112",
+    "whatsapp": "+79270090488",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу услуги и прайс студии SK Detailing (Спаркинг) и подберу удобное окно для записи.",
+    "hero_image_url": "/s/sk-sparking-samara/assets/hero.jpg",
+    "logo_url": "/s/sk-sparking-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-sk-sparking-samara-polish-bay-1",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "polish-bay-1",
+      "name": "Бокс полировки и керамики №1",
+      "description": "Многоэтапная полировка кузова, оптики и защитные составы",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-sk-sparking-samara-clean-bay-2",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "clean-bay-2",
+      "name": "Бокс химчистки и подготовки №2",
+      "description": "Глубокая химчистка салона и комплексная предпродажная подготовка",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-sk-sparking-samara-ppf-bay-3",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "ppf-bay-3",
+      "name": "Пост антигравийной плёнки №3",
+      "description": "Оклейка зон риска и кузова защитной полиуретановой плёнкой",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-sk-sparking-samara-body-polishing",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "body-polishing",
+      "category": "Полировка и защита",
+      "name": "Многоэтапная полировка кузова (от)",
+      "short_description": "Восстановление глубокого блеска, устранение паутинки, риски и помутнений лака.",
+      "price_rub": 10000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/sk-sparking-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-sk-sparking-samara-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sk-sparking-samara-interior-dry-clean",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "interior-dry-clean",
+      "category": "Химчистка",
+      "name": "Комплексная химчистка салона (от)",
+      "short_description": "Деликатная чистка сидений, потолка, ковролина, дверных карт и деталей интерьера.",
+      "price_rub": 6000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/sk-sparking-samara/assets/detail.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-sk-sparking-samara-clean-bay-2"
+      ]
+    },
+    {
+      "id": "svc-sk-sparking-samara-headlights-polish",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "headlights-polish",
+      "category": "Полировка и защита",
+      "name": "Восстановительная полировка фар (от)",
+      "short_description": "Возвращение заводской прозрачности оптики и удаление жёлтого налёта.",
+      "price_rub": 1000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-sk-sparking-samara-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sk-sparking-samara-ceramic-protection",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "ceramic-protection",
+      "category": "Полировка и защита",
+      "name": "Нанесение керамического состава (от)",
+      "short_description": "Гидрофобный эффект, насыщенный цвет и защита ЛКП от дорожных реагентов.",
+      "price_rub": 11000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/sk-sparking-samara/assets/detail.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-sk-sparking-samara-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sk-sparking-samara-presale-prep",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "presale-prep",
+      "category": "Комплексы",
+      "name": "Предпродажная подготовка авто (от)",
+      "short_description": "Комплексное приведение кузова, оптики и салона в ухоженный товарный вид.",
+      "price_rub": 12000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-sk-sparking-samara-clean-bay-2",
+        "res-sk-sparking-samara-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sk-sparking-samara-ppf-risk-zones",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "ppf-risk-zones",
+      "category": "Бронеплёнка",
+      "name": "Оклейка зон риска антигравийной плёнкой (от)",
+      "short_description": "Бронирование капота, бампера, фар, стоек и зеркал полиуретановой плёнкой.",
+      "price_rub": 40000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-sk-sparking-samara-ppf-bay-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-sk-sparking-samara-hero-main",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/sk-sparking-samara/assets/hero.jpg",
+      "alt": "Бокс детейлинг-студии SK Detailing (Спаркинг) в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-sk-sparking-samara-gallery-1",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/sk-sparking-samara/assets/detail.jpg",
+      "alt": "Блеск кузова после полировки в SK Detailing",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-sk-sparking-samara-studio-logo",
+      "tenant_id": "preview-sk-sparking-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/sk-sparking-samara/assets/icon.svg",
+      "alt": "Логотип SK Detailing",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

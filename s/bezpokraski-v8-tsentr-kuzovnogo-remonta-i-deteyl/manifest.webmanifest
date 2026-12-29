@@ -1,0 +1,33 @@
+{
+  "id": "/s/bezpokraski-v8-tsentr-kuzovnogo-remonta-i-deteyl/",
+  "name": "Bezpokraski V8",
+  "short_name": "Bezpokraski V8",
+  "description": "Онлайн-запись в Bezpokraski V8 (Казань): выберите услугу и свободное окно за 30 секунд.",
+  "start_url": "/s/bezpokraski-v8-tsentr-kuzovnogo-remonta-i-deteyl/",
+  "scope": "/s/bezpokraski-v8-tsentr-kuzovnogo-remonta-i-deteyl/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/bezpokraski-v8-tsentr-kuzovnogo-remonta-i-deteyl/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/bezpokraski-v8-tsentr-kuzovnogo-remonta-i-deteyl/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/bezpokraski-v8-tsentr-kuzovnogo-remonta-i-deteyl/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

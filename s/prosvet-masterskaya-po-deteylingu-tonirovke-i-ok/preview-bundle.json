@@ -1,0 +1,178 @@
+{
+  "tenant": {
+    "id": "preview-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok",
+    "slug": "prosvet-masterskaya-po-deteylingu-tonirovke-i-ok",
+    "name": "Prosvet, мастерская по детейлингу, тонировке и оклейке автомобилей",
+    "short_name": "Prosvet, мастерская",
+    "tagline": "Восстановление и защита ЛКП: полировка, керамика, ППФ",
+    "category_label": "Детейлинг-студия",
+    "mode": "live",
+    "timezone": "Europe/Moscow",
+    "currency": "RUB",
+    "accent_hex": "#14B8A6",
+    "background_hex": "#0B0C10",
+    "phone": "+78432270228",
+    "address": "улица Челюскина, 125",
+    "city": "Казань",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Prosvet, мастерская по детейлингу, тонировке и оклейке автомобилей и найти свободное окно.",
+    "hero_image_url": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/assets/hero.svg",
+    "logo_url": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok-bay-1",
+      "tenant_id": "preview-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok-polishing",
+      "tenant_id": "preview-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok",
+      "code": "polishing",
+      "category": "Кузов",
+      "name": "Полировка кузова",
+      "short_description": "Восстановительная полировка ЛКП с удалением царапин и голограмм.",
+      "price_rub": 12000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok-bay-1"
+      ]
+    },
+    {
+      "id": "svc-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok-dry-cleaning",
+      "tenant_id": "preview-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok",
+      "code": "dry-cleaning",
+      "category": "Салон",
+      "name": "Химчистка салона",
+      "short_description": "Глубокая очистка сидений, потолка, пластика и ковролина.",
+      "price_rub": 8500,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok-bay-1"
+      ]
+    },
+    {
+      "id": "svc-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok-ceramic",
+      "tenant_id": "preview-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok",
+      "code": "ceramic",
+      "category": "Защита",
+      "name": "Керамическое покрытие",
+      "short_description": "Защита кузова керамикой в 2 слоя с гидрофобным эффектом.",
+      "price_rub": 18000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/assets/hero.svg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok-hero-main",
+      "tenant_id": "preview-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/assets/hero.svg",
+      "alt": "Обложка Prosvet, мастерская по детейлингу, тонировке и оклейке автомобилей",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok-studio-logo",
+      "tenant_id": "preview-prosvet-masterskaya-po-deteylingu-tonirovke-i-ok",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/prosvet-masterskaya-po-deteylingu-tonirovke-i-ok/assets/icon.svg",
+      "alt": "Логотип Prosvet, мастерская по детейлингу, тонировке и оклейке автомобилей",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

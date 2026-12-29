@@ -1,0 +1,33 @@
+{
+  "id": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/",
+  "name": "Тойота центр Челябинск Восток, автоцентр",
+  "short_name": "Тойота центр",
+  "description": "Онлайн-запись в Тойота центр Челябинск Восток, автоцентр: выберите услугу и удобное окно за 30 секунд.",
+  "start_url": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/",
+  "scope": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/toyota-tsentr-chelyabinsk-vostok-avtotsentr/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

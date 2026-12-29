@@ -1,0 +1,33 @@
+{
+  "id": "/s/vinyl-style-avtoatele-kazan/",
+  "name": "Vinyl Style, автоателье",
+  "short_name": "Vinyl Style,",
+  "description": "Онлайн-запись в Vinyl Style, автоателье: выберите услугу и удобное окно за 30 секунд.",
+  "start_url": "/s/vinyl-style-avtoatele-kazan/",
+  "scope": "/s/vinyl-style-avtoatele-kazan/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/s/vinyl-style-avtoatele-kazan/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/vinyl-style-avtoatele-kazan/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/s/vinyl-style-avtoatele-kazan/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

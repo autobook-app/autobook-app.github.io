@@ -1,0 +1,178 @@
+{
+  "tenant": {
+    "id": "preview-q100-masterskaya-ekb",
+    "slug": "q100-masterskaya-ekb",
+    "name": "Q100, мастерская",
+    "short_name": "Q100, мастерская",
+    "tagline": "Чистота и блеск вашего авто в надежных руках",
+    "category_label": "Детейлинг-студия",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#14B8A6",
+    "background_hex": "#0B0C10",
+    "phone": "+73433634100",
+    "address": "Ветеринарная улица, 9",
+    "city": "Екатеринбург",
+    "map_url": null,
+    "whatsapp": "+79623864911",
+    "telegram": "https://t.me/+79623864911",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Q100, мастерская и найти свободное окно.",
+    "hero_image_url": "/s/q100-masterskaya-ekb/assets/hero.svg",
+    "logo_url": "/s/q100-masterskaya-ekb/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-q100-masterskaya-ekb-bay-1",
+      "tenant_id": "preview-q100-masterskaya-ekb",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-q100-masterskaya-ekb-polishing",
+      "tenant_id": "preview-q100-masterskaya-ekb",
+      "code": "polishing",
+      "category": "Кузов",
+      "name": "Полировка кузова",
+      "short_description": "Восстановительная полировка ЛКП с удалением царапин и голограмм.",
+      "price_rub": 12000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/q100-masterskaya-ekb/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-q100-masterskaya-ekb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-q100-masterskaya-ekb-dry-cleaning",
+      "tenant_id": "preview-q100-masterskaya-ekb",
+      "code": "dry-cleaning",
+      "category": "Салон",
+      "name": "Химчистка салона",
+      "short_description": "Глубокая очистка сидений, потолка, пластика и ковролина.",
+      "price_rub": 8500,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/q100-masterskaya-ekb/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-q100-masterskaya-ekb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-q100-masterskaya-ekb-ceramic",
+      "tenant_id": "preview-q100-masterskaya-ekb",
+      "code": "ceramic",
+      "category": "Защита",
+      "name": "Керамическое покрытие",
+      "short_description": "Защита кузова керамикой в 2 слоя с гидрофобным эффектом.",
+      "price_rub": 18000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/q100-masterskaya-ekb/assets/hero.svg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-q100-masterskaya-ekb-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-q100-masterskaya-ekb-hero-main",
+      "tenant_id": "preview-q100-masterskaya-ekb",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/q100-masterskaya-ekb/assets/hero.svg",
+      "alt": "Обложка Q100, мастерская",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-q100-masterskaya-ekb-studio-logo",
+      "tenant_id": "preview-q100-masterskaya-ekb",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/q100-masterskaya-ekb/assets/icon.svg",
+      "alt": "Логотип Q100, мастерская",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

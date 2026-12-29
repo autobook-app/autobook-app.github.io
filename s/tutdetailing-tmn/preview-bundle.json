@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-tutdetailing-tmn",
+    "slug": "tutdetailing-tmn",
+    "name": "ТутДетейлинг",
+    "short_name": "ТД",
+    "tagline": "Детейлинг-мойка, глубокая химчистка салона, полировка и защитные плёнки",
+    "category_label": "Детейлинг-студия",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#0EA5E9",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (950) 494-11-22",
+    "address": "Тюмень, ул. Ветеранов труда, 21, стр. 2",
+    "city": "Тюмень",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в ТутДетейлинг и найти свободное окно.",
+    "hero_image_url": "/s/tutdetailing-tmn/assets/hero.jpg",
+    "logo_url": "/s/tutdetailing-tmn/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-tutdetailing-tmn-bay-1",
+      "tenant_id": "preview-tutdetailing-tmn",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-tutdetailing-tmn-detail-wash",
+      "tenant_id": "preview-tutdetailing-tmn",
+      "code": "detail-wash",
+      "category": "Мойка и уход",
+      "name": "Трёхфазная детейлинг-мойка",
+      "short_description": "Бережная мойка кузова, арок, дисков и дверных проёмов с консервацией.",
+      "price_rub": 2200,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tutdetailing-tmn/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-tutdetailing-tmn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-tutdetailing-tmn-interior-clean",
+      "tenant_id": "preview-tutdetailing-tmn",
+      "code": "interior-clean",
+      "category": "Химчистка",
+      "name": "Глубокая химчистка салона",
+      "short_description": "Полная очистка сидений, ковролина, потолка и пластика гипоаллергенными составами.",
+      "price_rub": 8500,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tutdetailing-tmn/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-tutdetailing-tmn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-tutdetailing-tmn-polish-ceramic",
+      "tenant_id": "preview-tutdetailing-tmn",
+      "code": "polish-ceramic",
+      "category": "Полировка и защита",
+      "name": "Восстановительная полировка + керамика",
+      "short_description": "Удаление риски и голограмм с нанесением защитного керамического слоя.",
+      "price_rub": 14000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tutdetailing-tmn/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-tutdetailing-tmn-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-tutdetailing-tmn-hero-main",
+      "tenant_id": "preview-tutdetailing-tmn",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/tutdetailing-tmn/assets/hero.jpg",
+      "alt": "Бокс ТутДетейлинг",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-tutdetailing-tmn-gallery-1",
+      "tenant_id": "preview-tutdetailing-tmn",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/tutdetailing-tmn/assets/card1.jpg",
+      "alt": "Работы ТутДетейлинг",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-tutdetailing-tmn-studio-logo",
+      "tenant_id": "preview-tutdetailing-tmn",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/tutdetailing-tmn/assets/icon.svg",
+      "alt": "Логотип ТутДетейлинг",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

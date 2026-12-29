@@ -1,0 +1,368 @@
+{
+  "tenant": {
+    "id": "preview-papa-chistit-nsk",
+    "slug": "papa-chistit-nsk",
+    "name": "Папа Чистит · Химчистка",
+    "short_name": "Папа Чистит",
+    "tagline": "Выездная химчистка диванов, матрасов и кресел в Новосибирске на итальянском оборудовании с гипоаллергенной химией",
+    "category_label": "Химчистка мебели · Новосибирск",
+    "mode": "live",
+    "timezone": "Asia/Novosibirsk",
+    "currency": "RUB",
+    "accent_hex": "#2563EB",
+    "background_hex": "#F8FAFC",
+    "phone": "+7 (913) 796-80-02",
+    "address": "Новосибирск • выезд на дом по всему городу",
+    "city": "Новосибирск",
+    "map_url": "https://yandex.ru/maps/?text=%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA",
+    "whatsapp": "+79137968002",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Здравствуйте! Подскажу стоимость химчистки дивана, матраса или кресла в Новосибирске и помогу оформить заявку на выезд.",
+    "hero_image_url": "/s/papa-chistit-nsk/assets/hero.jpg",
+    "logo_url": "/s/papa-chistit-nsk/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-papa-chistit-nsk-master-1",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "master-1",
+      "name": "Выездной мастер",
+      "description": null,
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-papa-chistit-nsk-sofa-3",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "sofa-3",
+      "category": "Диваны",
+      "name": "Диван 3-местный",
+      "short_description": "Глубокая экстракторная чистка обивки и подушек итальянским оборудованием с гипоаллергенной химией.",
+      "price_rub": 3500,
+      "duration_minutes": 75,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-sofa-2",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "sofa-2",
+      "category": "Диваны",
+      "name": "Диван 2-местный",
+      "short_description": "Бережная выездная химчистка компактного прямого дивана и съёмных подушек.",
+      "price_rub": 3000,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-sofa-4",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "sofa-4",
+      "category": "Диваны",
+      "name": "Диван 4-местный",
+      "short_description": "Полная чистка большого прямого дивана, подлокотников и спального места.",
+      "price_rub": 4000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-sofa-corner",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "sofa-corner",
+      "category": "Диваны",
+      "name": "Угловой диван",
+      "short_description": "Полная чистка посадочных мест, оттоманки, подлокотников и спального блока.",
+      "price_rub": 4700,
+      "duration_minutes": 105,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-mattress-adult",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "mattress-adult",
+      "category": "Матрасы",
+      "name": "Матрас взрослый 2-местный",
+      "short_description": "Глубокое промывание и удаление пятен, запахов и аллергенов безопасными составами.",
+      "price_rub": 3500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/hero.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-mattress-kids",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "mattress-kids",
+      "category": "Матрасы",
+      "name": "Матрас детский",
+      "short_description": "Бережная чистка детского матраса гипоаллергенной биоразлагаемой химией.",
+      "price_rub": 2500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/hero.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-armchair",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "armchair",
+      "category": "Кресла и стулья",
+      "name": "Кресло",
+      "short_description": "От 1 500 до 2 000 ₽ в зависимости от размера и ткани, глубокая экстракторная чистка.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 7,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-chair",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "chair",
+      "category": "Кресла и стулья",
+      "name": "Стул мягкий",
+      "short_description": "От 500 до 1 000 ₽ за штуку в зависимости от наличия мягкой спинки.",
+      "price_rub": 500,
+      "duration_minutes": 20,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 8,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-carpet-clean",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "carpet-clean",
+      "category": "Ковры",
+      "name": "Химчистка ковра на дому",
+      "short_description": "От 350 ₽/м², глубокое промывание ворса и сушка.",
+      "price_rub": 1500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/hero.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 9,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-addon-stains",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "addon-stains",
+      "category": "Дополнительно",
+      "name": "Выведение пятен",
+      "short_description": "Точечная обработка сложных пятен профессиональными пятновыводителями.",
+      "price_rub": 600,
+      "duration_minutes": 20,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 10,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-addon-urine",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "addon-urine",
+      "category": "Дополнительно",
+      "name": "Выведение мочи",
+      "short_description": "Нейтрализация запаха и следов мочи биоразлагаемыми составами.",
+      "price_rub": 900,
+      "duration_minutes": 25,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 11,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    },
+    {
+      "id": "svc-papa-chistit-nsk-addon-pillow",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "addon-pillow",
+      "category": "Дополнительно",
+      "name": "Подушка",
+      "short_description": "500 ₽ за штуку, глубокая чистка с двух сторон.",
+      "price_rub": 500,
+      "duration_minutes": 15,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 12,
+      "resource_ids": [
+        "res-papa-chistit-nsk-master-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:00",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-papa-chistit-nsk-hero-main",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/papa-chistit-nsk/assets/hero.jpg",
+      "alt": "Выездная химчистка мягкой мебели Папа Чистит в Новосибирске",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-papa-chistit-nsk-gallery-1",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/papa-chistit-nsk/assets/sofa.jpg",
+      "alt": "Глубокая экстракторная чистка дивана в Новосибирске",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-papa-chistit-nsk-studio-logo",
+      "tenant_id": "preview-papa-chistit-nsk",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/papa-chistit-nsk/assets/icon.svg",
+      "alt": "Логотип Папа Чистит",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

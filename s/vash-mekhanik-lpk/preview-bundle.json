@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-vash-mekhanik-lpk",
+    "slug": "vash-mekhanik-lpk",
+    "name": "Ваш Механик",
+    "short_name": "ВМ",
+    "tagline": "Диагностика, ремонт роботизированных КПП, полный привод и шиномонтаж",
+    "category_label": "Автосервис и шиномонтаж",
+    "mode": "live",
+    "timezone": "Europe/Moscow",
+    "currency": "RUB",
+    "accent_hex": "#EF4444",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (908) 699-45-45",
+    "address": "Липецк, СНТ им. Мичурина, ул. Тракторозаводская, 76",
+    "city": "Липецк",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Ваш Механик и найти свободное окно.",
+    "hero_image_url": "/s/vash-mekhanik-lpk/assets/hero.jpg",
+    "logo_url": "/s/vash-mekhanik-lpk/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-vash-mekhanik-lpk-bay-1",
+      "tenant_id": "preview-vash-mekhanik-lpk",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-vash-mekhanik-lpk-robot",
+      "tenant_id": "preview-vash-mekhanik-lpk",
+      "code": "robot",
+      "category": "Трансмиссия",
+      "name": "Ремонт и адаптация роботов КПП",
+      "short_description": "Сцепление, актуаторы и адаптация DSG/Powershift — без рывков при старте.",
+      "price_rub": 4500,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vash-mekhanik-lpk/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-vash-mekhanik-lpk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-vash-mekhanik-lpk-awd",
+      "tenant_id": "preview-vash-mekhanik-lpk",
+      "code": "awd",
+      "category": "Привод",
+      "name": "Обслуживание полного привода",
+      "short_description": "Замена масла в раздатке и редукторах, диагностика муфты подключения.",
+      "price_rub": 3000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vash-mekhanik-lpk/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-vash-mekhanik-lpk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-vash-mekhanik-lpk-tires",
+      "tenant_id": "preview-vash-mekhanik-lpk",
+      "code": "tires",
+      "category": "Шиномонтаж",
+      "name": "Сезонный шиномонтаж R13–R20",
+      "short_description": "Снятие, монтаж и балансировка 4 колёс, проверка давления.",
+      "price_rub": 2000,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/vash-mekhanik-lpk/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-vash-mekhanik-lpk-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-vash-mekhanik-lpk-hero-main",
+      "tenant_id": "preview-vash-mekhanik-lpk",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/vash-mekhanik-lpk/assets/hero.jpg",
+      "alt": "Бокс Ваш Механик",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-vash-mekhanik-lpk-gallery-1",
+      "tenant_id": "preview-vash-mekhanik-lpk",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/vash-mekhanik-lpk/assets/card1.jpg",
+      "alt": "Работы Ваш Механик",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-vash-mekhanik-lpk-studio-logo",
+      "tenant_id": "preview-vash-mekhanik-lpk",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/vash-mekhanik-lpk/assets/icon.svg",
+      "alt": "Логотип Ваш Механик",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

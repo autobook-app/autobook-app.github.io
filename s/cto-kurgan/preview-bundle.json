@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-cto-kurgan",
+    "slug": "cto-kurgan",
+    "name": "Автосервис ЦТО",
+    "short_name": "ЦТО",
+    "tagline": "Ремонт и ТО легковых и коммерческих авто до 3,5 т, развал-схождение 3D",
+    "category_label": "СТО и техобслуживание",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#3B82F6",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (3522) 22-85-50",
+    "address": "Курган, пр. Маршала Голикова, 27Л",
+    "city": "Курган",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Автосервис ЦТО и найти свободное окно.",
+    "hero_image_url": "/s/cto-kurgan/assets/hero.jpg",
+    "logo_url": "/s/cto-kurgan/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-cto-kurgan-bay-1",
+      "tenant_id": "preview-cto-kurgan",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-cto-kurgan-diag",
+      "tenant_id": "preview-cto-kurgan",
+      "code": "diag",
+      "category": "Диагностика",
+      "name": "Компьютерная диагностика",
+      "short_description": "Сканируем ЭБУ, читаем ошибки и сразу говорим, что реально надо чинить.",
+      "price_rub": 1000,
+      "duration_minutes": 30,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/cto-kurgan/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-cto-kurgan-bay-1"
+      ]
+    },
+    {
+      "id": "svc-cto-kurgan-to",
+      "tenant_id": "preview-cto-kurgan",
+      "code": "to",
+      "category": "ТО",
+      "name": "Плановое техобслуживание",
+      "short_description": "Масло, фильтры, свечи и проверка по регламенту с сохранением гарантии.",
+      "price_rub": 1500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/cto-kurgan/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-cto-kurgan-bay-1"
+      ]
+    },
+    {
+      "id": "svc-cto-kurgan-align",
+      "tenant_id": "preview-cto-kurgan",
+      "code": "align",
+      "category": "Ходовая",
+      "name": "Развал-схождение 3D",
+      "short_description": "Настройка углов на 3D-стенде — машину не тянет, резина не жрётся.",
+      "price_rub": 1800,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/cto-kurgan/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-cto-kurgan-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-cto-kurgan-hero-main",
+      "tenant_id": "preview-cto-kurgan",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/cto-kurgan/assets/hero.jpg",
+      "alt": "Бокс Автосервис ЦТО",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-cto-kurgan-gallery-1",
+      "tenant_id": "preview-cto-kurgan",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/cto-kurgan/assets/card1.jpg",
+      "alt": "Работы Автосервис ЦТО",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-cto-kurgan-studio-logo",
+      "tenant_id": "preview-cto-kurgan",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/cto-kurgan/assets/icon.svg",
+      "alt": "Логотип Автосервис ЦТО",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

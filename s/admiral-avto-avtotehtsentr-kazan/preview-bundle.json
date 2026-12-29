@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-admiral-avto-avtotehtsentr-kazan",
+    "slug": "admiral-avto-avtotehtsentr-kazan",
+    "name": "Адмирал Авто",
+    "short_name": "Адмирал Авто",
+    "tagline": "Компьютерная диагностика, плановое ТО и слесарный ремонт с честной сметой",
+    "category_label": "Автотехцентр",
+    "mode": "live",
+    "timezone": "Europe/Moscow",
+    "currency": "RUB",
+    "accent_hex": "#E11D48",
+    "background_hex": "#0B0C10",
+    "phone": "+79625567676",
+    "address": "Казань, Красного Химика, 6а/2",
+    "city": "Казань",
+    "map_url": null,
+    "whatsapp": "+79625567676",
+    "telegram": "https://t.me/+79625567676",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Адмирал Авто и записаться на удобное время.",
+    "hero_image_url": "/s/admiral-avto-avtotehtsentr-kazan/assets/hero.jpg",
+    "logo_url": "/s/admiral-avto-avtotehtsentr-kazan/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-admiral-avto-avtotehtsentr-kazan-bay-1",
+      "tenant_id": "preview-admiral-avto-avtotehtsentr-kazan",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-admiral-avto-avtotehtsentr-kazan-diagnostics",
+      "tenant_id": "preview-admiral-avto-avtotehtsentr-kazan",
+      "code": "diagnostics",
+      "category": "Диагностика",
+      "name": "Компьютерная диагностика и осмотр ходовой",
+      "short_description": "Чтение электронных блоков сканером и проверка подвески на подъёмнике.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/admiral-avto-avtotehtsentr-kazan/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-admiral-avto-avtotehtsentr-kazan-bay-1"
+      ]
+    },
+    {
+      "id": "svc-admiral-avto-avtotehtsentr-kazan-oil-service",
+      "tenant_id": "preview-admiral-avto-avtotehtsentr-kazan",
+      "code": "oil-service",
+      "category": "ТО и масла",
+      "name": "Плановое ТО: замена масла и фильтров",
+      "short_description": "Замена масла ДВС, масляного, воздушного и салонного фильтров.",
+      "price_rub": 1800,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/admiral-avto-avtotehtsentr-kazan/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-admiral-avto-avtotehtsentr-kazan-bay-1"
+      ]
+    },
+    {
+      "id": "svc-admiral-avto-avtotehtsentr-kazan-chassis-repair",
+      "tenant_id": "preview-admiral-avto-avtotehtsentr-kazan",
+      "code": "chassis-repair",
+      "category": "Ремонт",
+      "name": "Ремонт подвески и тормозной системы",
+      "short_description": "Замена рычагов, стоек, колодок и дисков с согласованием сметы.",
+      "price_rub": 3000,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/admiral-avto-avtotehtsentr-kazan/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-admiral-avto-avtotehtsentr-kazan-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-admiral-avto-avtotehtsentr-kazan-hero-main",
+      "tenant_id": "preview-admiral-avto-avtotehtsentr-kazan",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/admiral-avto-avtotehtsentr-kazan/assets/hero.jpg",
+      "alt": "Бокс Адмирал Авто",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-admiral-avto-avtotehtsentr-kazan-gallery-1",
+      "tenant_id": "preview-admiral-avto-avtotehtsentr-kazan",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/admiral-avto-avtotehtsentr-kazan/assets/card1.jpg",
+      "alt": "Работы Адмирал Авто",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-admiral-avto-avtotehtsentr-kazan-studio-logo",
+      "tenant_id": "preview-admiral-avto-avtotehtsentr-kazan",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/admiral-avto-avtotehtsentr-kazan/assets/icon.svg",
+      "alt": "Логотип Адмирал Авто",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "tenant": {
+    "id": "preview-sman-lab-deteyling-tsentr-nsk",
+    "slug": "sman-lab-deteyling-tsentr-nsk",
+    "name": "Sman Lab., детейлинг-центр",
+    "short_name": "Sman Lab.,",
+    "tagline": "Шиномонтаж, балансировка и ремонт дисков за один визит",
+    "category_label": "Шиномонтаж",
+    "mode": "live",
+    "timezone": "Asia/Novosibirsk",
+    "currency": "RUB",
+    "accent_hex": "#E11D48",
+    "background_hex": "#0B0C10",
+    "phone": "+79133961996",
+    "address": "Гипсовая улица, 3 к3",
+    "city": "Новосибирск",
+    "map_url": null,
+    "whatsapp": "+79133961996",
+    "telegram": "https://t.me/+79133961996",
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Sman Lab., детейлинг-центр и найти свободное окно.",
+    "hero_image_url": "/s/sman-lab-deteyling-tsentr-nsk/assets/hero.svg",
+    "logo_url": "/s/sman-lab-deteyling-tsentr-nsk/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-sman-lab-deteyling-tsentr-nsk-bay-1",
+      "tenant_id": "preview-sman-lab-deteyling-tsentr-nsk",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-sman-lab-deteyling-tsentr-nsk-tire-change",
+      "tenant_id": "preview-sman-lab-deteyling-tsentr-nsk",
+      "code": "tire-change",
+      "category": "Шиномонтаж",
+      "name": "Комплексная переобувка R16–R18",
+      "short_description": "Снятие/установка, демонтаж/монтаж и балансировка 4 колёс.",
+      "price_rub": 2400,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/sman-lab-deteyling-tsentr-nsk/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-sman-lab-deteyling-tsentr-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sman-lab-deteyling-tsentr-nsk-rim-repair",
+      "tenant_id": "preview-sman-lab-deteyling-tsentr-nsk",
+      "code": "rim-repair",
+      "category": "Диски",
+      "name": "Правка литого диска",
+      "short_description": "Устранение геометрии и биения диска на гидравлическом стенде.",
+      "price_rub": 1500,
+      "duration_minutes": 45,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/sman-lab-deteyling-tsentr-nsk/assets/hero.svg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-sman-lab-deteyling-tsentr-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sman-lab-deteyling-tsentr-nsk-balancing",
+      "tenant_id": "preview-sman-lab-deteyling-tsentr-nsk",
+      "code": "balancing",
+      "category": "Шиномонтаж",
+      "name": "Балансировка 4 колёс",
+      "short_description": "Точная балансировка с проверкой давления.",
+      "price_rub": 1200,
+      "duration_minutes": 30,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 10,
+      "allow_multiday": false,
+      "image_url": "/s/sman-lab-deteyling-tsentr-nsk/assets/hero.svg",
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-sman-lab-deteyling-tsentr-nsk-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-sman-lab-deteyling-tsentr-nsk-hero-main",
+      "tenant_id": "preview-sman-lab-deteyling-tsentr-nsk",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/sman-lab-deteyling-tsentr-nsk/assets/hero.svg",
+      "alt": "Обложка Sman Lab., детейлинг-центр",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-sman-lab-deteyling-tsentr-nsk-studio-logo",
+      "tenant_id": "preview-sman-lab-deteyling-tsentr-nsk",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/sman-lab-deteyling-tsentr-nsk/assets/icon.svg",
+      "alt": "Логотип Sman Lab., детейлинг-центр",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

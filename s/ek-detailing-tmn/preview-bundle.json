@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-ek-detailing-tmn",
+    "slug": "ek-detailing-tmn",
+    "name": "E|K Детейлинг",
+    "short_name": "E|K",
+    "tagline": "Качество создаётся в чистоте: восстановление блеска ЛКП, химчистка и бронеплёнка",
+    "category_label": "Детейлинг-центр",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#8B5CF6",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (912) 077-70-02",
+    "address": "Тюмень, Велижанский тракт, 7-й км, 18",
+    "city": "Тюмень",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в E|K Детейлинг и найти свободное окно.",
+    "hero_image_url": "/s/ek-detailing-tmn/assets/hero.jpg",
+    "logo_url": "/s/ek-detailing-tmn/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-ek-detailing-tmn-bay-1",
+      "tenant_id": "preview-ek-detailing-tmn",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-ek-detailing-tmn-body-polish",
+      "tenant_id": "preview-ek-detailing-tmn",
+      "code": "body-polish",
+      "category": "Полировка",
+      "name": "Коррекция и полировка кузова",
+      "short_description": "Возвращаем заводской глянец и глубину цвета с замером толщины лака.",
+      "price_rub": 9500,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/ek-detailing-tmn/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-ek-detailing-tmn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-ek-detailing-tmn-ppf-front",
+      "tenant_id": "preview-ek-detailing-tmn",
+      "code": "ppf-front",
+      "category": "Оклейка",
+      "name": "Бронирование зон риска полиуретаном",
+      "short_description": "Защита капота, бампера, фар, стоек и зеркал от сколов на трассе.",
+      "price_rub": 24000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/ek-detailing-tmn/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-ek-detailing-tmn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-ek-detailing-tmn-premium-interior",
+      "tenant_id": "preview-ek-detailing-tmn",
+      "code": "premium-interior",
+      "category": "Салон",
+      "name": "Деликатная химчистка с защитой кожи",
+      "short_description": "Глубокая чистка интерьера с пропиткой кожаных элементов молочком.",
+      "price_rub": 9000,
+      "duration_minutes": 300,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/ek-detailing-tmn/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-ek-detailing-tmn-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-ek-detailing-tmn-hero-main",
+      "tenant_id": "preview-ek-detailing-tmn",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/ek-detailing-tmn/assets/hero.jpg",
+      "alt": "Бокс E|K Детейлинг",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-ek-detailing-tmn-gallery-1",
+      "tenant_id": "preview-ek-detailing-tmn",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/ek-detailing-tmn/assets/card1.jpg",
+      "alt": "Работы E|K Детейлинг",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-ek-detailing-tmn-studio-logo",
+      "tenant_id": "preview-ek-detailing-tmn",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/ek-detailing-tmn/assets/icon.svg",
+      "alt": "Логотип E|K Детейлинг",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

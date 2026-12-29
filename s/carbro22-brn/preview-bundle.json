@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-carbro22-brn",
+    "slug": "carbro22-brn",
+    "name": "CARBRO22",
+    "short_name": "CARBRO",
+    "tagline": "15 лет ухаживаем за авто в Барнауле: мойка, жидкая керамика, полировка и устранение запахов",
+    "category_label": "Автомойка и детейлинг",
+    "mode": "live",
+    "timezone": "Asia/Barnaul",
+    "currency": "RUB",
+    "accent_hex": "#EAB308",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (983) 178-50-00",
+    "address": "Барнаул, ул. Шумакова, 59",
+    "city": "Барнаул",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в CARBRO22 и найти свободное окно.",
+    "hero_image_url": "/s/carbro22-brn/assets/hero.jpg",
+    "logo_url": "/s/carbro22-brn/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-carbro22-brn-bay-1",
+      "tenant_id": "preview-carbro22-brn",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-carbro22-brn-complex-wash",
+      "tenant_id": "preview-carbro22-brn",
+      "code": "complex-wash",
+      "category": "Автомойка",
+      "name": "Комплексная мойка + жидкая керамика",
+      "short_description": "Мойка кузова и ковриков, влажная уборка салона и гидрофобный состав.",
+      "price_rub": 1400,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/carbro22-brn/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-carbro22-brn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-carbro22-brn-odor-clean",
+      "tenant_id": "preview-carbro22-brn",
+      "code": "odor-clean",
+      "category": "Химчистка",
+      "name": "Химчистка и устранение запахов",
+      "short_description": "Чистка обивки салона с антибактериальной обработкой и сухим туманом.",
+      "price_rub": 6500,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/carbro22-brn/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-carbro22-brn-bay-1"
+      ]
+    },
+    {
+      "id": "svc-carbro22-brn-gloss-polish",
+      "tenant_id": "preview-carbro22-brn",
+      "code": "gloss-polish",
+      "category": "Полировка",
+      "name": "Полировка кузова и металлокомпозит",
+      "short_description": "Восстановление блеска лака и защита кузова от реагентов и соли.",
+      "price_rub": 7000,
+      "duration_minutes": 210,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/carbro22-brn/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-carbro22-brn-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-carbro22-brn-hero-main",
+      "tenant_id": "preview-carbro22-brn",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/carbro22-brn/assets/hero.jpg",
+      "alt": "Бокс CARBRO22",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-carbro22-brn-gallery-1",
+      "tenant_id": "preview-carbro22-brn",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/carbro22-brn/assets/card1.jpg",
+      "alt": "Работы CARBRO22",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-carbro22-brn-studio-logo",
+      "tenant_id": "preview-carbro22-brn",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/carbro22-brn/assets/icon.svg",
+      "alt": "Логотип CARBRO22",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

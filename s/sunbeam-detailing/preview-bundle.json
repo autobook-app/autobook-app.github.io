@@ -1,0 +1,287 @@
+{
+  "tenant": {
+    "id": "preview-sunbeam-detailing",
+    "slug": "sunbeam-detailing",
+    "name": "Sunbeam Detailing",
+    "short_name": "Sunbeam",
+    "tagline": "Восстановительная полировка, химчистка с разбором, керамика, полировка стёкол и бронеплёнка в Самаре",
+    "category_label": "Детейлинг-студия",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#F97316",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (927) 209-05-56",
+    "address": "Самара, ул. 22-го Партсъезда, 201Д",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2022-%D0%B3%D0%BE%20%D0%9F%D0%B0%D1%80%D1%82%D1%81%D1%8A%D0%B5%D0%B7%D0%B4%D0%B0%2C%20201%D0%94",
+    "whatsapp": "+79272090556",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Подскажу цены студии Sunbeam Detailing на 22-го Партсъезда и покажу свободные слоты для записи.",
+    "hero_image_url": "/s/sunbeam-detailing/assets/hero.jpg",
+    "logo_url": "/s/sunbeam-detailing/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-sunbeam-detailing-polish-bay-1",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "polish-bay-1",
+      "name": "Бокс полировки и керамики №1",
+      "description": "Восстановительная полировка кузова, стёкол, фар и нанесение керамики",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-sunbeam-detailing-interior-bay-2",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "interior-bay-2",
+      "name": "Бокс глубокой химчистки №2",
+      "description": "Комплексная химчистка салона с разбором, парогенератором и консервацией кожи",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-sunbeam-detailing-ppf-bay-3",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "ppf-bay-3",
+      "name": "Бокс антигравийной плёнки №3",
+      "description": "Бронирование зон риска, фар, кузова и элементов салона полиуретаном",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-sunbeam-detailing-body-polishing",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "body-polishing",
+      "category": "Полировка и покрытия",
+      "name": "Восстановительная полировка кузова (от)",
+      "short_description": "Многоэтапная полировка с устранением царапин, голограмм и подкраской сколов.",
+      "price_rub": 16000,
+      "duration_minutes": 390,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/sunbeam-detailing/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-sunbeam-detailing-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sunbeam-detailing-full-dry-cleaning",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "full-dry-cleaning",
+      "category": "Химчистка салона",
+      "name": "Комплексная химчистка салона с разбором (от)",
+      "short_description": "Чистка с демонтажем сидений, парогенератором, бережной сушкой и защитой кожи/пластика.",
+      "price_rub": 18000,
+      "duration_minutes": 420,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/sunbeam-detailing/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-sunbeam-detailing-interior-bay-2"
+      ]
+    },
+    {
+      "id": "svc-sunbeam-detailing-protective-coating",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "protective-coating",
+      "category": "Полировка и покрытия",
+      "name": "Нанесение защитного покрытия — керамика / жидкое стекло (от)",
+      "short_description": "Глубокий мокрый блеск, мощный гидрофоб и защита ЛКП от химии и реагентов.",
+      "price_rub": 8000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/sunbeam-detailing/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-sunbeam-detailing-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sunbeam-detailing-headlights-polish-ppf",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "headlights-polish-ppf",
+      "category": "Оптика и стёкла",
+      "name": "Полировка и оклейка фар полиуретаном (от)",
+      "short_description": "Шлифовка, полировка оптики до полной прозрачности и защита бронеплёнкой.",
+      "price_rub": 3000,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-sunbeam-detailing-ppf-bay-3",
+        "res-sunbeam-detailing-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sunbeam-detailing-glass-polishing",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "glass-polishing",
+      "category": "Оптика и стёкла",
+      "name": "Полировка и шлифовка автостёкол (от)",
+      "short_description": "Удаление затёртостей от дворников и мелких царапин со стёкол без искажений.",
+      "price_rub": 5000,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 20,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-sunbeam-detailing-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sunbeam-detailing-anti-rain",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "anti-rain",
+      "category": "Оптика и стёкла",
+      "name": "Покрытие «Антидождь» на стёкла (от)",
+      "short_description": "Стойкий водоотталкивающий состав для комфортной видимости в ливень и слякоть.",
+      "price_rub": 2500,
+      "duration_minutes": 60,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-sunbeam-detailing-polish-bay-1"
+      ]
+    },
+    {
+      "id": "svc-sunbeam-detailing-ppf-risk-zones",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "ppf-risk-zones",
+      "category": "Бронеплёнка",
+      "name": "Оклейка зон риска полиуретановой плёнкой (от)",
+      "short_description": "Защита передней части кузова, стоек, зеркал и зон под ручками от сколов.",
+      "price_rub": 45000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 7,
+      "resource_ids": [
+        "res-sunbeam-detailing-ppf-bay-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:30",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-sunbeam-detailing-hero-main",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/sunbeam-detailing/assets/hero.jpg",
+      "alt": "Бокс студии Sunbeam Detailing в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-sunbeam-detailing-gallery-1",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/sunbeam-detailing/assets/ceramic.jpg",
+      "alt": "Полировка и керамическая защита в Sunbeam Detailing",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-sunbeam-detailing-studio-logo",
+      "tenant_id": "preview-sunbeam-detailing",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/sunbeam-detailing/assets/icon.svg",
+      "alt": "Логотип Sunbeam Detailing",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

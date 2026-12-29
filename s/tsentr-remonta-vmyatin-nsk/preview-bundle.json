@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-tsentr-remonta-vmyatin-nsk",
+    "slug": "tsentr-remonta-vmyatin-nsk",
+    "name": "Центр ремонта вмятин",
+    "short_name": "Центр ремонта",
+    "tagline": "Кузовной ремонт, выправление вмятин с сохранением заводского окраса и защита ЛКП",
+    "category_label": "Кузовной ремонт и PDR",
+    "mode": "live",
+    "timezone": "Asia/Novosibirsk",
+    "currency": "RUB",
+    "accent_hex": "#22C55E",
+    "background_hex": "#0B0C10",
+    "phone": "+79831270247",
+    "address": "Новосибирск, улица Объединения, 9/2",
+    "city": "Новосибирск",
+    "map_url": null,
+    "whatsapp": "+79831270247",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в Центр ремонта вмятин и записаться на удобное время.",
+    "hero_image_url": "/s/tsentr-remonta-vmyatin-nsk/assets/hero.jpg",
+    "logo_url": "/s/tsentr-remonta-vmyatin-nsk/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-tsentr-remonta-vmyatin-nsk-bay-1",
+      "tenant_id": "preview-tsentr-remonta-vmyatin-nsk",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-tsentr-remonta-vmyatin-nsk-pdr-inspect",
+      "tenant_id": "preview-tsentr-remonta-vmyatin-nsk",
+      "code": "pdr-inspect",
+      "category": "Вмятины (PDR)",
+      "name": "Осмотр и удаление вмятин без покраски",
+      "short_description": "Выправление вмятин после парковки и града с сохранением родной краски.",
+      "price_rub": 3500,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tsentr-remonta-vmyatin-nsk/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-tsentr-remonta-vmyatin-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-tsentr-remonta-vmyatin-nsk-local-body",
+      "tenant_id": "preview-tsentr-remonta-vmyatin-nsk",
+      "code": "local-body",
+      "category": "Кузов",
+      "name": "Локальная полировка и уход за ЛКП",
+      "short_description": "Убираем притёртости, царапины на лаке и следы контакта.",
+      "price_rub": 6500,
+      "duration_minutes": 150,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tsentr-remonta-vmyatin-nsk/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-tsentr-remonta-vmyatin-nsk-bay-1"
+      ]
+    },
+    {
+      "id": "svc-tsentr-remonta-vmyatin-nsk-ppf-protect",
+      "tenant_id": "preview-tsentr-remonta-vmyatin-nsk",
+      "code": "ppf-protect",
+      "category": "Защита",
+      "name": "Оклейка уязвимых элементов плёнкой",
+      "short_description": "Защита фар, капота, порогов и кромки крыши антигравийным полиуретаном.",
+      "price_rub": 14000,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/tsentr-remonta-vmyatin-nsk/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-tsentr-remonta-vmyatin-nsk-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-tsentr-remonta-vmyatin-nsk-hero-main",
+      "tenant_id": "preview-tsentr-remonta-vmyatin-nsk",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/tsentr-remonta-vmyatin-nsk/assets/hero.jpg",
+      "alt": "Бокс Центр ремонта вмятин",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-tsentr-remonta-vmyatin-nsk-gallery-1",
+      "tenant_id": "preview-tsentr-remonta-vmyatin-nsk",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/tsentr-remonta-vmyatin-nsk/assets/card1.jpg",
+      "alt": "Работы Центр ремонта вмятин",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-tsentr-remonta-vmyatin-nsk-studio-logo",
+      "tenant_id": "preview-tsentr-remonta-vmyatin-nsk",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/tsentr-remonta-vmyatin-nsk/assets/icon.svg",
+      "alt": "Логотип Центр ремонта вмятин",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "tenant": {
+    "id": "preview-aa-premium-samara",
+    "slug": "aa-premium-samara",
+    "name": "AA Premium Detailing",
+    "short_name": "AA Premium",
+    "tagline": "Премиальный 3-фазный детейлинг, глубокая полировка, химчистка с восстановлением кожи и бронеплёнка",
+    "category_label": "Центр премиум-детейлинга",
+    "mode": "preview",
+    "timezone": "Europe/Samara",
+    "currency": "RUB",
+    "accent_hex": "#D4AF37",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (927) 714-54-55",
+    "address": "Самара, ул. Мориса Тореза, 67А, к. 6",
+    "city": "Самара",
+    "map_url": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9C%D0%BE%D1%80%D0%B8%D1%81%D0%B0%20%D0%A2%D0%BE%D1%80%D0%B5%D0%B7%D0%B0%2C%2067%D0%90%D0%BA6",
+    "whatsapp": "+79277145455",
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Добро пожаловать в AA Premium Detailing! Подскажу стоимость ухода за вашим авто и покажу свободные окна.",
+    "hero_image_url": "/s/aa-premium-samara/assets/hero.jpg",
+    "logo_url": "/s/aa-premium-samara/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-aa-premium-samara-spa-wash-1",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "spa-wash-1",
+      "name": "Детейлинг-пост мойки №1",
+      "description": "Бережная 3-фазная премиум-мойка, консервация кузова и уход за дисками",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "res-aa-premium-samara-polish-ceramic-2",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "polish-ceramic-2",
+      "name": "Студия полировки и керамики №2",
+      "description": "Глубокая восстановительная полировка и многослойные керамические покрытия",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "res-aa-premium-samara-interior-ppf-3",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "interior-ppf-3",
+      "name": "Студия кожи и бронеплёнки №3",
+      "description": "Химчистка с реставрацией кожи и оклейка кузова полиуретановой плёнкой",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-aa-premium-samara-three-phase-wash",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "three-phase-wash",
+      "category": "Премиум-мойка",
+      "name": "3-фазная премиум-мойка автомобиля (от)",
+      "short_description": "Деликатная мойка с кистями, очисткой дисков, проёмов, турбосушкой и консервантом блеска.",
+      "price_rub": 3990,
+      "duration_minutes": 90,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/aa-premium-samara/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-aa-premium-samara-spa-wash-1"
+      ]
+    },
+    {
+      "id": "svc-aa-premium-samara-complex-dry-clean",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "complex-dry-clean",
+      "category": "Интерьер и кожа",
+      "name": "Комплексная детейлинг-химчистка салона (от)",
+      "short_description": "Полная чистка интерьера с деликатным уходом, питанием и матовой консервацией кожи.",
+      "price_rub": 9990,
+      "duration_minutes": 330,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-aa-premium-samara-interior-ppf-3"
+      ]
+    },
+    {
+      "id": "svc-aa-premium-samara-complex-polishing",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "complex-polishing",
+      "category": "Полировка и керамика",
+      "name": "Комплексная детейлинг-полировка кузова (от)",
+      "short_description": "Выведение риски и голограмм в несколько проходов до выставочного зеркального состояния.",
+      "price_rub": 19990,
+      "duration_minutes": 420,
+      "buffer_before_minutes": 15,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/aa-premium-samara/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-aa-premium-samara-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-aa-premium-samara-ceramic-shield",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "ceramic-shield",
+      "category": "Полировка и керамика",
+      "name": "Нанесение керамического покрытия 9H (от)",
+      "short_description": "Долговременная защита лака, мощный гидрофоб и насыщенный карамельный блеск.",
+      "price_rub": 14990,
+      "duration_minutes": 240,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 30,
+      "allow_multiday": false,
+      "image_url": "/s/aa-premium-samara/assets/ceramic.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 4,
+      "resource_ids": [
+        "res-aa-premium-samara-polish-ceramic-2"
+      ]
+    },
+    {
+      "id": "svc-aa-premium-samara-leather-restoration",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "leather-restoration",
+      "category": "Интерьер и кожа",
+      "name": "Локальное восстановление кожи салона (от)",
+      "short_description": "Реставрация заломов, потёртостей боковин кресел и руля с подбором заводского тона.",
+      "price_rub": 5500,
+      "duration_minutes": 180,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 20,
+      "allow_multiday": false,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 5,
+      "resource_ids": [
+        "res-aa-premium-samara-interior-ppf-3"
+      ]
+    },
+    {
+      "id": "svc-aa-premium-samara-ppf-front",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "ppf-front",
+      "category": "Бронеплёнка",
+      "name": "Бронирование зон риска полиуретаном (от)",
+      "short_description": "Защита передней части кузова, оптики и стоек премиальной антигравийной плёнкой.",
+      "price_rub": 49000,
+      "duration_minutes": 1440,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 60,
+      "allow_multiday": true,
+      "image_url": null,
+      "is_featured": false,
+      "is_active": true,
+      "sort_order": 6,
+      "resource_ids": [
+        "res-aa-premium-samara-interior-ppf-3"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "21:00",
+      "last_intake_time": "19:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-aa-premium-samara-hero-main",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/aa-premium-samara/assets/hero.jpg",
+      "alt": "Центр AA Premium Detailing в Самаре",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-aa-premium-samara-gallery-1",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/aa-premium-samara/assets/ceramic.jpg",
+      "alt": "Керамическая защита кузова в AA Premium Detailing",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-aa-premium-samara-studio-logo",
+      "tenant_id": "preview-aa-premium-samara",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/aa-premium-samara/assets/icon.svg",
+      "alt": "Логотип AA Premium Detailing",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}

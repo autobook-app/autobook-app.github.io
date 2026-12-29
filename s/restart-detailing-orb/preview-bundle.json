@@ -1,0 +1,188 @@
+{
+  "tenant": {
+    "id": "preview-restart-detailing-orb",
+    "slug": "restart-detailing-orb",
+    "name": "РЕСТАРТ ДЕТЕЙЛИНГ",
+    "short_name": "РЕСТАРТ",
+    "tagline": "Бронирование плёнкой, тонировка, полировка и шумоизоляция — для частников и юрлиц",
+    "category_label": "Студия бронировки и тонировки",
+    "mode": "live",
+    "timezone": "Asia/Yekaterinburg",
+    "currency": "RUB",
+    "accent_hex": "#F97316",
+    "background_hex": "#0B0C10",
+    "phone": "+7 (967) 775-35-80",
+    "address": "Оренбург, ул. Авторемонтная, 13к1",
+    "city": "Оренбург",
+    "map_url": null,
+    "whatsapp": null,
+    "telegram": null,
+    "ai_enabled": true,
+    "ai_welcome_message": "Привет! Помогу подобрать услугу в РЕСТАРТ ДЕТЕЙЛИНГ и найти свободное окно.",
+    "hero_image_url": "/s/restart-detailing-orb/assets/hero.jpg",
+    "logo_url": "/s/restart-detailing-orb/assets/icon.svg"
+  },
+  "resources": [
+    {
+      "id": "res-restart-detailing-orb-bay-1",
+      "tenant_id": "preview-restart-detailing-orb",
+      "code": "bay-1",
+      "name": "Бокс №1",
+      "description": "Основной пост обслуживания",
+      "is_active": true,
+      "sort_order": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-restart-detailing-orb-ppf-zones",
+      "tenant_id": "preview-restart-detailing-orb",
+      "code": "ppf-zones",
+      "category": "Бронировка",
+      "name": "Бронирование зон риска",
+      "short_description": "Капот, бампер, фары и зеркала под полиуретан — сколы с трассы больше не страшны.",
+      "price_rub": 22000,
+      "duration_minutes": 360,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/restart-detailing-orb/assets/card1.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 1,
+      "resource_ids": [
+        "res-restart-detailing-orb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-restart-detailing-orb-tint",
+      "tenant_id": "preview-restart-detailing-orb",
+      "code": "tint",
+      "category": "Тонировка",
+      "name": "Тонировка задней полусферы",
+      "short_description": "Плёнка с гарантией, ровные края без пузырей, по ГОСТу на передних.",
+      "price_rub": 5500,
+      "duration_minutes": 120,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/restart-detailing-orb/assets/hero.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 2,
+      "resource_ids": [
+        "res-restart-detailing-orb-bay-1"
+      ]
+    },
+    {
+      "id": "svc-restart-detailing-orb-noise",
+      "tenant_id": "preview-restart-detailing-orb",
+      "code": "noise",
+      "category": "Шумоизоляция",
+      "name": "Шумоизоляция дверей и арок",
+      "short_description": "Вибро- и шумопоглощение в два слоя — в салоне тише, музыка звучит чище.",
+      "price_rub": 16000,
+      "duration_minutes": 480,
+      "buffer_before_minutes": 0,
+      "buffer_after_minutes": 15,
+      "allow_multiday": false,
+      "image_url": "/s/restart-detailing-orb/assets/card2.jpg",
+      "is_featured": true,
+      "is_active": true,
+      "sort_order": 3,
+      "resource_ids": [
+        "res-restart-detailing-orb-bay-1"
+      ]
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 1,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 2,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 3,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 4,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 5,
+      "is_closed": false,
+      "open_time": "09:00",
+      "close_time": "20:00",
+      "last_intake_time": "18:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 6,
+      "is_closed": false,
+      "open_time": "10:00",
+      "close_time": "19:00",
+      "last_intake_time": "17:30",
+      "slot_step_minutes": 30
+    },
+    {
+      "day_of_week": 7,
+      "is_closed": true,
+      "open_time": "10:00",
+      "close_time": "18:00",
+      "last_intake_time": "16:30",
+      "slot_step_minutes": 30
+    }
+  ],
+  "media": [
+    {
+      "id": "media-restart-detailing-orb-hero-main",
+      "tenant_id": "preview-restart-detailing-orb",
+      "code": "hero-main",
+      "kind": "hero",
+      "url": "/s/restart-detailing-orb/assets/hero.jpg",
+      "alt": "Бокс РЕСТАРТ ДЕТЕЙЛИНГ",
+      "source": "config",
+      "sort_order": 1
+    },
+    {
+      "id": "media-restart-detailing-orb-gallery-1",
+      "tenant_id": "preview-restart-detailing-orb",
+      "code": "gallery-1",
+      "kind": "gallery",
+      "url": "/s/restart-detailing-orb/assets/card1.jpg",
+      "alt": "Работы РЕСТАРТ ДЕТЕЙЛИНГ",
+      "source": "config",
+      "sort_order": 2
+    },
+    {
+      "id": "media-restart-detailing-orb-studio-logo",
+      "tenant_id": "preview-restart-detailing-orb",
+      "code": "studio-logo",
+      "kind": "logo",
+      "url": "/s/restart-detailing-orb/assets/icon.svg",
+      "alt": "Логотип РЕСТАРТ ДЕТЕЙЛИНГ",
+      "source": "config",
+      "sort_order": 0
+    }
+  ]
+}
